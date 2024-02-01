@@ -1,5 +1,5 @@
 import Grid from '@mui/material/Unstable_Grid2';
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { Model } from "survey-core";
 import { Survey } from "survey-react-ui";
 
@@ -84,9 +84,17 @@ function Surveys() {
 
         setModel(() => ({ elements: surveyQuestions }));
 
-    }, [surveyQuestions])
+    }, [surveyQuestions]);
+
+    const logResults = useCallback((sender) => {
+
+        console.log(JSON.stringify(sender.data));
+
+    }, [])
 
     const survey = new Model(model);
+
+    survey.onComplete.add(logResults);
 
     return (
         <>

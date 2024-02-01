@@ -1,0 +1,367 @@
+// Standard imports
+import Grid from '@mui/material/Unstable_Grid2';
+import Typography from '@mui/material/Typography';
+import { useParams } from 'react-router-dom';
+import { useState, useEffect, useCallback } from "react";
+import { Model } from "survey-core";
+import { Survey } from "survey-react-ui";
+import useSWR from "swr";   
+
+// Adult Surveys
+import { chl } from '../../questions/chl';
+import { cvc } from '../../questions/cvc';
+import { his } from '../../questions/his';
+import { hyp } from '../../questions/hyp';
+import { lsf } from '../../questions/lsf';
+import { ast } from '../../questions/ast';
+import { can } from '../../questions/can';
+import { dib } from '../../questions/dib';
+import { con } from '../../questions/_con';
+import { epi } from '../../questions/epi';
+import { bmi } from '../../questions/bmi';
+import { vis } from '../../questions/vis';
+import { hea } from '../../questions/hea';
+import { mob } from '../../questions/mob';
+import { cog } from '../../questions/cog';
+import { upp } from '../../questions/upp';
+import { ins } from '../../questions/ins';
+import { pay } from '../../questions/pay';
+import { cvl } from '../../questions/cvl';
+import { dnc } from '../../questions/dnc';
+import { utz } from '../../questions/utz';
+import { abh } from '../../questions/abh';
+import { tlh } from '../../questions/tlh';
+import { pmd } from '../../questions/pmd';
+import { ims } from '../../questions/ims';
+import { ptc } from '../../questions/ptc';
+import { anx } from '../../questions/anx';
+import { dep } from '../../questions/dep';
+import { mhc } from '../../questions/mhc';
+import { phq } from '../../questions/phq';
+import { gad } from '../../questions/gad';
+import { cig } from '../../questions/cig';
+import { otb } from '../../questions/otb';
+import { aqs } from '../../questions/aqs';
+import { phy } from '../../questions/phy';
+import { wlk } from '../../questions/wlk';
+import { cpa } from '../../questions/cpa';
+import { slp } from '../../questions/slp';
+import { dnu } from '../../questions/dnu';
+import { cih } from '../../questions/cih';
+import { gni } from '../../questions/gni';
+import { mar } from '../../questions/mar';
+import { vet } from '../../questions/vet';
+import { nat } from '../../questions/nat';
+import { sch } from '../../questions/sch';
+import { emp } from '../../questions/emp';
+import { inc } from '../../questions/inc'; // needs universe logic
+import { foo } from '../../questions/foo'; // needs universe logic
+import { fds } from '../../questions/fds';
+import { hou } from '../../questions/hou';
+import { tbh } from '../../questions/tbh';
+import { tel } from '../../questions/tel';
+
+// Child Surveys
+
+import { dld } from '../../questions/dld';
+import { imm } from '../../questions/imm';
+import { cvv } from '../../questions/cvv';
+import { hpv } from '../../questions/hpv';
+import { sdq } from '../../questions/sdq';
+import { sle } from '../../questions/sle';
+import { bly } from '../../questions/bly';
+import { tbi } from '../../questions/tbi';
+import { nhc } from '../../questions/nhc';
+import { scr } from '../../questions/scr';
+import { fem } from '../../questions/fem';
+
+function AccountSurvey() {
+
+    const { surveyModule, id } = useParams();
+    const [ survey, setSurvey ] = useState({});
+
+    const surveyModel = new Model({elements: survey});
+    const surveyStorageKey = `${id}-${surveyModule}`;
+
+    const fetcher = async function() {
+
+        const patientReq = await fetch(`http://localhost:3001/patient/${id}`, { credentials: "include" });
+        
+        const patient = await patientReq.json();
+
+        return { patient };
+
+    }
+
+    const { data, isLoading, error } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher)
+
+    useEffect(() => {
+
+        switch (surveyModule) {
+            case "chl":
+                setSurvey(chl);
+                break;
+            case "cvc":
+                setSurvey(cvc);
+                break;
+            case "his":
+                setSurvey(his);
+                break;
+            case "hyp":
+                setSurvey(hyp);
+                break;
+            case "lsf":
+                setSurvey(lsf);
+                break;
+            case "ast":
+                setSurvey(ast);
+                break;
+            case "can":
+                setSurvey(can);
+                break;
+            case "dib":
+                setSurvey(dib);
+                break;
+            case "con":
+                setSurvey(con);
+                break;
+            case "epi":
+                setSurvey(epi);
+                break;
+            case "bmi":
+                setSurvey(bmi);
+                break;
+            case "vis":
+                setSurvey(vis);
+                break;
+            case "hea":
+                setSurvey(hea);
+                break;
+            case "mob":
+                setSurvey(mob);
+                break;
+            case "cog":
+                setSurvey(cog);
+                break;
+            case "upp":
+                setSurvey(upp);
+                break;
+            case "ins":
+                setSurvey(ins);
+                break;
+            case "pay":
+                setSurvey(pay);
+                break;
+            case "cvl":
+                setSurvey(cvl);
+                break;
+            case "dnc":
+                setSurvey(dnc);
+                break;
+            case "utz":
+                setSurvey(utz);
+                break;
+            case "abh":
+                setSurvey(abh);
+                break;
+            case "tlh":
+                setSurvey(tlh);
+                break;
+            case "pmd":
+                setSurvey(pmd);
+                break;
+            case "ims":
+                setSurvey(ims);
+                break;
+            case "ptc":
+                setSurvey(ptc);
+                break;
+            case "anx":
+                setSurvey(anx);
+                break;
+            case "dep":
+                setSurvey(dep);
+                break;
+            case "mhc":
+                setSurvey(mhc);
+                break;
+            case "phq":
+                setSurvey(phq);
+                break;
+            case "gad":
+                setSurvey(gad);
+                break;
+            case "cig":
+                setSurvey(cig);
+                break;
+            case "otb":
+                setSurvey(otb);
+                break;
+            case "aqs":
+                setSurvey(aqs);
+                break;
+            case "phy":
+                setSurvey(phy);
+                break;
+            case "wlk":
+                setSurvey(wlk);
+                break;
+            case "cpa":
+                setSurvey(cpa);
+                break;
+            case "slp":
+                setSurvey(slp);
+                break;
+            case "dnu":
+                setSurvey(dnu);
+                break;
+            case "cih":
+                setSurvey(cih);
+                break;
+            case "gni":
+                setSurvey(gni);
+                break;
+            case "mar":
+                setSurvey(mar);
+                break;
+            case "vet":
+                setSurvey(vet);
+                break;
+            case "nat":
+                setSurvey(nat);
+                break;
+            case "sch":
+                setSurvey(sch);
+                break;
+            case "emp":
+                setSurvey(emp);
+                break;
+            case "inc":
+                // Add universe logic for "inc" survey
+                setSurvey(inc);
+                break;
+            case "foo":
+                // Add universe logic for "foo" survey
+                setSurvey(foo);
+                break;
+            case "fds":
+                setSurvey(fds);
+                break;
+            case "hou":
+                setSurvey(hou);
+                break;
+            case "tbh":
+                setSurvey(tbh);
+                break;
+            case "tel":
+                setSurvey(tel);
+                break;
+            case "dld":
+                setSurvey(dld);
+                break;
+            case "imm":
+                setSurvey(imm);
+                break;
+            case "cvv":
+                setSurvey(cvv);
+                break;
+            case "hpv":
+                setSurvey(hpv);
+                break;
+            case "sdq":
+                setSurvey(sdq);
+                break;
+            case "sle":
+                setSurvey(sle);
+                break;
+            case "bly":
+                setSurvey(bly);
+                break;
+            case "tbi":
+                setSurvey(tbi);
+                break;
+            case "nhc":
+                setSurvey(nhc);
+                break;
+            case "scr":
+                setSurvey(scr);
+                break;
+            case "fem":
+                setSurvey(fem);
+                break;
+            // Handle default case if needed
+            default:
+                setSurvey({});
+                break;
+        };
+
+    }, [surveyModule]);
+
+    const saveResults = function() {
+
+        const data = surveyModel.data;
+        window.localStorage.setItem(surveyStorageKey, JSON.stringify(data));
+        console.log("Saved results of survey in local storage.");
+
+    }
+
+    const sendResultstoBackend = useCallback(async (sender) => {
+
+        const submissionReq = await fetch(`http://localhost:3001/patient/${id}/modules/${surveyModule}`, {
+            headers: {
+                "Content-Type": "application/json"
+            },
+            method: "PUT",
+            body: JSON.stringify(sender.data),
+            credentials: "include"
+        });
+
+        console.log(sender.data);
+        const submission = await submissionReq.json();
+        console.log(submission);
+        window.localStorage.setItem(surveyStorageKey, "");
+
+        if (submission) {
+
+            return true;
+
+        }
+
+        return false;
+
+    }, []);
+
+    surveyModel.onValueChanged.add(saveResults);
+    surveyModel.onComplete.add(sendResultstoBackend);
+
+    console.log(data);
+
+    if (window.localStorage.getItem(surveyStorageKey)) {
+
+        surveyModel.data = JSON.parse(window.localStorage.getItem(surveyStorageKey));
+
+    }
+
+    return (
+        <>
+        <Grid container direction="column" minHeight="5vh">
+            <Typography variant="h4" component="h2">
+                {data?.patient?.patient?.firstName}{data?.patient?.patient?.lastName ? `${data?.patient?.patient?.lastName}'s ${surveyModule} Module` : `'s ${surveyModule} Module`}
+            </Typography>
+            <Typography variant="h5" component="h3">
+                Surveyee ID: {data?.patient?.patient?._id}
+            </Typography>
+            <Typography variant="h5" component="h3">
+                Survey Key: {surveyStorageKey}
+            </Typography>
+        </Grid>
+        <Grid maxHeight="100vh">
+            <Survey model={surveyModel} />
+        </Grid>
+        </>
+    );
+
+
+};
+
+export default AccountSurvey;

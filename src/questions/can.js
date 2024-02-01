@@ -2,7 +2,7 @@ export const can = [
     {
         type: "radiogroup",
         name: "CANEV_A",
-        title: "Have you EVER been told by a doctor or other health professional that you had... Cancer or a malignancy of any kind?",
+        title: "Have you EVER been told by a doctor or other health professional that you had cancer or a malignancy of any kind?",
         isRequired: true,
         colCount: 2,
         choices: [
@@ -180,7 +180,7 @@ export const can = [
     {
         type: "text",
         name: "CANAGE3_A",
-        title: "How old were you when a doctor or other health professional first told you that you had CANKIND3?",
+        title: "How old were you when a doctor or other health professional first told you that you had cancer?",
         isRequired: true,
         inputType: "number",
         validators: [

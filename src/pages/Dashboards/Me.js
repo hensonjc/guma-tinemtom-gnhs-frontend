@@ -1,0 +1,108 @@
+import Grid from '@mui/material/Unstable_Grid2';
+import FormControl from '@mui/material/FormControl';
+import Button from '@mui/material/Button';
+import TextField from '@mui/material/TextField';
+
+import useSWR from 'swr';
+
+import { useState, useEffect } from "react";
+
+import Loading from '../../components/Loading';
+import Error from '../Error';
+
+function Me({ link }) {
+
+    const [ password, setPassword ] = useState("");
+    const [ confirmPassword, setConfirmPassword ] = useState("");
+    const [ email, setEmail ] = useState("");
+    const [ username, setUsername ] = useState("");
+
+    useEffect(() => {
+
+        async function fetchMe() {
+
+            const meReq = await fetch(`${link}/me`, {
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                credentials: "include",
+                method: "GET"
+            });
+    
+            const me = await meReq.json();
+    
+            setEmail(me.account.email);
+            setUsername(me.account.username);
+
+        };
+        
+        fetchMe();
+
+    }, [])
+
+    async function fetcher() {
+
+        const meReq = await fetch(`${link}/me`, {
+            headers: {
+                "Content-Type": "application/json"
+            },
+            credentials: "include",
+            method: "POST",
+            body: password === confirmPassword && password ? JSON.stringify({
+                username,
+                email,
+                password
+            }) : JSON.stringify({
+                username,
+                email
+            })
+        });
+
+        const me = await meReq.json();
+
+        
+
+    }
+
+    const { data, isLoading, error, mutate } = useSWR(`/api/me`, fetcher, {
+        revalidateIfStale: false, revalidateOnFocus: false, 
+        revalidateOnReconnect: false, revalidateOnMount: false, 
+        keepPreviousData: false
+    });
+
+    if (isLoading) return <Loading />;
+    if (error) return <Error />;
+
+    return (
+        <Grid container direction="column" rowSpacing={2}>
+            <Grid>
+                <h2>Me</h2>
+            </Grid>
+            <Grid>
+                <FormControl>
+                    <Grid>
+                        <TextField value={email} onChange={(e) => setEmail(e.target.value)} label="Email" type="email" variant="outlined" />
+                    </Grid>
+                    <Grid>
+                        <TextField value={username} onChange={(e) => setUsername(e.target.value)} label="Username" type="text" variant="outlined" />
+                    </Grid>
+                    <Grid>
+                        <TextField value={password} onChange={(e) => setPassword(e.target.value)} label="Password" type="password" variant="outlined" />
+                    </Grid>
+                    <Grid>
+                        <TextField value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} label="Confirm Password" type="password" variant="outlined" />
+                    </Grid>
+                    <Grid>
+                        <Button variant="outlined" type="submit" onClick={(e) => {
+                            e.preventDefault();
+                            mutate();
+                        }} disabled={!((email && username && !password && !confirmPassword) || (email && username && (password === confirmPassword) && (password.length > 7)))}>Submit</Button>
+                    </Grid>
+                </FormControl>
+            </Grid>
+        </Grid>
+    );
+
+};
+
+export default Me;

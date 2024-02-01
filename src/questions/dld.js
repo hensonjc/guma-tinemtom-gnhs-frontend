@@ -150,7 +150,7 @@ export const dld = [
     {
         type: "radiogroup",
         name: "ASDNW_C",
-        title: "Does [CHILD'S NAME] currently have Autism, Asperger's disorder, pervasive developmental disorder, or autism spectrum disorder?",
+        title: "Does your child currently have Autism, Asperger's disorder, pervasive developmental disorder, or autism spectrum disorder?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -180,7 +180,7 @@ export const dld = [
     {
         type: "radiogroup",
         name: "DDEV_C",
-        title: "Has a doctor or other health professional ever told you that [CHILD'S NAME] had any other developmental delay?",
+        title: "Has a doctor or other health professional ever told you that your child had any other developmental delay?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -239,7 +239,7 @@ export const dld = [
     {
         type: "radiogroup",
         name: "LDEV_C",
-        title: "Has a representative from a school or a health professional ever told you that [CHILD'S NAME] had a learning disability?",
+        title: "Has a representative from a school or a health professional ever told you that your child had a learning disability?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -268,7 +268,7 @@ export const dld = [
     {
         type: "radiogroup",
         name: "LDNW_C",
-        title: "Does [CHILD'S NAME] currently have a learning disability?",
+        title: "Does your child currently have a learning disability?",
         isRequired: true,
         colCount: 1,
         choices: [

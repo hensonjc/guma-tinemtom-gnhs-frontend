@@ -60,7 +60,7 @@ export const otb = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{CIGAREV_A} == 1 && {AGE} >= 18", // Adjust this condition based on your survey logic
+        visibleIf: "{CIGAREV_A} == 1=", // Adjust this condition based on your survey logic
         // Universe logic: Sample adults 18+ who have ever smoked a regular cigar, cigarillo, or filtered cigar
     },
     {

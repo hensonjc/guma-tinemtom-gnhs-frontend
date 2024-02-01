@@ -56,7 +56,7 @@ export const bmi = [
             { value: "97", text: "Refused" },
             { value: "99", text: "Don't Know" }
         ],
-        visibleIf: "{HEIGHTFT_A} != 'M' && {HEIGHTFT_A} != '97' && {HEIGHTFT_A} != '99' && {age} >= 18", // Assuming respondents are adults (18+) and height in feet is provided
+        visibleIf: "{HEIGHTFT_A} != 'M' && {HEIGHTFT_A} != '97' && {HEIGHTFT_A} != '99'", // Assuming respondents are adults (18+) and height in feet is provided
         // Skip logic can be implemented here if needed.
     },
     {

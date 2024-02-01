@@ -3,7 +3,7 @@ export const sle = [
     {
         type: "radiogroup",
         name: "VIOLENEV_C",
-        title: "Has your child ever been the victim of violence or witnessed violence in ^hisher_C neighborhood?",
+        title: "Has your child ever been the victim of violence or witnessed violence in his/her neighborhood?",
         isRequired: true,
         colCount: 1,
         choices: [

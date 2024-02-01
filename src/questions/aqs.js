@@ -72,7 +72,7 @@ export const aqs = [
         name: "DRK12MN_A",
         title: "During the past 12 months, how many days per week, per month, or per year did you drink any type of alcoholic beverage?",
         description: "Alcohol includes beer, wine, wine coolers, liquors such as vodka, whiskey or rum, mixed drinks or cocktails with alcohol, and any other type of alcoholic drink.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the number of days (0-365)",
         validators: [
             {
@@ -128,7 +128,7 @@ export const aqs = [
         name: "DRKAVG12M_A",
         title: "During the past 12 months, on those days that you drank alcoholic beverages, on average, how many DRINKS did you have?",
         description: "When counting number of drinks, one drink is equal to a 12-ounce beer, a 5-ounce glass of wine, or one shot or 1.5 ounces of liquor. A larger 40-ounce beer would count as 3 drinks, or a cocktail drink with 2 shots would count as 2 drinks.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the number of drinks (01-95)",
         validators: [
             {
@@ -243,7 +243,7 @@ export const aqs = [
         name: "DRKBNG30D_A",
         title: "During the past 30 days, how many times did you have ^BINGE drinks on an occasion?",
         description: "A drinking occasion is considered to be approximately two hours.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the number of times (00-60)",
         validators: [
             {
