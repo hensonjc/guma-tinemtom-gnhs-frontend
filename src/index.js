@@ -38,7 +38,7 @@ const router = createBrowserRouter([
       {path: "/dashboard/account/:id", element: <Account link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/household/:id", element: <Household link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/surveyee/:id", element: <Surveyee link={constants.BACKEND_ADDRESS} />},
-      {path: "/dashboard/surveyee/:id/survey/:surveyModule", element: <AccountSurvey />},
+      {path: "/dashboard/surveyee/:id/survey/:surveyModule", element: <AccountSurvey link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/data", element: <Data link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/logs", element: <Logs link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/me", element: <Me link={constants.BACKEND_ADDRESS} />},,

@@ -75,7 +75,7 @@ import { nhc } from '../../questions/nhc';
 import { scr } from '../../questions/scr';
 import { fem } from '../../questions/fem';
 
-function AccountSurvey() {
+function AccountSurvey({ link }) {
 
     const { surveyModule, id } = useParams();
     const [ survey, setSurvey ] = useState({});
@@ -85,7 +85,7 @@ function AccountSurvey() {
 
     const fetcher = async function() {
 
-        const patientReq = await fetch(`http://localhost:3001/patient/${id}`, { credentials: "include" });
+        const patientReq = await fetch(`${link}/patient/${id}`, { credentials: "include" });
         
         const patient = await patientReq.json();
 
@@ -307,7 +307,7 @@ function AccountSurvey() {
 
     const sendResultstoBackend = useCallback(async (sender) => {
 
-        const submissionReq = await fetch(`http://localhost:3001/patient/${id}/modules/${surveyModule}`, {
+        const submissionReq = await fetch(`${link}/patient/${id}/modules/${surveyModule}`, {
             headers: {
                 "Content-Type": "application/json"
             },
