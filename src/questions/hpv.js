@@ -35,7 +35,7 @@ export const hpv = [
         name: "SHTHPVAGE_C",
         title: "How old was your child when they received their first HPV shot?",
         inputType: "number",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",

@@ -68,7 +68,7 @@ export const gni = [
         type: "text",
         name: "GENDSPEC1_A",
         title: "How would you describe yourself?",
-        isRequired: true,
+        isRequired: false,
         requiredErrorText: "Please provide a description.",
         visibleIf: "{GENDER1_A} == '3'", // Assuming 'AGE_A' represents the age of the respondent
         // Universe logic for Sample Adults 18+ is applied using the visibleIf condition.
@@ -115,7 +115,7 @@ export const gni = [
         type: "text",
         name: "GENDSPEC2_A",
         title: "How would you describe yourself?",
-        isRequired: true,
+        isRequired: false,
         requiredErrorText: "Please provide a description.",
         visibleIf: "{GENDER2_A} == 4", // Assuming 'AGE_A' represents the age of the respondent and 'GENDER2_A' refers to the question where the respondent answered "None of these" for gender identification
         // Universe logic for Sample Adults 18+ who answered that they identify their gender as none of the options is applied using the visibleIf condition.

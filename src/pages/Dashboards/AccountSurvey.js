@@ -61,6 +61,8 @@ import { hou } from '../../questions/hou';
 import { tbh } from '../../questions/tbh';
 import { tel } from '../../questions/tel';
 
+import { gout } from '../../questions/gout';
+
 // Child Surveys
 
 import { dld } from '../../questions/dld';
@@ -289,7 +291,9 @@ function AccountSurvey({ link }) {
             case "fem":
                 setSurvey(fem);
                 break;
-            // Handle default case if needed
+            case "gout":
+                setSurvey(gout);
+                break;
             default:
                 setSurvey({});
                 break;

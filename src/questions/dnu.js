@@ -3,7 +3,7 @@ export const dnu = [
         type: "text",
         name: "SODANO_A",
         title: "During the past month, how often did you drink REGULAR SODA or pop that contains sugar? Do NOT include diet soda. You can tell me per day, per week, or per month.",
-        isRequired: true,
+        isRequired: false,
         inputType: "text",
         inputMask: "999", // Restricts input to a three-digit number
         requiredErrorText: "Please indicate how often you drank regular soda containing sugar in the past 30 days.",
@@ -67,7 +67,7 @@ export const dnu = [
         type: "text",
         name: "FRJUICNO_A",
         title: "How often did you drink 100% PURE fruit juice in the past month?",
-        isRequired: true,
+        isRequired: false,
         inputType: "text",
         inputMask: "999", // Restricts input to a three-digit number
         requiredErrorText: "Please indicate how often you drank regular soda containing sugar in the past 30 days.",
@@ -131,7 +131,7 @@ export const dnu = [
         title: "During the past month, how often did you drink coffee or tea that had sugar or honey added to it?",
         inputType: "text",
         placeHolder: "Enter frequency (e.g., per day, per week, per month)",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "text",
@@ -191,7 +191,7 @@ export const dnu = [
         title: "How often did you drink SPORTS and ENERGY drinks such as Gatorade®, Red Bull®, and Vitamin water® in the past month?",
         inputType: "text",
         placeHolder: "Enter frequency (e.g., per day, per week, per month)",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",
@@ -255,7 +255,7 @@ export const dnu = [
         title: "How often did you drink sweetened fruit drinks, such as Kool-aid®, cranberry, and lemonade in the past month?",
         inputType: "text",
         placeHolder: "Enter frequency (e.g., per day, per week, per month)",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",

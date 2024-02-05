@@ -222,7 +222,7 @@ export const imm = [
         name: "FLUVAC2Y_C",
         title: "Enter the year of your child's next most recent flu vaccine",
         inputType: "number",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",

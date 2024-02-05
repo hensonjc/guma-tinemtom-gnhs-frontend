@@ -231,7 +231,7 @@ export const ims = [
         name: "CVDVAC1M_A",
         title: "During what month did you receive your most recent COVID-19 vaccination?",
         inputType: "text",
-        isRequired: true,
+        isRequired: false,
         requiredErrorText: "Please enter the month of your most recent COVID-19 vaccination.",
         validators: [
             {
@@ -250,7 +250,7 @@ export const ims = [
         name: "CVDVAC1Y_A",
         title: "Enter year of most recent COVID-19 vaccination.",
         inputType: "number",
-        isRequired: true,
+        isRequired: false,
         requiredErrorText: "Please enter the year of your most recent COVID-19 vaccination.",
         validators: [
             {
@@ -269,7 +269,7 @@ export const ims = [
         name: "CVDVAC2M_A",
         title: "During what month and year did you receive your next most recent COVID-19 vaccination? Enter month of the next most recent COVID-19 vaccination.",
         inputType: "text",
-        isRequired: true,
+        isRequired: false,
         requiredErrorText: "Please enter the month of your next most recent COVID-19 vaccination.",
         validators: [
             {
@@ -288,7 +288,7 @@ export const ims = [
         name: "CVDVAC2Y_A",
         title: "Enter year of next most recent COVID-19 vaccination.",
         inputType: "number",
-        isRequired: true,
+        isRequired: false,
         requiredErrorText: "Please enter the year of your next most recent COVID-19 vaccination.",
         validators: [
             {
@@ -732,7 +732,7 @@ export const ims = [
         inputType: "number",
         name: "SHTHPVAGE_A",
         title: "How old were you when you received your first HPV shot?",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter age",
         validators: [
             {

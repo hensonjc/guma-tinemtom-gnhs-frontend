@@ -5,7 +5,7 @@ export const slp = [
         name: "SLPHOURS_A",
         title: "On average, how many hours of sleep do you get in a 24-hour period?",
         description: "Enter hours in whole numbers, rounding 30 minutes (1/2 hour) or more UP to the next whole hour and dropping 29 or fewer minutes.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter hours (01-24)",
         validators: [
             {

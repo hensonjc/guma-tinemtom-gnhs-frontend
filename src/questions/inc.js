@@ -269,7 +269,7 @@ export const inc = [
         name: "INCTOTAL_A",
         title: "What is your best estimate of your total income from all sources, before taxes, in the last year? Enter '999995' if the reported income is $999,995 or greater.",
         inputType: "number",
-        isRequired: true,
+        isRequired: false,
         min: 0,
         max: 999995,
         requiredErrorText: "Please enter your total income.",

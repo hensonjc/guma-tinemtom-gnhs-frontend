@@ -59,6 +59,8 @@ import { hou } from '../questions/hou';
 import { tbh } from '../questions/tbh';
 import { tel } from '../questions/tel';
 
+import { gout } from '../questions/gout';
+
 // Child
 
 import { dld } from '../questions/dld';
@@ -158,7 +160,8 @@ function Surveys() {
                             { name: "fds", items: [...fds] },
                             { name: "hou", items: [...hou] },
                             { name: "tbh", items: [...tbh] },
-                            { name: "tel", items: [...tel] }
+                            { name: "tel", items: [...tel] },
+                            { name: "gout", items: [...gout]}
                     ]} onChange={(e) => {setSurveyQuestions(e.items); setTitle(`Adult - ${e.name}`);}}/>
 
                 </Grid>

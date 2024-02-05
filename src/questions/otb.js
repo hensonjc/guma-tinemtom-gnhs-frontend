@@ -67,7 +67,7 @@ export const otb = [
         type: "text",
         name: "CIGAR30D_A",
         title: "On how many of the past 30 days have you smoked a regular cigar, cigarillo, or little filtered cigar?",
-        isRequired: true,
+        isRequired: false,
         inputType: "number",
         autoComplete: "number",
         requiredErrorText: "Please enter a number between 0 and 30.",

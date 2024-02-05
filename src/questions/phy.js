@@ -5,7 +5,7 @@ export const phy = [
         name: "MODN_A",
         title: "How often do you do MODERATE-INTENSITY LEISURE-TIME physical activities?",
         description: "Moderate-intensity activities cause moderate increases in breathing or heart rate.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the frequency (000-995)",
         validators: [
             {
@@ -65,7 +65,7 @@ export const phy = [
         name: "MODLN_A",
         title: "About how long do you do these moderate leisure-time physical activities each time?",
         description: "Moderate-intensity activities cause moderate increases in breathing or heart rate.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the duration (001-995)",
         validators: [
             {
@@ -86,7 +86,7 @@ export const phy = [
         name: "MODLN_A",
         title: "About how long do you do these moderate leisure-time physical activities each time?",
         description: "Moderate-intensity activities cause moderate increases in breathing or heart rate.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the duration (001-995)",
         validators: [
             {
@@ -107,7 +107,7 @@ export const phy = [
         name: "VIGN_A",
         title: "How often do you do VIGOROUS-INTENSITY LEISURE-TIME physical activities?",
         description: "Vigorous-intensity activities cause large increases in breathing or heart rate.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the frequency (000-995)",
         validators: [
             {
@@ -167,7 +167,7 @@ export const phy = [
         name: "VIGLN_A",
         title: "About how long do you do these vigorous leisure-time physical activities each time?",
         description: "Vigorous-intensity activities cause large increases in breathing or heart rate.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the duration (001-995)",
         validators: [
             {
@@ -219,7 +219,7 @@ export const phy = [
         name: "STRN_A",
         title: "How often do you do LEISURE-TIME physical activities specifically designed to STRENGTHEN your muscles?",
         description: "Including activities like sit-ups, push-ups, or lifting weights.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the frequency (000-995)",
         validators: [
             {

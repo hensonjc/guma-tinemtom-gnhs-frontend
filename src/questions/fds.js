@@ -136,7 +136,7 @@ export const fds = [
         inputType: "number",
         name: "FDSSKIPDYS_A",
         title: "In the last 30 days, how many days did this happen?",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",
@@ -275,7 +275,7 @@ export const fds = [
         inputType: "number",
         name: "FDSNEDAYS_A",
         title: "In the last 30 days, how many days did this happen?",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",

@@ -214,7 +214,7 @@ export const utz = [
         inputType: "number",
         name: "URGENT12M_A",
         title: "During the past 12 months, how many times have you gone to an urgent care center or a clinic in a drug store or grocery store about your health?",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter number of visits",
         validators: [
             {

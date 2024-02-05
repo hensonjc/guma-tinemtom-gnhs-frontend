@@ -162,7 +162,7 @@ export const ins =  [
         type: "comment",
         name: "MCANAME_A",
         title: "What is the name of your Medicare Advantage or Medicare HMO plan?",
-        isRequired: true,
+        isRequired: false,
         inputType: "text",
         placeHolder: "Enter the name of your plan",
         visibleIf: "{HICOV_A} == '1' && {HIKIND_A} contains '02' && ({MCCHOICE_A} == '1' || {MCCHOICE_A} == '9' || {MCCHOICE_A} == '7' || {MCHMO_A} == '1' || {MCHMO_A} == '9' || {MCHMO_A} == '7')", // Assuming 'HICOV_A' represents whether the respondent is covered by any health insurance or health care plan, 'HIKIND_A' contains the previous insurance types selected, 'MCCHOICE_A' contains the respondent's Medicare Advantage plan enrollment, 'MCHMO_A' contains the respondent's Medicare HMO arrangement
@@ -236,7 +236,7 @@ export const ins =  [
         type: "text",
         name: "HIPNAM2_A",
         title: "What is the name of that private health insurance plan?",
-        isRequired: true,
+        isRequired: false,
         visibleIf: "{MORPLAN_A} == '1'", // Assuming 'MORPLAN_A' represents coverage by other private health insurance plans
         // Skip logic can be implemented here if needed.
         inputType: "text",
@@ -313,7 +313,7 @@ export const ins =  [
         type: "text",
         name: "PLNWKSP_A",
         title: "How was this plan obtained?",
-        isRequired: true,
+        isRequired: false,
         inputType: "text",
         visibleIf: "{HICOV_A} == '1' && {HIKIND_A} contains '01' && ({PLNWRK_A} == '5' || {PLNWRK_A} == '97' || {PLNWRK_A} == '99')", // Assuming 'HICOV_A' represents health insurance coverage, 'HIKIND_A' indicates the type of insurance, 'PLNWRK_A' contains the manner of obtaining the plan
         // Skip logic can be implemented here if needed.
@@ -359,8 +359,8 @@ export const ins =  [
     {
         type: "text",
         name: "HICOSTN_A",
-        title: "{Do you/Does your family} currently spend for health insurance premiums for {this plan/this first plan/this second plan}?",
-        isRequired: true,
+        title: "Do you/Does your family currently spend for health insurance premiums for {this plan/this first plan/this second plan}?",
+        isRequired: false,
         inputType: "number",
         placeHolder: "Enter the amount",
         rangeMin: 1,
@@ -503,7 +503,7 @@ export const ins =  [
         type: "comment",
         name: "OGNAME_A",
         title: "Earlier I recorded that you are covered by another government program. What is the name of the plan?",
-        isRequired: true,
+        isRequired: false,
         inputType: "text",
         placeHolder: "Enter the name of the plan",
         maxLength: 500,
@@ -847,7 +847,7 @@ export const ins =  [
         type: "comment",
         name: "RSNHIOTHSP_A",
         title: "What is your other reason for not having coverage?",
-        isRequired: true,
+        isRequired: false,
         inputType: "text",
         maxLength: 500,
         placeHolder: "Type your response here",
@@ -886,7 +886,7 @@ export const ins =  [
         type: "text",
         name: "HINOTMYR_A",
         title: "In the past 12 months, about how many months were you without coverage?",
-        isRequired: true,
+        isRequired: false,
         inputType: "number",
         min: 1,
         max: 12,

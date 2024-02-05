@@ -89,7 +89,8 @@ function Surveyee({ link }) {
         "tbi",
         "nhc",
         "scr",
-        "fem"
+        "fem",
+        "gout"
       ];
 
       const style = {

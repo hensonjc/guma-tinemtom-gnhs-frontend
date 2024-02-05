@@ -80,7 +80,7 @@ export const bmi = [
         inputType: "number",
         name: "HEIGHTCM_A",
         title: "Enter centimeters.",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",
@@ -95,12 +95,12 @@ export const bmi = [
     {
         type: "text",
         name: "WEIGHTLB_A",
-        title: "Enter weight in pounds or 'M' for metric.",
-        isRequired: true,
+        title: "Enter weight in pound or 'M' for metric.",
+        isRequired: false,
         validators: [
             {
                 type: "expression",
-                expression: "({value} === 'M') || (parseFloat({value}) >= 50 && parseFloat({value}) <= 500)",
+                expression: "(parseFloat({value}) >= 50 && parseFloat({value}) <= 500)",
                 text: "Please enter a valid weight between 50 and 500 pounds or 'M' for metric."
             }
         ],
@@ -111,7 +111,7 @@ export const bmi = [
         type: "text",
         name: "WEIGHTKG_A",
         title: "Enter weight in kilograms.",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "expression",

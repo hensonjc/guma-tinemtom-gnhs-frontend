@@ -61,7 +61,7 @@ export const can = [
         type: "text",
         name: "CANAGE1_A",
         title: "How old were you when a doctor or other health professional first told you that you had said cancer?",
-        isRequired: true,
+        isRequired: false,
         inputType: "number",
         validators: [
             {
@@ -121,7 +121,7 @@ export const can = [
         type: "text",
         name: "CANAGE2_A",
         title: "How old were you when a doctor or other health professional first told you that you had said cancer?",
-        isRequired: true,
+        isRequired: false,
         inputType: "number",
         validators: [
             {
@@ -181,7 +181,7 @@ export const can = [
         type: "text",
         name: "CANAGE3_A",
         title: "How old were you when a doctor or other health professional first told you that you had cancer?",
-        isRequired: true,
+        isRequired: false,
         inputType: "number",
         validators: [
             {

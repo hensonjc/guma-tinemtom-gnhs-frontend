@@ -36,7 +36,7 @@ export const wlk = [
         inputType: "number",
         name: "WLKTRANDAY_A",
         title: "In the past 7 days, how many days did you walk for transportation?",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the number of days (01-07)",
         validators: [
             {
@@ -89,7 +89,7 @@ export const wlk = [
         name: "WLKLEISDAY_A",
         title: "In the past 7 days, how many days did you walk for leisure or exercise?",
         description: "Exclude walking for transportation purposes.",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter the number of days (01-07)",
         validators: [
             {

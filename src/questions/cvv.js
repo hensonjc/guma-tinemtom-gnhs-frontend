@@ -142,7 +142,7 @@ export const cvv = [
         name: "CVDVAC1Y_C",
         title: "Enter the year of your child's most recent COVID-19 vaccination",
         inputType: "number",
-        isRequired: true,
+        isRequired: false,
         validators: [
             {
                 type: "numeric",

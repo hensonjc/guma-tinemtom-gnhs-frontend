@@ -48,7 +48,7 @@ export const dib = [
         type: "text",
         name: "DIBAGE_A",
         title: "How old were you when a doctor or other health professional FIRST told you that you had diabetes (not including gestational diabetes or prediabetes)?",
-        isRequired: true,
+        isRequired: false,
         inputType: "number",
         validators: [
             {
