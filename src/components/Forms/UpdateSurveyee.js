@@ -9,7 +9,6 @@ import { constants } from '../../utils/constants';
 import { useRef, useEffect, useState } from "react";
 
 import useSWR from "swr";
-import Loading from '../Loading';
 
 function UpdateSurveyee({ id, closer, prefilledData }) {
 

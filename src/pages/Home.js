@@ -11,7 +11,7 @@ function Home({ link }) {
                 </Grid>
             </Grid>
             <Grid container xs={12} justifyContent="center" alignItems="center">
-                <p style={{textAlign: "center"}}>Copyright 2023. All Rights Reserved</p>
+                <p style={{textAlign: "center"}}>v0.0.2 InDev</p>
             </Grid>
         </Grid>
     );

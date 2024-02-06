@@ -70,9 +70,9 @@ function Auth({ link, title }) {
                             mutate();
                         }}>{ loading ? <Loading /> : "Log In"}</Button>
                     </Grid>
-                    <Grid>
+                    {/* <Grid>
                         <Link to={"/forgotpassword"}><p>Forgot password?</p></Link>
-                    </Grid>
+                    </Grid> */}
             </Grid>
         </form>
         </>

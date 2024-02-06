@@ -58,8 +58,6 @@ function Dashboard({ link }) {
     if (error) return <Error message={"An unknown error occurred while loading the application."}/>;
     if (isLoading) return <Loading wholeScreen={true} />;
 
-    console.log(data);
-
     if (data.verifySession.authenticated === true)
     return (
         <>
