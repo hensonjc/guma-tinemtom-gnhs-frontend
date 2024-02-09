@@ -58,7 +58,7 @@ export const ims = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "true"
+        visibleIf: "{PREGFLUYR_A} == 1"
         // !!!!!!!!!!!!!!!! FEMALES ONLY!!!!!!!!!!!!!!!!!!!!!!!
         // Modify variables such as SEX_A, AGE_A, PREGNANT_A, PREGFLUYR_A based on your survey structure
     },

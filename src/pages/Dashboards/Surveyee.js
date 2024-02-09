@@ -27,70 +27,69 @@ function Surveyee({ link }) {
     const handleClose = () => {setOpen(false);};
 
     const importsArray = [
-        "chl",
-        "cvc",
-        "his",
-        "hyp",
-        "lsf",
-        "ast",
-        "can",
-        "dib",
-        "con",
-        "epi",
-        "bmi",
-        "vis",
-        "hea",
-        "mob",
-        "cog",
-        "upp",
-        "ins",
-        "pay",
-        "cvl",
-        "dnc",
-        "utz",
-        "abh",
-        "tlh",
-        "pmd",
-        "ims",
-        "ptc",
-        "anx",
-        "dep",
-        "mhc",
-        "phq",
-        "gad",
-        "cig",
-        "otb",
-        "aqs",
-        "phy",
-        "wlk",
-        "cpa",
-        "slp",
-        "dnu",
-        "cih",
-        "gni",
-        "mar",
-        "vet",
-        "nat",
-        "sch",
-        "emp",
-        "inc", // needs universe logic
-        "foo", // needs universe logic
-        "fds",
-        "hou",
-        "tbh",
-        "tel",
-        "dld",
-        "imm",
-        "cvv",
-        "hpv",
-        "sdq",
-        "sle",
-        "bly",
-        "tbi",
-        "nhc",
-        "scr",
-        "fem",
-        "gout"
+        { type : "chl", ageGroup: constants.ADULT_TYPE },
+        { type : "cvc", ageGroup: constants.ADULT_TYPE },
+        { type : "his", ageGroup: constants.BOTH_TYPE },
+        { type : "hyp", ageGroup: constants.ADULT_TYPE },
+        { type : "lsf", ageGroup: constants.BOTH_TYPE },
+        { type : "ast", ageGroup: constants.CHILD_TYPE },
+        { type : "can", ageGroup: constants.ADULT_TYPE },
+        { type : "dib", ageGroup: constants.BOTH_TYPE },
+        { type : "con", ageGroup: constants.ADULT_TYPE },
+        { type : "epi", ageGroup: constants.ADULT_TYPE },
+        { type : "bmi", ageGroup: constants.BOTH_TYPE },
+        { type : "vis", ageGroup: constants.BOTH_TYPE },
+        { type : "hea", ageGroup: constants.BOTH_TYPE },
+        { type : "cog", ageGroup: constants.BOTH_TYPE },
+        { type : "upp", ageGroup: constants.BOTH_TYPE },
+        { type : "ins", ageGroup: constants.BOTH_TYPE },
+        { type : "pay", ageGroup: constants.BOTH_TYPE },
+        { type : "cvl", ageGroup: constants.BOTH_TYPE },
+        { type : "dnc", ageGroup: constants.BOTH_TYPE },
+        { type : "utz", ageGroup: constants.BOTH_TYPE },
+        { type : "abh", ageGroup: constants.ADULT_TYPE },
+        { type : "tlh", ageGroup: constants.BOTH_TYPE },
+        { type : "pmd", ageGroup: constants.BOTH_TYPE },
+        { type : "ims", ageGroup: constants.ADULT_TYPE },
+        { type : "ptc", ageGroup: constants.BOTH_TYPE },
+        { type : "anx", ageGroup: constants.BOTH_TYPE },
+        { type : "dep", ageGroup: constants.BOTH_TYPE },
+        { type : "mhc", ageGroup: constants.BOTH_TYPE },
+        { type : "phq", ageGroup: constants.ADULT_TYPE },
+        { type : "gad", ageGroup: constants.ADULT_TYPE },
+        { type : "cig", ageGroup: constants.ADULT_TYPE },
+        { type : "otb", ageGroup: constants.ADULT_TYPE },
+        { type : "aqs", ageGroup: constants.ADULT_TYPE },
+        { type : "phy", ageGroup: constants.BOTH_TYPE },
+        { type : "wlk", ageGroup: constants.ADULT_TYPE },
+        { type : "cpa", ageGroup: constants.ADULT_TYPE },
+        { type : "slp", ageGroup: constants.BOTH_TYPE },
+        { type : "dnu", ageGroup: constants.ADULT_TYPE },
+        { type : "cih", ageGroup: constants.BOTH_TYPE },
+        { type : "gni", ageGroup: constants.ADULT_TYPE },
+        { type : "mar", ageGroup: constants.ADULT_TYPE },
+        { type : "vet", ageGroup: constants.ADULT_TYPE },
+        { type : "nat", ageGroup: constants.BOTH_TYPE },
+        { type : "sch", ageGroup: constants.BOTH_TYPE },
+        { type : "emp", ageGroup: constants.ADULT_TYPE },
+        { type : "inc", ageGroup: constants.BOTH_TYPE }, // needs universe logic
+        { type : "foo", ageGroup: constants.BOTH_TYPE }, // needs universe logic
+        { type : "fds", ageGroup: constants.BOTH_TYPE },
+        { type : "hou", ageGroup: constants.BOTH_TYPE },
+        { type : "tbh", ageGroup: constants.ADULT_TYPE },
+        { type : "tel", ageGroup: constants.BOTH_TYPE },
+        { type : "dld", ageGroup: constants.CHILD_TYPE },
+        { type : "imm", ageGroup: constants.CHILD_TYPE },
+        { type : "cvv", ageGroup: constants.CHILD_TYPE },
+        { type : "hpv", ageGroup: constants.CHILD_TYPE },
+        { type : "sdq", ageGroup: constants.CHILD_TYPE },
+        { type : "sle", ageGroup: constants.CHILD_TYPE },
+        { type : "bly", ageGroup: constants.CHILD_TYPE },
+        { type : "tbi", ageGroup: constants.CHILD_TYPE },
+        { type : "nhc", ageGroup: constants.CHILD_TYPE },
+        { type : "scr", ageGroup: constants.CHILD_TYPE },
+        { type : "fem", ageGroup: constants.BOTH_TYPE },
+        { type : "gout", ageGroup: constants.BOTH_TYPE }
       ];
 
       const style = {
@@ -226,7 +225,9 @@ function Surveyee({ link }) {
                 <Grid container justifyContent={"space-around"}>
                     { completedModules.length > 0 ? completedModules.map((value) => {
                         if (value.length < 1) return null;
-                        return <Grid xs={12} md={4} lg={3}><ModuleButton key={value} isCompleted={true} moduleName={value} link={`/dashboard/surveyee/${id}/survey/${value}`} /></Grid>
+                        if (parseInt(data?.surveyee?.patient?.age) >= 18 && value.ageGroup === constants.ADULT_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={true} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                        if (parseInt(data?.surveyee?.patient?.age) <= 17 && value.ageGroup === constants.CHILD_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={true} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                        if (value.ageGroup === constants.BOTH_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={true} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
                     }) : "No completed modules"
                     }
                 </Grid>
@@ -239,7 +240,9 @@ function Surveyee({ link }) {
                     {
                     importsArray.map((value) => {
                         if (completedModules.includes(value)) return null;
-                        return <Grid xs={12} md={4} lg={3}><ModuleButton key={value} isCompleted={false} moduleName={value} link={`/dashboard/surveyee/${id}/survey/${value}`} /></Grid>
+                        if (parseInt(data?.surveyee?.patient?.age) >= 18 && value.ageGroup === constants.ADULT_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                        if (parseInt(data?.surveyee?.patient?.age) <= 17 && value.ageGroup === constants.CHILD_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                        if (value.ageGroup === constants.BOTH_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
                     })
                     }
                 </Grid>

@@ -95,13 +95,14 @@ export const bmi = [
     {
         type: "text",
         name: "WEIGHTLB_A",
-        title: "Enter weight in pound or 'M' for metric.",
+        title: "Enter weight in pounds",
         isRequired: false,
         validators: [
             {
-                type: "expression",
-                expression: "(parseFloat({value}) >= 50 && parseFloat({value}) <= 500)",
-                text: "Please enter a valid weight between 50 and 500 pounds or 'M' for metric."
+                type: "numeric",
+                minValue: 50,
+                maxValue: 500,
+                text: "Please enter a valid weight between 50 and 500 pounds."
             }
         ],
         visibleIf: "{PREGNOW_A} != '1'", // Assuming respondents are adults (18+) and not pregnant
@@ -114,12 +115,13 @@ export const bmi = [
         isRequired: false,
         validators: [
             {
-                type: "expression",
-                expression: "parseFloat({value}) >= 23 && parseFloat({value}) <= 226",
+                type: "numeric",
+                minValue: 23,
+                maxValue: 226,
                 text: "Please enter a valid weight between 23 and 226 kilograms."
             }
         ],
-        visibleIf: "{WEIGHTLB_A} == 'M' && {PREGNOW_A} != '1'", // Assuming respondents are adults (18+) and not pregnant and provided weight in metric
+        visibleIf: "{WEIGHTLB_A} == null && {PREGNOW_A} != '1'", // Assuming respondents are adults (18+) and not pregnant and provided weight in metric
         // Skip logic can be implemented here if needed.
     }
 ];
