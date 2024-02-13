@@ -3,7 +3,7 @@ export const nat = [
         type: "radiogroup",
         name: "NATUSBORN_A",
         title: "Were you born in the United States or a U.S. territory?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -56,7 +56,7 @@ export const nat = [
         type: "radiogroup",
         name: "CITIZEN_A",
         title: "Are you a citizen of the United States?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -86,7 +86,7 @@ export const nat = [
         type: "radiogroup",
         name: "NATCTZN_A",
         title: "Were you born abroad to an American parent, born abroad and adopted by an American parent, or did you become a U.S. citizen by naturalization?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

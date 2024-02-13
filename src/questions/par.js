@@ -4,7 +4,7 @@ export const par = [
         type: "radiogroup",
         name: "RELCHPAR_C",
         title: "Are you the child's biological, adoptive, or step father/mother?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -42,7 +42,7 @@ export const par = [
         type: "radiogroup",
         name: "MARITAL_C",
         title: "^AreyouIspar married, living with a partner together as an unmarried (OR COMMON LAW) couple, or neither?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -76,7 +76,7 @@ export const par = [
         type: "radiogroup",
         name: "SPOUSLIV_C",
         title: "Does ^yourPARspouse (OR PARTNER) currently live in the household?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -106,7 +106,7 @@ export const par = [
         type: "radiogroup",
         name: "SPOUSEP_C",
         title: "Does your spouse (OR PARTNER) not live here because you and your spouse are legally separated?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -136,7 +136,7 @@ export const par = [
         type: "radiogroup",
         name: "EVRMARRIED_C",
         title: "Have you ever been married?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -166,7 +166,7 @@ export const par = [
         type: "radiogroup",
         name: "LEGALSTAT_C",
         title: "What is your current legal marital status?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -204,7 +204,7 @@ export const par = [
         type: "radiogroup",
         name: "WIDIVSEP_C",
         title: "Are you widowed, divorced, or separated?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -238,7 +238,7 @@ export const par = [
         type: "radiogroup",
         name: "PARBORN_C",
         title: "Were you born in the United States or a U.S. territory?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

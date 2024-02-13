@@ -3,7 +3,7 @@ export const vis = [
         type: "radiogroup",
         name: "WEARGLSS_A",
         title: "Do you wear glasses or contact lenses?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             "Yes",

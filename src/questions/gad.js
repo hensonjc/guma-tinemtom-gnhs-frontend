@@ -3,7 +3,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD71_A",
         title: "Over the last two weeks, how often have you been bothered by feeling nervous, anxious, or on edge?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -41,7 +41,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD72_A",
         title: "Over the last two weeks, how often have you been bothered by not being able to stop or control worrying?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -79,7 +79,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD73_A",
         title: "Over the last two weeks, how often have you been bothered by worrying too much about different things?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -117,7 +117,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD74_A",
         title: "Over the last two weeks, how often have you been bothered by trouble relaxing?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -155,7 +155,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD75_A",
         title: "Over the last two weeks, how often have you been bothered by being so restless that it's hard to sit still?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -193,7 +193,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD75_A",
         title: "Over the last two weeks, how often have you been bothered by being so restless that it's hard to sit still?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -231,7 +231,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD76_A",
         title: "Over the last two weeks, how often have you been bothered by becoming easily annoyed or irritable?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -269,7 +269,7 @@ export const gad = [
         type: "radiogroup",
         name: "GAD77_A",
         title: "Over the last two weeks, how often have you been bothered by feeling afraid as if something awful might happen?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

@@ -89,7 +89,17 @@ function AccountSurvey({ link }) {
     const fetcher = async function() {
 
         const patientReq = await fetch(`${link}/patient/${id}`, { credentials: "include" });
-        
+
+        if (surveyModule) {
+
+            const patientModuleReq = await fetch(`${link}/patient/${id}/modules/${surveyModule}`, { credentials: 'include' })
+            const patient = await patientReq.json();
+            const patientModule = await patientModuleReq.json();
+    
+            return { patient, patientModule }
+
+        }
+
         const patient = await patientReq.json();
 
         return { patient };

@@ -3,7 +3,7 @@ export const inc = [
         type: "radiogroup",
         name: "INCWRKO_A",
         title: "In the last year, did you receive income from wages, salaries, commissions, bonuses, tips, or self-employment?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -32,7 +32,7 @@ export const inc = [
         type: "radiogroup",
         name: "INCINTER_A",
         title: "In the last year, did you receive income from interest-bearing accounts or investments, dividends from stocks or mutual funds, net rental income, royalty income, or income from estates and trusts?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -61,7 +61,7 @@ export const inc = [
         type: "radiogroup",
         name: "INCSSRR_A",
         title: "In the last year, did you receive income from Social Security or Railroad Retirement?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -90,7 +90,7 @@ export const inc = [
         type: "radiogroup",
         name: "INCSSISSDI_A",
         title: "In the last year, did you receive Supplemental Security Income (SSI) or Social Security Disability Income (SSDI), which are different from Social Security?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -119,7 +119,7 @@ export const inc = [
         type: "radiogroup",
         name: "SSISSDIBTH_A",
         title: "Was this Supplemental Security Income (SSI), Social Security Disability Income (SSDI), or both?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -152,7 +152,7 @@ export const inc = [
         type: "radiogroup",
         name: "SSISSDIDSB_A",
         title: "Was this received as a disability benefit?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -181,7 +181,7 @@ export const inc = [
         type: "radiogroup",
         name: "INCWELF_A",
         title: "In the last year, did you receive any public assistance or welfare payments from the state or local welfare office?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -210,7 +210,7 @@ export const inc = [
         type: "radiogroup",
         name: "INCRETIRE_A",
         title: "In the last year, did you receive income from retirement, survivor, or disability pensions?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -239,7 +239,7 @@ export const inc = [
         type: "radiogroup",
         name: "INCOTHR_A",
         title: "In the last year, did you receive any other sources of taxable and/or non-taxable income such as VA payments from the Veterans Benefits Administration, unemployment compensation, child support, or alimony?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -288,7 +288,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC250PCT_A",
         title: "Was your total family income from all sources less than 250% of the poverty level or 250% of the poverty level or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -314,7 +314,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC138PCT_A",
         title: "Was your total family income from all sources less than 138% of the poverty level or 138% of the poverty level or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -340,7 +340,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC100PCT_A",
         title: "Was your total family income from all sources less than 100% of the poverty level or 100% of the poverty level or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -366,7 +366,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC200PCT_A",
         title: "Was your total family income from all sources less than 200% of the poverty level or 200% of the poverty level or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -392,7 +392,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC75K_A",
         title: "Was your total family income from all sources less than $75,000 or $75,000 or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -418,7 +418,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC100K_A",
         title: "Was your total family income from all sources less than $100,000 or $100,000 or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -445,7 +445,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC400PCT_A",
         title: "Was your total family income from all sources less than 400% of poverty threshold or 400% of poverty threshold or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -471,7 +471,7 @@ export const inc = [
         type: "radiogroup",
         name: "INC150K_A",
         title: "Was your total family income from all sources less than $150,000 or $150,000 or more?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

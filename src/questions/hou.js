@@ -4,7 +4,7 @@ export const hou = [
         type: "radiogroup",
         name: "HOUYRSLIV_A",
         title: "About how long have you lived at your current residence?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -46,7 +46,7 @@ export const hou = [
         type: "radiogroup",
         name: "HOUTENURE_A",
         title: "Is the house owned or rented by you or someone in your family?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -80,7 +80,7 @@ export const hou = [
         type: "radiogroup",
         name: "HOUGVASST_A",
         title: "Are you paying lower rent because the Federal, State, or local government is paying part of the cost?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

@@ -3,7 +3,7 @@ export const dep = [
         type: "radiogroup",
         name: "DEPFREQ_A",
         title: "How often do you feel depressed?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -45,7 +45,7 @@ export const dep = [
         type: "radiogroup",
         name: "DEPMED_A",
         title: "Do you take any medication for depression? (Prescription, traditional, or both)",
-        isRequired: true,
+        isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -83,7 +83,7 @@ export const dep = [
         type: "radiogroup",
         name: "DEPLEVEL_A",
         title: "Thinking about the last time you felt depressed, would you say you felt depressed?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [
             {

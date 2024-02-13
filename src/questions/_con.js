@@ -3,7 +3,7 @@ export const con = [
         type: "radiogroup",
         name: "COPDEV_A",
         title: "Have you EVER been told by a doctor or other health professional that you had Chronic Obstructive Pulmonary Disease (COPD), emphysema, or chronic bronchitis?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -18,7 +18,7 @@ export const con = [
         type: "radiogroup",
         name: "ARTHEV_A",
         title: "Have you EVER been told by a doctor or other health professional that you had some form of arthritis, rheumatoid arthritis, gout, lupus, or fibromyalgia?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -33,7 +33,7 @@ export const con = [
         type: "radiogroup",
         name: "DEMENEV_A",
         title: "Have you EVER been told by a doctor or other health professional that you had dementia, including Alzheimer's disease?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -48,7 +48,7 @@ export const con = [
         type: "radiogroup",
         name: "ANXEV_A",
         title: "Have you EVER been told by a doctor or other health professional that you had any type of anxiety disorder?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -63,7 +63,7 @@ export const con = [
         type: "radiogroup",
         name: "DEPEV_A",
         title: "Have you EVER been told by a doctor or other health professional that you had any type of depression?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },

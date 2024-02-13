@@ -3,7 +3,7 @@ export const mhc = [
         type: "radiogroup",
         name: "MHRX_A",
         title: "During the past 12 months, did you take any medication to help you with any other emotions or with your concentration, behavior, or mental health? (Prescription, traditional, or both)",
-        isRequired: true,
+        isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -41,7 +41,7 @@ export const mhc = [
         type: "radiogroup",
         name: "MHTHRPY_A",
         title: "During the past 12 months, did you receive counseling or therapy from a mental health professional such as a psychiatrist, psychologist, psychiatric nurse, or clinical social worker?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -71,7 +71,7 @@ export const mhc = [
         type: "radiogroup",
         name: "MHTPYNOW_A",
         title: "Are you currently receiving counseling or therapy from a mental health professional?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -101,7 +101,7 @@ export const mhc = [
         type: "radiogroup",
         name: "MHTHDLY_A",
         title: "During the past 12 months, have you delayed getting counseling or therapy from a mental health professional because of the cost?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -131,7 +131,7 @@ export const mhc = [
         type: "radiogroup",
         name: "MHTHND_A",
         title: "During the past 12 months, was there any time when you needed counseling or therapy from a mental health professional, but DID NOT GET IT because of the cost?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {

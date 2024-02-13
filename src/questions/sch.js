@@ -4,7 +4,7 @@ export const sch = [
         type: "radiogroup",
         name: "SCHCURENR_A",
         title: "Are you currently enrolled in or attending school?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

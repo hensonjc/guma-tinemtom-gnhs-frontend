@@ -4,7 +4,7 @@ export const aqs = [
         type: "radiogroup",
         name: "HPTOB3_A",
         title: "In the past 12 months, has a medical doctor, dentist, or other health professional ADVISED you to quit smoking or to quit using other kinds of tobacco?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -39,7 +39,7 @@ export const aqs = [
         name: "DRKLIFE_A",
         title: "In your ENTIRE LIFE, have you had at least 1 drink of any kind of alcohol, not counting small tastes or sips?",
         description: "Alcohol includes beer, wine, wine coolers, liquors such as vodka, whiskey or rum, mixed drinks or cocktails with alcohol, and any other type of alcoholic drink.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -91,7 +91,7 @@ export const aqs = [
         type: "radiogroup",
         name: "DRK12MTP_A",
         title: "Enter the time period for how often alcoholic beverages were consumed in the past year.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -148,7 +148,7 @@ export const aqs = [
         name: "DRK12ANYR_A",
         title: "In ANY ONE YEAR, have you had at least 12 drinks of any type of alcoholic beverage?",
         description: "One drink is equivalent to a 12-ounce beer, a 5-ounce glass of wine, or a drink with one shot (1.5 ounces) of liquor. A 40-ounce beer would count as 3 drinks or a cocktail drink with 2 shots would count as 2 drinks.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -179,7 +179,7 @@ export const aqs = [
         type: "radiogroup",
         name: "DRKBNG12M_A",
         title: "During the past 12 months, did you ever have binge drinks in a day?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -210,7 +210,7 @@ export const aqs = [
         type: "radiogroup",
         name: "DRKANY30D_A",
         title: "During the past 30 days, did you have at least one drink of any type of alcoholic beverage?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -262,7 +262,7 @@ export const aqs = [
         type: "radiogroup",
         name: "DRKADVISE1_A",
         title: "During the past 12 months, has a doctor, dentist, or other health professional ADVISED you to stop or cut down on your drinking?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

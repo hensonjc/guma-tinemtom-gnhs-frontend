@@ -3,7 +3,7 @@ export const dib = [
         type: "radiogroup",
         name: "PREDIB_A",
         title: "Has a doctor or other health professional EVER told you that you had prediabetes or borderline diabetes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -18,7 +18,7 @@ export const dib = [
         type: "radiogroup",
         name: "GESDIB_A",
         title: "Has a doctor or other health professional EVER told you that you had gestational diabetes, a type of diabetes that occurs ONLY during pregnancy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -33,7 +33,7 @@ export const dib = [
         type: "radiogroup",
         name: "DIBEV_A",
         title: "Has a doctor or other health professional EVER told you that you had diabetes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -64,7 +64,7 @@ export const dib = [
         type: "radiogroup",
         name: "DIBPILL_A",
         title: "Are you NOW taking diabetic pills to lower your blood sugar? These are sometimes called oral agents or oral hypoglycemic agents.",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -79,7 +79,7 @@ export const dib = [
         type: "radiogroup",
         name: "DIBINS_A",
         title: "Insulin can be taken by shot or pump. Are you NOW taking insulin?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -94,7 +94,7 @@ export const dib = [
         type: "radiogroup",
         name: "DIBINSTIME_A",
         title: "Thinking back to when you were first diagnosed with diabetes, how long was it before you started taking insulin?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Less than 1 month" },
@@ -111,7 +111,7 @@ export const dib = [
         type: "radiogroup",
         name: "DIBINSSTOP_A",
         title: "Since you started taking insulin, have you ever stopped taking it for more than 6 months?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -126,7 +126,7 @@ export const dib = [
         type: "radiogroup",
         name: "DIBINSSTYR_A",
         title: "Was this only during the first year after you were diagnosed with diabetes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -141,7 +141,7 @@ export const dib = [
         type: "radiogroup",
         name: "DIBTYPE_A",
         title: "According to your doctor or other health professional, what type of diabetes do you have? Is it type 1, type 2, or some other type? If you don't remember or weren't told, that's OK.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Type 1" },

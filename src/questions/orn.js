@@ -3,7 +3,7 @@ export const orn = [
         type: "radiogroup",
         name: "ORIENT_A",
         title: "Do you think of yourself as gay/lesbian; straight, that is, not gay/lesbian; bisexual; something else; or you don't know the answer?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

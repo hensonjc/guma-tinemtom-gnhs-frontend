@@ -3,7 +3,7 @@ export const cog = [
         type: "radiogroup",
         name: "COGMEMDFF_A",
         title: "Do you have difficulty remembering or concentrating? Would you say no difficulty, some difficulty, a lot of difficulty, or you cannot do this at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "No difficulty" },
@@ -20,7 +20,7 @@ export const cog = [
         type: "radiogroup",
         name: "COGTYPEDFF_A",
         title: "Is that a difficulty with remembering, concentrating, or both?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Difficulty remembering only" },

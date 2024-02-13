@@ -3,7 +3,7 @@ export const tbh = [
         type: "radiogroup",
         name: "TRANSPOR_A",
         title: "In the past 12 months, has a lack of reliable transportation kept you from medical appointments, meetings, work, or from getting things you needed for daily living?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

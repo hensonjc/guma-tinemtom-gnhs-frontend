@@ -3,7 +3,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ81_A",
         title: "Over the last two weeks, how often have you been bothered by little interest or pleasure in doing things?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -41,7 +41,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ82_A",
         title: "Over the last two weeks, how often have you been bothered by feeling down, depressed, or hopeless?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -79,7 +79,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ83_A",
         title: "Over the last two weeks, how often have you been bothered by trouble falling or staying asleep, or sleeping too much?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -117,7 +117,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ84_A",
         title: "Over the last two weeks, how often have you been bothered by feeling tired or having little energy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -155,7 +155,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ85_A",
         title: "Over the last two weeks, how often have you been bothered by poor appetite or overeating?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -193,7 +193,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ86_A",
         title: "Over the last two weeks, how often have you been bothered by feeling bad about yourself, or that you are a failure, or have let yourself or your family down?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -231,7 +231,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ87_A",
         title: "Over the last two weeks, how often have you been bothered by trouble concentrating on things, such as reading the newspaper or watching television?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -269,7 +269,7 @@ export const phq = [
         type: "radiogroup",
         name: "PHQ88_A",
         title: "Over the last two weeks, how often have you been bothered by moving or speaking so slowly that other people could have noticed? Or the opposite, being so fidgety or restless that you have been moving around a lot more than usual?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust the colCount as needed for the layout
         choices: [
             {

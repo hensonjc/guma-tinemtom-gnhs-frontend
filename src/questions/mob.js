@@ -3,7 +3,7 @@ export const mob = [
         type: "radiogroup",
         name: "DIFF_A",
         title: "Do you have difficulty walking or climbing steps? Would you say no difficulty, some difficulty, a lot of difficulty, or you cannot do this at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "No difficulty" },
@@ -20,7 +20,7 @@ export const mob = [
         type: "radiogroup",
         name: "EQUIP_A",
         title: "Do you use any equipment or receive help for getting around?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },

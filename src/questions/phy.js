@@ -24,7 +24,7 @@ export const phy = [
         type: "radiogroup",
         name: "MODTP_A",
         title: "Enter time period for moderate leisure-time physical activities.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -126,7 +126,7 @@ export const phy = [
         type: "radiogroup",
         name: "VIGTP_A",
         title: "Enter time period for vigorous leisure-time physical activities.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -186,7 +186,7 @@ export const phy = [
         type: "radiogroup",
         name: "VIGLTP_A",
         title: "Enter time period for length of vigorous leisure-time physical activities.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -238,7 +238,7 @@ export const phy = [
         type: "radiogroup",
         name: "STRTP_A",
         title: "Enter time period for strengthening activities.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

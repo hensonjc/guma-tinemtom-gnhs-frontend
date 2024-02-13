@@ -199,6 +199,7 @@ function Surveyee({ link }) {
                     <p>First Name: {data?.surveyee?.patient?.firstName} </p>
                     <p>Last Name: {data?.surveyee?.patient?.lastName} </p>
                     <p>Gender: {data?.surveyee?.patient?.gender} </p>
+                    <p>Age: {data?.surveyee?.patient?.age}</p>
                     <p>Created: {data?.surveyee?.patient?.createdAt}</p>
                     <p>Updated: {data?.surveyee?.patient?.updatedAt}</p>
                 </Grid>
@@ -225,9 +226,7 @@ function Surveyee({ link }) {
                 <Grid container justifyContent={"space-around"}>
                     { completedModules.length > 0 ? completedModules.map((value) => {
                         if (value.length < 1) return null;
-                        if (parseInt(data?.surveyee?.patient?.age) >= 18 && value.ageGroup === constants.ADULT_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={true} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
-                        if (parseInt(data?.surveyee?.patient?.age) <= 17 && value.ageGroup === constants.CHILD_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={true} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
-                        if (value.ageGroup === constants.BOTH_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={true} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                        return <Grid xs={12} md={4} lg={3}><ModuleButton key={value} isCompleted={true} moduleName={value} link={`/dashboard/surveyee/${id}/survey/${value}`} /></Grid>
                     }) : "No completed modules"
                     }
                 </Grid>
@@ -239,7 +238,7 @@ function Surveyee({ link }) {
                 <Grid container>
                     {
                     importsArray.map((value) => {
-                        if (completedModules.includes(value)) return null;
+                        if (completedModules.includes(value.type)) return null;
                         if (parseInt(data?.surveyee?.patient?.age) >= 18 && value.ageGroup === constants.ADULT_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
                         if (parseInt(data?.surveyee?.patient?.age) <= 17 && value.ageGroup === constants.CHILD_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
                         if (value.ageGroup === constants.BOTH_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>

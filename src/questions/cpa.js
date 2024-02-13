@@ -3,7 +3,7 @@ export const cpa = [
         type: "radiogroup",
         name: "ADVACTIVE_A",
         title: "During the past 12 months, has a doctor or other health professional ADVISED you to increase the amount of physical activity or exercise you get?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

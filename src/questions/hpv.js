@@ -4,7 +4,7 @@ export const hpv = [
         type: "radiogroup",
         name: "SHTHPV_C",
         title: "Has your child ever received an HPV shot or vaccine?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

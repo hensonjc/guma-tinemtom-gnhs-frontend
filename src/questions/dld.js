@@ -4,7 +4,7 @@ export const dld = [
         type: "radiogroup",
         name: "ADHDEV_C",
         title: "Has a doctor or other health professional ever told you that your child had Attention-Deficit/Hyperactivity Disorder (ADHD) or Attention-Deficit Disorder (ADD)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const dld = [
         type: "radiogroup",
         name: "ADHDNW_C",
         title: "Does your child currently have Attention-Deficit/Hyperactivity Disorder (ADHD) or Attention-Deficit Disorder (ADD)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const dld = [
         type: "radiogroup",
         name: "IDEV1_C",
         title: "Has a doctor or other health professional ever told you that your child had an intellectual disability?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -92,7 +92,7 @@ export const dld = [
         type: "radiogroup",
         name: "IDNW1_C",
         title: "Does your child currently have an intellectual disability?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -122,7 +122,7 @@ export const dld = [
         type: "radiogroup",
         name: "ASDEV_C",
         title: "Has a doctor or other health professional ever told you that your child had Autism, Asperger's disorder, pervasive developmental disorder, or autism spectrum disorder?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -151,7 +151,7 @@ export const dld = [
         type: "radiogroup",
         name: "ASDNW_C",
         title: "Does your child currently have Autism, Asperger's disorder, pervasive developmental disorder, or autism spectrum disorder?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -181,7 +181,7 @@ export const dld = [
         type: "radiogroup",
         name: "DDEV_C",
         title: "Has a doctor or other health professional ever told you that your child had any other developmental delay?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -210,7 +210,7 @@ export const dld = [
         type: "radiogroup",
         name: "DDNW_C",
         title: "Does your child still have this other developmental delay?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -240,7 +240,7 @@ export const dld = [
         type: "radiogroup",
         name: "LDEV_C",
         title: "Has a representative from a school or a health professional ever told you that your child had a learning disability?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -269,7 +269,7 @@ export const dld = [
         type: "radiogroup",
         name: "LDNW_C",
         title: "Does your child currently have a learning disability?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

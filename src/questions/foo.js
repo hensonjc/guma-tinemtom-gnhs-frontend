@@ -3,7 +3,7 @@ export const foo = [
         type: "radiogroup",
         name: "FSNAP12M_A",
         title: "At any time in the last 12 months did your family receive food stamp benefits?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const foo = [
         type: "radiogroup",
         name: "FSNAP30D_A",
         title: "Did ^YOUFAMLVHERE_A receive ^FSSNAPNM in the LAST 30 days?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const foo = [
         type: "radiogroup",
         name: "FWIC12M_A",
         title: "At any time in the last 12 months did your family receive benefits from the WIC program, that is, the Women, Infants, and Children program?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -93,7 +93,7 @@ export const foo = [
         type: "radiogroup",
         name: "FLUNCH12M_A",
         title: "At any time in the last 12 months, did any child in your family receive free or reduced-cost breakfasts or lunches at school?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

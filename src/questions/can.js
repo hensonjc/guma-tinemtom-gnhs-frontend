@@ -3,7 +3,7 @@ export const can = [
         type: "radiogroup",
         name: "CANEV_A",
         title: "Have you EVER been told by a doctor or other health professional that you had cancer or a malignancy of any kind?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -18,7 +18,7 @@ export const can = [
         type: "radiogroup",
         name: "CANKIND1_A",
         title: "What kind of cancer was it?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "01", text: "Bladder" },
@@ -77,7 +77,7 @@ export const can = [
         type: "radiogroup",
         name: "CANKIND2_A",
         title: "Have you EVER had any other kinds of cancer?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "01", text: "Bladder" },
@@ -137,7 +137,7 @@ export const can = [
         type: "radiogroup",
         name: "CANKIND3_A",
         title: "Have you EVER had any other kinds of cancer?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "01", text: "Bladder" },
@@ -197,7 +197,7 @@ export const can = [
         type: "radiogroup",
         name: "CANMORE_A",
         title: "Did you have any other kinds of cancer?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },

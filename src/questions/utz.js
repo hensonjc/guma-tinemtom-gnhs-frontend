@@ -3,7 +3,7 @@ export const utz = [
         type: "radiogroup",
         name: "LASTDR_A",
         title: "About how long has it been since you last saw a doctor or other health professional about your health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -53,7 +53,7 @@ export const utz = [
         type: "radiogroup",
         name: "WELLNESS_A",
         title: "Was this a wellness visit, physical, or general purpose check-up?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -83,7 +83,7 @@ export const utz = [
         type: "radiogroup",
         name: "WELLVIS_A",
         title: "About how long has it been since you last saw a doctor or other health professional for a wellness visit, physical, or general purpose check-up?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -133,7 +133,7 @@ export const utz = [
         type: "radiogroup",
         name: "USUALPL_A",
         title: "Is there a place that you go to if you are sick and need health care?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -167,7 +167,7 @@ export const utz = [
         type: "checkbox",
         name: "USPLKIND_A",
         title: "What kind of place do you go to most often for health care?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -251,7 +251,7 @@ export const utz = [
         type: "radiogroup",
         name: "HOSPONGT_A",
         title: "During the past 12 months, have you been hospitalized overnight?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -281,7 +281,7 @@ export const utz = [
         type: "radiogroup",
         name: "MEDDL12M_A",
         title: "During the past 12 months, have you delayed getting medical care because of the cost?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -311,7 +311,7 @@ export const utz = [
         type: "radiogroup",
         name: "MEDNG12M_A",
         title: "During the past 12 months, was there any time when you needed medical care, but DID NOT GET IT because of the cost?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

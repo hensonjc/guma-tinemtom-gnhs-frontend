@@ -3,7 +3,7 @@ export const pay = [
         type: "radiogroup",
         name: "PAYBLL12M_A",
         title: "In the past 12 months, did anyone have problems paying or were unable to pay any medical bills?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const pay = [
         type: "radiogroup",
         name: "PAYNOBLLNW_A",
         title: "Do you or does anyone in the family currently have any medical bills that you are unable to pay at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -65,7 +65,7 @@ export const pay = [
         type: "radiogroup",
         name: "PAYWORRY_A",
         title: "If you get sick or have an accident, how worried are you that you will be able to pay your medical bills?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

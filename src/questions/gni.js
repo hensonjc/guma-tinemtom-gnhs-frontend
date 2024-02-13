@@ -4,7 +4,7 @@ export const gni = [
         type: "radiogroup",
         name: "ASAB1_A",
         title: "What sex were you assigned at birth, on your original birth certificate?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -34,7 +34,7 @@ export const gni = [
         type: "radiogroup",
         name: "GENDER1_A",
         title: "Do you currently describe yourself as a man, as a woman, or in some other way?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -77,7 +77,7 @@ export const gni = [
         type: "radiogroup",
         name: "GENDER2_A",
         title: "Do you currently describe yourself as male, female, or transgender?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -124,7 +124,7 @@ export const gni = [
         type: "radiogroup",
         name: "ASAB2_A",
         title: "What sex were you assigned at birth, on your original birth certificate?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

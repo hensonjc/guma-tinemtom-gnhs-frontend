@@ -4,7 +4,7 @@ export const sle = [
         type: "radiogroup",
         name: "VIOLENEV_C",
         title: "Has your child ever been the victim of violence or witnessed violence in his/her neighborhood?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -34,7 +34,7 @@ export const sle = [
         type: "radiogroup",
         name: "JAILEV1_C",
         title: "Has your child ever been separated from a parent or guardian because the parent or guardian went to jail, prison, or a detention center?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -64,7 +64,7 @@ export const sle = [
         type: "radiogroup",
         name: "MENTDEPEV_C",
         title: "Did your child ever live with anyone who was mentally ill or severely depressed?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -94,7 +94,7 @@ export const sle = [
         type: "radiogroup",
         name: "ALCDRUGEV_C",
         title: "Did your child ever live with anyone who was dependent on alcohol or drugs?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -124,7 +124,7 @@ export const sle = [
         type: "radiogroup",
         name: "PUTDOWN_C",
         title: "Has your child ever lived with a parent or adult who frequently swore at them, insulted them, or put them down?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -154,7 +154,7 @@ export const sle = [
         type: "radiogroup",
         name: "BNEEDS_C",
         title: "Has there ever been a time when your child's basic needs were NOT met, such as having enough to eat, being able to go to a doctor when they were sick, or having a safe place to stay?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -184,7 +184,7 @@ export const sle = [
         type: "radiogroup",
         name: "UNFAIRRE_C",
         title: "Has anyone ever treated or judged your child unfairly because of their race or ethnic group?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -214,7 +214,7 @@ export const sle = [
         type: "radiogroup",
         name: "UNFAIRSO_C",
         title: "Has anyone ever treated or judged your child unfairly because of their sexual orientation or gender identity?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

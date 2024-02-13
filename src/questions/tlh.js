@@ -3,7 +3,7 @@ export const tlh = [
         type: "radiogroup",
         name: "VIRAPP12M_A",
         title: "During the past 12 months, have you had an appointment with a doctor, nurse, or other health professional by video or by phone?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

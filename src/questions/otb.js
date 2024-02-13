@@ -3,7 +3,7 @@ export const otb = [
         type: "radiogroup",
         name: "CIGAREV_A",
         title: "Have you ever smoked a regular cigar, cigarillo, or a little filtered cigar EVEN ONE TIME?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const otb = [
         type: "radiogroup",
         name: "CIGARCUR_A",
         title: "Do you NOW smoke regular cigars, cigarillos, or little filtered cigars every day, some days, or not at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -86,7 +86,7 @@ export const otb = [
         type: "radiogroup",
         name: "PIPEEV_A",
         title: "Have you EVER smoked a pipe filled with tobacco - either a regular pipe, water pipe, or hookah EVEN ONE TIME?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: 1, text: "Yes" },
@@ -100,7 +100,7 @@ export const otb = [
         type: "radiogroup",
         name: "PIPECUR_A",
         title: "Do you NOW smoke pipes filled with tobacco - either regular pipes, water pipes, or hookahs, every day, some days, or not at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         visibleIf: "{CIGAREV_A} == 1", // Replace with appropriate logic based on the 'CIGAREV_A' variable
         choices: [
@@ -116,7 +116,7 @@ export const otb = [
         type: "radiogroup",
         name: "SMOKELSEV_A",
         title: "Smokeless tobacco products are placed in the mouth or nose and can include chewing tobacco, snuff, dip, snus (SNOOSE), or dissolvable tobacco. Have you ever used smokeless tobacco products EVEN ONE TIME?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         visibleIf: "{CIGAREV_A} == 1", // Replace with appropriate logic based on the 'CIGAREV_A' variable
         choices: [
@@ -131,7 +131,7 @@ export const otb = [
         type: "radiogroup",
         name: "SMOKELSCUR_A",
         title: "Do you NOW use smokeless tobacco products every day, some days, or not at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         visibleIf: "{SMOKELSEV_A} == 1", // Replace with appropriate logic based on the 'SMOKELSEV_A' variable
         choices: [

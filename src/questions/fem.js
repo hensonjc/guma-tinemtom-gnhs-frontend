@@ -3,7 +3,7 @@ export const fem = [
         type: "radiogroup",
         name: "FEMWORK_C",
         title: "Do you work for pay at a job or business?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -32,7 +32,7 @@ export const fem = [
         type: "radiogroup",
         name: "FEMWKFT_C",
         title: "Do you usually work 35 hours or more per week in total at at your job or jobs?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

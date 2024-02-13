@@ -4,7 +4,7 @@ export const cih = [
         type: "radiogroup",
         name: "CHIRO_A",
         title: "During the past 12 months, have you seen or talked to a chiropractor about your own health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -35,7 +35,7 @@ export const cih = [
         type: "radiogroup",
         name: "CHIROPAIN_A",
         title: "During the past 12 months, did you see a chiropractor to treat or manage physical pain?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -66,7 +66,7 @@ export const cih = [
         type: "radiogroup",
         name: "CHIROHLTH_A",
         title: "During the past 12 months, did you see a chiropractor to restore your overall health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -97,7 +97,7 @@ export const cih = [
         type: "radiogroup",
         name: "ACU_A",
         title: "During the past 12 months, did you see a practitioner of acupuncture?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -127,7 +127,7 @@ export const cih = [
         type: "radiogroup",
         name: "ACUPAIN_A",
         title: "During the past 12 months, did you see a practitioner of acupuncture to treat or manage physical pain?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -158,7 +158,7 @@ export const cih = [
         type: "radiogroup",
         name: "ACUHLTH_A",
         title: "During the past 12 months, did you see a practitioner of acupuncture to restore your overall health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -189,7 +189,7 @@ export const cih = [
         type: "radiogroup",
         name: "MASS_A",
         title: "During the past 12 months, did you see a practitioner of massage or traditional healer?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -219,7 +219,7 @@ export const cih = [
         type: "radiogroup",
         name: "MASSPAIN_A",
         title: "During the past 12 months, did you see a practitioner of massage or traditional healer to treat or manage physical pain?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -250,7 +250,7 @@ export const cih = [
         type: "radiogroup",
         name: "MASSHLTH_A",
         title: "During the past 12 months, did you see a practitioner of massage or traditional healer to restore your overall health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -281,7 +281,7 @@ export const cih = [
         type: "radiogroup",
         name: "NATUR_A",
         title: "During the past 12 months, did you see a practitioner of naturopathy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -311,7 +311,7 @@ export const cih = [
         type: "radiogroup",
         name: "NATURPAIN_A",
         title: "During the past 12 months, did you see a naturopath to treat or manage physical pain?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -342,7 +342,7 @@ export const cih = [
         type: "radiogroup",
         name: "NATURHLTH_A",
         title: "During the past 12 months, did you see a naturopath to restore your overall health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -373,7 +373,7 @@ export const cih = [
         type: "radiogroup",
         name: "ARTTHPY_A",
         title: "During the past 12 months, did you see an art therapist?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -403,7 +403,7 @@ export const cih = [
         type: "radiogroup",
         name: "MUSICTHPY_A",
         title: "During the past 12 months, did you see a music therapist?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -433,7 +433,7 @@ export const cih = [
         type: "radiogroup",
         name: "MEDITATE_A",
         title: "During the past 12 months, did you use any of these types of meditation (Mindfulness, Mantra, Spiritual meditation)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -463,7 +463,7 @@ export const cih = [
         type: "radiogroup",
         name: "MEDIPAIN_A",
         title: "During the past 12 months, did you use meditation to treat or manage physical pain?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -494,7 +494,7 @@ export const cih = [
         type: "radiogroup",
         name: "MEDIHLTH_A",
         title: "During the past 12 months, did you use meditation to restore your overall health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -525,7 +525,7 @@ export const cih = [
         type: "radiogroup",
         name: "GIPR_A",
         title: "During the past 12 months, did you use guided imagery or progressive relaxation?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -555,7 +555,7 @@ export const cih = [
         type: "radiogroup",
         name: "GIPRPAIN_A",
         title: "During the past 12 months, did you use guided imagery or progressive relaxation to treat or manage physical pain?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -586,7 +586,7 @@ export const cih = [
         type: "radiogroup",
         name: "GIPRHLTH_A",
         title: "During the past 12 months, did you use guided imagery or progressive relaxation to restore your overall health?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

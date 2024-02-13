@@ -3,7 +3,7 @@ export const vet = [
         type: "radiogroup",
         name: "AFVET_A",
         title: "Did you ever serve on active duty in the U.S. Armed Forces, military Reserves, or National Guard?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const vet = [
         type: "radiogroup",
         name: "AFVETTRN_A",
         title: "Were you on active duty ONLY for training in the Reserves or National Guard?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const vet = [
         type: "radiogroup",
         name: "COMBAT_A",
         title: "Did you ever serve in a foreign country during a time of armed conflict or on a humanitarian or peace-keeping mission?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -93,7 +93,7 @@ export const vet = [
         type: "radiogroup",
         name: "VADISB_A",
         title: "Do you have a VA service-connected disability rating?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -123,7 +123,7 @@ export const vet = [
         type: "radiogroup",
         name: "VAHOSP_A",
         title: "During the past 12 months, did you receive any care at a Veteran's Health Administration facility or receive any other health care paid for by the VA?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -153,7 +153,7 @@ export const vet = [
         type: "radiogroup",
         name: "VACAREEV_A",
         title: "Have you ever enrolled in or used VA health care?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

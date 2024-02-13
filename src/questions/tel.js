@@ -4,7 +4,7 @@ export const tel = [
         type: "radiogroup",
         name: "TELCURWRK_A",
         title: "Is there at least one telephone INSIDE your home that is currently working and is not a cell phone?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const tel = [
         type: "radiogroup",
         name: "TELCEL_A",
         title: "Do you have a working cell phone?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -62,7 +62,7 @@ export const tel = [
         type: "radiogroup",
         name: "PHONELIVE_A",
         title: "Do you live with anyone at home who has a working cell phone?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -91,7 +91,7 @@ export const tel = [
         type: "radiogroup",
         name: "PHONEUSE_A",
         title: "Of all the telephone calls that you answer...",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

@@ -3,7 +3,7 @@ export const epi = [
         type: "radiogroup",
         name: "EPIEV_A",
         title: "Have you ever been told by a doctor or other health professional that you have a seizure disorder or epilepsy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -18,7 +18,7 @@ export const epi = [
         type: "radiogroup",
         name: "EPIMED_A",
         title: "Are you currently taking any medicine to control your seizure disorder or epilepsy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -33,7 +33,7 @@ export const epi = [
         type: "radiogroup",
         name: "EPINUMSEIZ_A",
         title: "About how many seizures of any type have you had during the past 12 months?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "0", text: "0" },
@@ -51,7 +51,7 @@ export const epi = [
         type: "radiogroup",
         name: "EPIDR_A",
         title: "During the past 12 months, have you seen a neurologist or epilepsy specialist for your seizure disorder or epilepsy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },

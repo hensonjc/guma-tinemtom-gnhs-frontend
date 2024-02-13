@@ -3,7 +3,7 @@ export const dnc = [
         type: "radiogroup",
         name: "DENPREV_A",
         title: "About how long has it been since you last had a dental examination or cleaning?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -53,7 +53,7 @@ export const dnc = [
         type: "radiogroup",
         name: "DENDL12M_A",
         title: "During the past 12 months, have you DELAYED getting dental care because of the cost?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -83,7 +83,7 @@ export const dnc = [
         type: "radiogroup",
         name: "DENNG12M_A",
         title: "During the past 12 months, was there any time when you needed dental care, but DID NOT GET IT because of the cost?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

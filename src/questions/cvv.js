@@ -4,7 +4,7 @@ export const cvv = [
         type: "radiogroup",
         name: "SHTCVD191_C",
         title: "Has your child had at least one dose of a COVID-19 vaccination?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -34,7 +34,7 @@ export const cvv = [
         type: "radiogroup",
         name: "SHTCVD19NM_C",
         title: "How many COVID-19 vaccinations has your child received?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -72,7 +72,7 @@ export const cvv = [
         type: "dropdown",
         name: "CVDVAC1M_C",
         title: "During what month and year did your child receive the most recent COVID-19 vaccination? (Enter month)",
-        isRequired: true,
+        isRequired: false,
         choices: [
             {
                 value: "01",
@@ -160,7 +160,7 @@ export const cvv = [
         type: "dropdown",
         name: "CVDVAC2M_C",
         title: "During what month and year did your child receive ^hisher_C next most recent COVID-19 vaccination? (Enter month)",
-        isRequired: true,
+        isRequired: false,
         choices: [
             {
                 value: "01",
@@ -248,7 +248,7 @@ export const cvv = [
         type: "radiogroup",
         name: "SHOTTYPE_C",
         title: "Which first shot brand of COVID-19 vaccine did your child receive?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

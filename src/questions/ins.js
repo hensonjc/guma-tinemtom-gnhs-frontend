@@ -3,7 +3,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HICOV_A",
         title: "Are you covered by any kind of health insurance or some other kind of health care plan?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -18,7 +18,7 @@ export const ins =  [
         type: "checkbox",
         name: "HIKIND_A",
         title: "What kinds of health insurance or health care coverage do you have? Select all that apply.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "01", text: "Private health insurance" },
@@ -40,7 +40,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCAREPRB_A",
         title: "Are you covered by Medicare?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -56,7 +56,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCAIDPRB_A",
         title: "There is a program called Medicaid that pays for health care for persons in need. Are you covered by Medicaid?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -71,7 +71,7 @@ export const ins =  [
         type: "radiogroup",
         name: "SINCOVDE_A",
         title: "Are you covered by a separate plan that only pays for dental services?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -86,7 +86,7 @@ export const ins =  [
         type: "radiogroup",
         name: "SINCOVVS_A",
         title: "Are you covered by a separate plan that only pays for vision services?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -101,7 +101,7 @@ export const ins =  [
         type: "radiogroup",
         name: "SINCOVRX_A",
         title: "Are you covered by a separate plan that only pays for prescriptions?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -116,7 +116,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCPART_A",
         title: "What type of Medicare coverage do you have? Is it Part A - hospital insurance, Part B - medical insurance, or both?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Part A- hospital only" },
@@ -132,7 +132,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCCHOICE_A",
         title: "Are you enrolled in a Medicare Advantage plan?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -147,7 +147,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCHMO_A",
         title: "Are you under a Medicare managed care arrangement, such as an HMO, that is, a Health Maintenance Organization?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -176,7 +176,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCDNCOV_A",
         title: "Does [Medicare Advantage or Medicare HMO plan name] pay for any of the costs for dental care?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -191,7 +191,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCVSCOV_A",
         title: "Does [Medicare Advantage or Medicare HMO plan name] pay for any of the costs for routine vision care, such as glasses and contact lenses?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -206,7 +206,7 @@ export const ins =  [
         type: "radiogroup",
         name: "MCPARTD_A",
         title: "Are you enrolled in Medicare Part D, also known as the Medicare Prescription Drug Plan?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -219,9 +219,109 @@ export const ins =  [
     },
     {
         type: "radiogroup",
+        name: "PLANNAME1_A",
+        title: "Earlier, I recorded that your child was covered by health insurance. Are you covered by the same health insurance plan?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            { value: "1", text: "Yes" },
+            { value: "2", text: "No" },
+            { value: "7", text: "Refused" },
+            { value: "9", text: "Don't Know" }
+        ],
+        visibleIf: "{HIKIND_A} contains '02'", // Assuming 'HIKIND_A' contains the previous insurance types selected
+        // Skip logic can be implemented here if needed.
+    },
+    {
+        type: "radiogroup",
+        name: "POLHLDA1_A",
+        title: "Health insurance plans are usually obtained in one person's name even if other family members are covered by that plan. That person is called the policyholder or subscriber. Are you the policyholder or subscriber for your child?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            { value: "1", text: "Yes" },
+            { value: "2", text: "No" },
+            { value: "7", text: "Refused" },
+            { value: "9", text: "Don't Know" }
+        ],
+        visibleIf: "{HIKIND_A} contains '02'", // Assuming 'HIKIND_A' contains the previous insurance types selected
+        // Skip logic can be implemented here if needed.
+    },
+    {
+        type: "radiogroup",
+        name: "PLANNAME2_A",
+        title: "Earlier I recorded that your child was covered by a second plan: Are you covered by this same plan as your child?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Yes"
+            },
+            {
+                value: 2,
+                text: "No"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "{HIKIND_A} contains '02'", 
+    },
+    {
+        type: "radiogroup",
+        name: "POLHLDA2_A",
+        title: "Health insurance plans are usually obtained in one person's name even if other family members are covered by that plan. That person is called the policyholder. Are you the policyholder (SUBSCRIBER) for your child (this is for their secondary insurance.)?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Yes"
+            },
+            {
+                value: 2,
+                text: "No"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "{HIKIND_A} contains '02'", 
+        // Assuming you have flags for these conditions, replace them accordingly
+        // Skip logic can be implemented here if needed.
+    },
+    {
+        type: "text",
+        name: "HIPNAM1_A",
+        title: "It is important that we record the complete and accurate name of each private health insurance plan. What is the COMPLETE name of your plan?",
+        isRequired: false,
+        placeHolder: "Enter the complete name of your plan",
+        requiredErrorText: "Please provide the complete name of your plan.",
+        visibleIf: "{HIKIND_A} == '02'", // Assuming age is a condition for visibility
+        // Skip logic can be implemented here if needed.
+    },
+    {
+        type: "radiogroup",
         name: "MORPLAN_A",
         title: "Are you covered by any other private health insurance plans?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -249,7 +349,7 @@ export const ins =  [
         type: "radiogroup",
         name: "POLHLD_A",
         title: "Are you the policyholder or subscriber for this health insurance plan?",
-        isRequired: true,
+        isRequired: false,
         visibleIf: "{MORPLAN_A} == '1'", // Assuming 'MORPLAN_A' represents private health insurance coverage
         // Skip logic can be implemented here if needed.
         colCount: 1,
@@ -264,7 +364,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRPLCOV_A",
         title: "Does this health insurance plan cover someone other than yourself?",
-        isRequired: true,
+        isRequired: false,
         visibleIf: "{MORPLAN_A} == '1'",
         colCount: 1,
         choices: [
@@ -278,7 +378,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRPOLH_A",
         title: "How are you related to the policyholder or subscriber?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Child" },
@@ -295,7 +395,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PLNWRK_A",
         title: "Which one of these categories best describes how this plan was obtained?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Through an employer, union, or professional association" },
@@ -326,7 +426,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PLNEXCHG_A",
         title: "Was the plan obtained through Healthcare.gov or the marketplace?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -341,7 +441,7 @@ export const ins =  [
         type: "checkbox",
         name: "PLNPAY_A",
         title: "Who pays for this health insurance plan? (Select all that apply)",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Self or family (living in the household)" },
@@ -377,7 +477,7 @@ export const ins =  [
         type: "dropdown",
         name: "HICOSTT_A",
         title: "How often do you pay for health insurance premiums?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "01", text: "Once a week" },
@@ -398,7 +498,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRDEDUC_A",
         title: "Does this health plan have an annual deductible?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -413,7 +513,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRHDHP_A",
         title: "Is the annual deductible for medical care for this plan less than family deductible threshold/deductible threshold, or family deductible threshold/deductible threshold or more? If there is a separate deductible for prescription drugs, hospitalization, or out-of-network care, do not include those deductible amounts here.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Less than family deductible threshold/deductible threshold" },
@@ -428,7 +528,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HSAHRA_A",
         title: "There are special accounts or funds that can be used to pay for medical expenses, sometimes referred to as Health Savings Accounts or HSAs, Health Reimbursement Accounts or HRAs, Personal Care accounts, Personal Medical funds, or Choice funds. These are DIFFERENT from Flexible Spending Accounts or FSAs. Is there one of these accounts or funds with this plan?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -443,7 +543,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRRXCOV_A",
         title: "Does this {plan/first plan/second plan} pay for any of the costs for medications prescribed by a doctor?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -458,7 +558,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRDNCOV_A",
         title: "Does this {Instruction:plan/first plan/second plan} pay for any of the costs for dental care?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -473,7 +573,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRDNCOV_A",
         title: "Does this {plan/first plan/second plan} pay for any of the costs for dental care?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -488,7 +588,7 @@ export const ins =  [
         type: "radiogroup",
         name: "PRVSCOV_A",
         title: "Does this {plan/first plan/second plan} pay for any of the costs for routine vision care, such as glasses and contact lenses?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -515,7 +615,7 @@ export const ins =  [
         type: "radiogroup",
         name: "OGXCHNG_A",
         title: "Was your other government plan obtained through Healthcare.gov or the ^MARKETPLACE?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -545,7 +645,7 @@ export const ins =  [
         type: "radiogroup",
         name: "OGPREM_A",
         title: "A health insurance premium is the amount you or a family member pays each month for health care coverage. Do you or a family member pay a premium for your other government plan?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -560,7 +660,7 @@ export const ins =  [
         type: "radiogroup",
         name: "OGDEDUC_A",
         title: "A deductible is the amount you have to pay for health care before your health insurance or health coverage plan will start paying your medical bills. Does your other government plan have an annual deductible?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -575,7 +675,7 @@ export const ins =  [
         type: "radiogroup",
         name: "OGHDHP_A",
         title: "Is the annual deductible for medical care for this plan less than deductible threshold or deductible threshold or more? If there is a separate deductible for prescription drugs, hospitalization, or out-of-network care, do not include those deductible amounts here.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Less than deductible threshold" },
@@ -590,7 +690,7 @@ export const ins =  [
         type: "checkbox",
         name: "MILSPC_A",
         title: "Earlier I recorded that you are covered by military related health care. What types of military related health care are you covered by? (Select all that apply)",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "VA health care" },
@@ -606,7 +706,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HILAST_A",
         title: "How long has it been since you last had health care coverage that paid for doctor's visits or hospital stays?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "0", text: "Never" },
@@ -628,7 +728,7 @@ export const ins =  [
         type: "dropdown",
         name: "HILASTMY_A",
         title: "In the past 12 months, how many months were you without coverage?",
-        isRequired: true,
+        isRequired: false,
         colCount: 0,
         choices: [
             { value: "01", text: "1 month" },
@@ -655,7 +755,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HISTOPJOB_A",
         title: "Think about the last time that you did have health care coverage that paid for doctor's visits or hospital stays. Please tell me, yes or no, if this is a reason why you are no longer enrolled in your last health care plan: You or the policyholder (SUBSCRIBER) retired, lost a job, or changed employers?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -671,7 +771,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HISTOPMISS_A",
         title: "Are you no longer enrolled in your last health care plan because you missed a deadline for signing up or paying for the coverage?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -687,7 +787,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HISTOPAGE_A",
         title: "Are you no longer enrolled in your last health care plan because you became ineligible due to your age or because you left school?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -703,7 +803,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HISTOPCOST_A",
         title: "Are you no longer enrolled in your last health care plan because the cost for your coverage increased?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -719,7 +819,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HISTOPELIG_A",
         title: "Are you no longer enrolled in your last health care plan because you had Medicaid or other public coverage, but were no longer eligible?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -735,7 +835,7 @@ export const ins =  [
         type: "radiogroup",
         name: "RSNHICOST_A",
         title: "Are you currently uninsured because coverage is not affordable?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -751,7 +851,7 @@ export const ins =  [
         type: "radiogroup",
         name: "RSNHIWANT_A",
         title: "In addition to cost, are you currently uninsured because you do not need or want coverage?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -767,7 +867,7 @@ export const ins =  [
         type: "radiogroup",
         name: "RSNHIELIG_A",
         title: "In addition to cost, are you currently uninsured because you are not eligible for coverage?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -783,7 +883,7 @@ export const ins =  [
         type: "radiogroup",
         name: "RSNHICONF_A",
         title: "In addition to cost, are you currently uninsured because the process of signing up for coverage is too difficult or confusing?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -799,7 +899,7 @@ export const ins =  [
         type: "radiogroup",
         name: "RSNHIMEET_A",
         title: "In addition to cost, are you currently uninsured because you cannot find a plan that meets your needs?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -815,7 +915,7 @@ export const ins =  [
         type: "radiogroup",
         name: "RSNHIWAIT_A",
         title: "In addition to cost, are you currently uninsured because you applied for coverage but it has not started yet?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -831,7 +931,7 @@ export const ins =  [
         type: "radiogroup",
         name: "RSNHIOTH_A",
         title: "Is there another reason that you currently do not have health insurance coverage?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "Yes" },
@@ -859,7 +959,7 @@ export const ins =  [
         type: "radiogroup",
         name: "HINOTYR_A",
         title: "In the past 12 months, was there any time when you did NOT have ANY health insurance or coverage?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

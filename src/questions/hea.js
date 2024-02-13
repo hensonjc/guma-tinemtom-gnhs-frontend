@@ -3,7 +3,7 @@ export const hea = [
         type: "radiogroup",
         name: "HEARAID_A",
         title: "Do you use a hearing aid?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             "Yes",

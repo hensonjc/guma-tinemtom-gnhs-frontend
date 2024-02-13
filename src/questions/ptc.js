@@ -3,7 +3,7 @@ export const ptc = [
         type: "radiogroup",
         name: "EYEEX12M_A",
         title: "During the past 12 months, have you had an eye exam from an eye specialist such as an optometrist, ophthalmologist, or eye doctor?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const ptc = [
         type: "radiogroup",
         name: "THERA12M_A",
         title: "During the past 12 months, did you receive physical therapy, speech therapy, rehabilitative therapy, or occupational therapy? (Do not include mental health therapy)",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const ptc = [
         type: "radiogroup",
         name: "HOMEHC12M_A",
         title: "During the past 12 months, did you receive care at home from a nurse or other health professional?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

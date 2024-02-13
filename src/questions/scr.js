@@ -4,7 +4,7 @@ export const scr = [
         type: "radiogroup",
         name: "SCREENTIME_C",
         title: "On most weekdays, does your child spend more than 2 hours a day in front of a TV, computer, cellphone, or other electronic device for watching programs, playing games, accessing the internet, or using social media (excluding school work)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

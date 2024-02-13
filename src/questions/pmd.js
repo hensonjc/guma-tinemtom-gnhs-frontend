@@ -3,7 +3,7 @@ export const pmd = [
         type: "radiogroup",
         name: "RX12M_A",
         title: "At any time in the past 12 months, did you take prescription medication?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const pmd = [
         type: "radiogroup",
         name: "RXSK12M_A",
         title: "During the past 12 months, were any of the following true for you? You skipped medication doses to save money.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const pmd = [
         type: "radiogroup",
         name: "RXLS12M_A",
         title: "During the past 12 months, were any of the following true for you? You took less medication to save money.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -93,7 +93,7 @@ export const pmd = [
         type: "radiogroup",
         name: "RXDL12M_A",
         title: "During the past 12 months, were any of the following true for you? You DELAYED filling a prescription to save money.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -123,7 +123,7 @@ export const pmd = [
         type: "radiogroup",
         name: "RXDG12M_A",
         title: "During the past 12 months, was there any time when you needed prescription medication, but DID NOT GET IT because of the cost?",
-        isRequired: true,
+        isRequired: false,
         visibleIf: "{RX12M_A} == 1",
         colCount: 1,
         choices: [

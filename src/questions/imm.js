@@ -4,7 +4,7 @@ export const imm = [
         type: "radiogroup",
         name: "SHTFLU12M_C",
         title: "During the past 12 months, has your child had a flu vaccination?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -34,7 +34,7 @@ export const imm = [
         type: "radiogroup",
         name: "SHTFLUNUM_C",
         title: "During the past 12 months, how many flu vaccinations has your child received?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -64,7 +64,7 @@ export const imm = [
         type: "dropdown",
         name: "FLUVAC1M_C",
         title: "During what month and year did ^SCNAME receive ^hisher_C most recent flu vaccine? (Enter month)",
-        isRequired: true,
+        isRequired: false,
         choices: [
             {
                 value: "01",
@@ -152,7 +152,7 @@ export const imm = [
         type: "dropdown",
         name: "FLUVAC2M_C",
         title: "During what month and year did ^SCNAME receive the flu vaccine before that one? (Enter month)",
-        isRequired: true,
+        isRequired: false,
         choices: [
             {
                 value: "01",

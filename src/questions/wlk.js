@@ -4,7 +4,7 @@ export const wlk = [
         name: "WLKTRAN_A",
         title: "In the past 7 days, did you walk for transportation?",
         description: "This includes walking to or from work, doing errands, or moving from place to place (excluding relaxation or exercise walking).",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -56,7 +56,7 @@ export const wlk = [
         name: "WLKLEIS_A",
         title: "In the past 7 days, did you walk for fun, relaxation, exercise, or to walk the dog?",
         description: "Exclude walking for transportation purposes.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

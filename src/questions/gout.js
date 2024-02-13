@@ -3,7 +3,7 @@ export const gout = [
         type: "radiogroup",
         name: "GOUTPRESCRIBE_A",
         title: "Have you been prescribed medication to treat your gout?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const gout = [
         type: "radiogroup",
         name: "GOUTMED_A",
         title: "How often do you take your medication for gout?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -89,7 +89,7 @@ export const gout = [
         type: "radiogroup",
         name: "GOUTFAM_A",
         title: "Does anyone in your immediate family have gout?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -120,7 +120,7 @@ export const gout = [
         inputType: "number",
         name: "GOUTCOUNT_A",
         title: "How many people in your immediate family have been diagnosed with gout?",
-        isRequired: true,
+        isRequired: false,
         placeHolder: "Enter a number between 0 and 30",
         requiredErrorText: "Please enter a valid number.",
         validators: [

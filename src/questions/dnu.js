@@ -25,7 +25,7 @@ export const dnu = [
         type: "radiogroup",
         name: "SODATP_A",
         title: "Enter time period.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust based on the layout preferences
         choices: [
             {
@@ -89,7 +89,7 @@ export const dnu = [
         type: "radiogroup",
         name: "FRJUICTP_A",
         title: "Enter time period of drinking pure fruit juice in the past month.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1, // Adjust based on the layout preferences
         choices: [
             {
@@ -147,7 +147,7 @@ export const dnu = [
         type: "radiogroup",
         name: "COFFEENOTP_A",
         title: "Enter time period of drinking coffee or tea with sugar in the past month.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -211,7 +211,7 @@ export const dnu = [
         type: "radiogroup",
         name: "SPORDRTP_A",
         title: "Enter time period of drinking sports or energy drinks in the past month.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -275,7 +275,7 @@ export const dnu = [
         type: "radiogroup",
         name: "FRTDRTP_A",
         title: "Enter time period of drinking sweetened fruit drinks in the past month.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

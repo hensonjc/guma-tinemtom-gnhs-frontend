@@ -3,7 +3,7 @@ export const emp = [
         type: "radiogroup",
         name: "EMPLASTWK_A",
         title: "Last week, did you work for pay at a job or business?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const emp = [
         type: "radiogroup",
         name: "EMPNOWRK_A",
         title: "Did you have a job or business LAST WEEK, but were temporarily absent due to illness, vacation, family or maternity leave, or some other reason?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const emp = [
         type: "radiogroup",
         name: "EMPWHYNOT_A",
         title: "What is the MAIN reason you were not working for pay at a job or business last week?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -117,7 +117,7 @@ export const emp = [
         type: "radiogroup",
         name: "EMPWHENWRK_A",
         title: "When was the last time you worked for pay at a job or business, even if only for a few days?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -167,7 +167,7 @@ export const emp = [
         type: "radiogroup",
         name: "EMPFULLTIM_A",
         title: "Do you USUALLY work 35 hours or more per week in total at ALL jobs or businesses?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -197,7 +197,7 @@ export const emp = [
         type: "radiogroup",
         name: "EMPSICKLV_A",
         title: "Was paid sick leave available if you needed it at your last job?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -227,7 +227,7 @@ export const emp = [
         type: "radiogroup",
         name: "EMPHEALINS_A",
         title: "Was health insurance offered to you through your workplace at your last job?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

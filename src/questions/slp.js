@@ -24,7 +24,7 @@ export const slp = [
         type: "radiogroup",
         name: "SLPREST_A",
         title: "During the past 30 days, how often did you wake up feeling well-rested?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const slp = [
         type: "radiogroup",
         name: "SLPFLL_A",
         title: "During the past 30 days, how often did you have trouble falling asleep?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -102,7 +102,7 @@ export const slp = [
         type: "radiogroup",
         name: "SLPSTY_A",
         title: "During the past 30 days, how often did you have trouble staying asleep, including waking up too early?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -141,7 +141,7 @@ export const slp = [
         type: "radiogroup",
         name: "SLPMED_A",
         title: "During the past 30 days, how often did you take any medication to help you fall asleep or stay asleep? Include both prescribed and over-the-counter medications.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

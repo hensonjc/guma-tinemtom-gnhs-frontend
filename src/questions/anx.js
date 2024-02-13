@@ -3,7 +3,7 @@ export const anx = [
         type: "radiogroup",
         name: "ANXFREQ_A",
         title: "How often do you feel worried, nervous, or anxious?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -45,7 +45,7 @@ export const anx = [
         type: "radiogroup",
         name: "ANXMED_A",
         title: "Do you take any medication when you feel worried, nervous, or anxious? (Prescription, traditional, or both)",
-        isRequired: true,
+        isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [
             {
@@ -83,7 +83,7 @@ export const anx = [
         type: "radiogroup",
         name: "ANXLEVEL_A",
         title: "Thinking about the last time you felt worried, nervous, or anxious, would you say you were worried, nervous, or anxious?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [
             {

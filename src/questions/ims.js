@@ -3,7 +3,7 @@ export const ims = [
         type: "radiogroup",
         name: "PREGFLUYR_A",
         title: "Were you pregnant any time (this year/last year)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -35,7 +35,7 @@ export const ims = [
         type: "radiogroup",
         name: "LIVEBIRTH_A",
         title: "During the past 12 months, did you have a pregnancy that RESULTED in a live birth?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -66,7 +66,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTFLU12M_A",
         title: "During the past 12 months, have you had a flu vaccination?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -96,7 +96,7 @@ export const ims = [
         type: "radiogroup",
         name: "FLUPREG_A",
         title: "Did you get a flu vaccination before or during your current pregnancy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -127,7 +127,7 @@ export const ims = [
         type: "radiogroup",
         name: "FLUPREG2_A",
         title: "Earlier you said you were pregnant sometime (this year/last year). Did you get a flu vaccination before, during, or after your pregnancy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -162,7 +162,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTCVD191_A",
         title: "The next questions are about coronavirus or COVID-19 vaccination. Have you had at least one dose of a COVID-19 vaccination?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -192,7 +192,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTCVD19NM_A",
         title: "How many COVID-19 vaccinations have you received?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -306,7 +306,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHOTTYPE_A",
         title: "For your first shot, which brand of COVID-19 vaccine did you receive?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -348,7 +348,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTPNUEV_A",
         title: "A pneumonia shot is also known as a pneumococcal vaccine. Have you EVER had a pneumonia shot?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -378,7 +378,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTPNEUNB_A",
         title: "How many pneumonia shots have you ever had?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -412,7 +412,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTSHINGL1_A",
         title: "Have you had a vaccine for shingles?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -461,7 +461,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHINGWHEN1_A",
         title: "Was it before 2017?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -491,7 +491,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHINGRIX2_A",
         title: "Have you ever had any Shingrix® shots?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -521,7 +521,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHINGRIXN2_A",
         title: "How many Shingrix® shots have you ever had?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -551,7 +551,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHINGRIXFS_A",
         title: "Was your most recent Shingrix® shot in the year of your most recent Shingrix® shot your first or second Shingrix® shot?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -581,7 +581,7 @@ export const ims = [
         type: "radiogroup",
         name: "TDAPPREG_A",
         title: "Did you receive a Tdap vaccine during this pregnancy?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -611,7 +611,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTTETANUS_A",
         title: "Have you received a tetanus shot in the past 10 years?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -641,7 +641,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTTDAP_A",
         title: "Did your health care provider tell you or did the vaccine information sheet say the vaccine included the pertussis or whooping cough vaccine?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -671,7 +671,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTTDAP_A",
         title: "Did your health care provider tell you or did the vaccine information sheet say the vaccine included the pertussis or whooping cough vaccine?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -701,7 +701,7 @@ export const ims = [
         type: "radiogroup",
         name: "SHTHPV_A",
         title: "Have you ever received an HPV shot or vaccine?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -750,7 +750,7 @@ export const ims = [
         type: "radiogroup",
         name: "WORKHEALTH_A",
         title: "In your work or volunteer activities, do you provide direct medical care to patients?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -780,7 +780,7 @@ export const ims = [
         type: "radiogroup",
         name: "WRKHLTHFC_A",
         title: "Even if you do not provide direct medical care to patients, do you work or volunteer in a health care facility?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

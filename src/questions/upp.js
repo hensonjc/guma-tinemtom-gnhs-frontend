@@ -3,7 +3,7 @@ export const upp = [
         type: "radiogroup",
         name: "UPPSLFCR_A",
         title: "Do you have PHYSICAL difficulty with self-care, such as washing your body all over or dressing? Would you say no difficulty, some difficulty, a lot of difficulty, or you cannot do this at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             { value: "1", text: "No difficulty" },

@@ -3,7 +3,7 @@ export const abh = [
         type: "radiogroup",
         name: "ABINSUR_A",
         title: "During the past 12 months, did you delay or not get medical care because you had difficulty finding a doctor, clinic, or hospital that would accept your health insurance?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const abh = [
         type: "radiogroup",
         name: "ABAVAIL_A",
         title: "During the past 12 months, did you delay or not get medical care because an appointment wasn't available when you needed it?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const abh = [
         type: "radiogroup",
         name: "ABOPEN_A",
         title: "During the past 12 months, did you delay or not get medical care because you couldn't get to the doctor's office or clinic when it was open?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -93,7 +93,7 @@ export const abh = [
         type: "radiogroup",
         name: "ABTOOLONG_A",
         title: "During the past 12 months, did you delay or not get medical care because it takes too long to get to the doctor's office or clinic from your house or work?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -123,7 +123,7 @@ export const abh = [
         type: "radiogroup",
         name: "ABTIME_A",
         title: "During the past 12 months, did you delay or not get medical care because you were too busy with work or other commitments to take the time?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

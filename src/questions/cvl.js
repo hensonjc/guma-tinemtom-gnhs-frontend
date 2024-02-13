@@ -3,7 +3,7 @@ export const cvl = [
         type: "radiogroup",
         name: "CVDDIAG_A",
         title: "Has a doctor or other health professional ever told you that you had or likely had coronavirus or COVID-19?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -33,7 +33,7 @@ export const cvl = [
         type: "radiogroup",
         name: "POSTEST_A",
         title: "Did you ever take a test that showed you had coronavirus or COVID-19?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -63,7 +63,7 @@ export const cvl = [
         type: "radiogroup",
         name: "CVDSEV_A",
         title: "How would you describe your coronavirus symptoms when they were at their worst?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -102,7 +102,7 @@ export const cvl = [
         type: "radiogroup",
         name: "LONGCVD_A",
         title: "Did you have any symptoms lasting 3 months or longer that you did not have prior to having coronavirus or COVID-19?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -133,7 +133,7 @@ export const cvl = [
         type: "radiogroup",
         name: "SYMPNOW_A",
         title: "Do you have symptoms NOW?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

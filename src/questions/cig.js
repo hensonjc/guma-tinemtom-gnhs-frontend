@@ -3,7 +3,7 @@ export const cig = [
         type: "radiogroup",
         name: "SMKEV_A",
         title: "Have you smoked at least 100 cigarettes in your ENTIRE LIFE?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -49,7 +49,7 @@ export const cig = [
         type: "radiogroup",
         name: "SMKNOW_A",
         title: "Do you NOW smoke cigarettes every day, some days or not at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -122,7 +122,7 @@ export const cig = [
         type: "radiogroup",
         name: "MENTHOLC_A",
         title: "Do you usually smoke menthol or non-menthol cigarettes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -156,7 +156,7 @@ export const cig = [
         type: "radiogroup",
         name: "SMKQT12M_A",
         title: "During the past 12 months, have you stopped smoking for more than one day BECAUSE YOU WERE TRYING TO QUIT SMOKING?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -199,7 +199,7 @@ export const cig = [
         type: "radiogroup",
         name: "SMKQTTP_A",
         title: "Enter time period for time since quit smoking.",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -237,7 +237,7 @@ export const cig = [
         type: "radiogroup",
         name: "MENTHOLF_A",
         title: "Thinking back to the 12 MONTHS BEFORE YOU QUIT SMOKING CIGARETTES, during that time, did you usually smoke menthol or non-menthol cigarettes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -271,7 +271,7 @@ export const cig = [
         type: "radiogroup",
         name: "SMKTLK1_A",
         title: "In the past 12 months, has a doctor, dentist, or other health professional ADVISED you about ways to stop smoking or prescribed medication to help you quit?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -301,7 +301,7 @@ export const cig = [
         type: "radiogroup",
         name: "ECIGEV_A",
         title: "Have you ever used an e-cigarette or other electronic vaping product, even just one time, in your entire life?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -330,7 +330,7 @@ export const cig = [
         type: "radiogroup",
         name: "ECIGNOW_A",
         title: "Do you NOW use e-cigarettes or other electronic vaping products every day, some days, or not at all?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -364,7 +364,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITA1_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following products...A nicotine patch?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -394,7 +394,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITA2_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following products...A nicotine gum or lozenge?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -424,7 +424,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITA3_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following products...A nasal spray or inhaler containing nicotine?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -454,7 +454,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITA4_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following products...A prescription pill called Chantix (CHAN-tix) or Varenicline (vuh-REN-ih-klin)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -484,7 +484,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITA5_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following products...A prescription pill called Zyban (ZI-ban), Bupropion (byoo-PRO-pee-on), or Wellbutrin (wellBYOO-trin)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -514,7 +514,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITB1_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following...A telephone help line or quit line?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -544,7 +544,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITB2_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following...One-on-one counseling?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -574,7 +574,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITB3_A",
         title: "Thinking back to when you stopped smoking completely, did you use ANY of the following...A stop smoking clinic, class, or support group?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -604,7 +604,7 @@ export const cig = [
         type: "radiogroup",
         name: "FQUITE_A",
         title: "Thinking back to when you stopped smoking completely, did you try to quit by switching to electronic or e-cigarettes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -634,7 +634,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITA1_A",
         title: "Thinking back to when you tried to QUIT smoking in the PAST 12 MONTHS, did you use ANY of the following products ...A nicotine patch?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -664,7 +664,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITA2_A",
         title: "Thinking back to when you tried to QUIT smoking IN THE PAST 12 MONTHS, did you use ANY of the following products ...A nicotine gum or lozenge (LA-zenj)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -694,7 +694,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITA3_A",
         title: "Thinking back to when you tried to QUIT smoking IN THE PAST 12 MONTHS, did you use ANY of the following products ...A nasal spray or inhaler containing nicotine?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -724,7 +724,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITA4_A",
         title: "Thinking back to when you tried to QUIT smoking IN THE PAST 12 MONTHS, did you use ANY of the following products ...A prescription pill called Chantix (CHAN-tix) or Varenicline (vuh-REN-ih-klin)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -754,7 +754,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITA5_A",
         title: "Thinking back to when you tried to QUIT smoking IN THE PAST 12 MONTHS, did you use ANY of the following products... A prescription pill called Zyban (ZI-ban), Bupropion (byoo-PRO-pee-on), or Wellbutrin (wellBYOO-trin)?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -784,7 +784,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITB1_A",
         title: "Thinking back to when you tried to QUIT smoking in the PAST 12 MONTHS, did you use ANY of the following... A telephone help line or quit line?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -814,7 +814,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITB2_A",
         title: "Thinking back to when you tried to QUIT smoking in the PAST 12 MONTHS, did you use ANY of the following ...One-on-one counseling?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -844,7 +844,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITB3_A",
         title: "Thinking back to when you tried to QUIT smoking in the PAST 12 MONTHS, did you use ANY of the following ...A stop smoking clinic, class, or support group?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -874,7 +874,7 @@ export const cig = [
         type: "radiogroup",
         name: "CQUITE_A",
         title: "Thinking back to when you tried to QUIT smoking IN THE PAST 12 MONTHS, did you try to quit by switching to electronic or e-cigarettes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -904,7 +904,7 @@ export const cig = [
         type: "radiogroup",
         name: "QWANT_A",
         title: "Would you like to completely quit smoking cigarettes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

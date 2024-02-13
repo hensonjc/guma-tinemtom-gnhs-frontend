@@ -4,7 +4,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ1_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is considerate of other people's feelings?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -39,7 +39,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ2_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is restless, overactive, cannot stay still for long?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -73,7 +73,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ3_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child often complains of headaches, stomach-aches, or sickness?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -108,7 +108,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ4_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child shares readily with other toys/games?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -143,7 +143,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ5_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child often loses their temper?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -178,7 +178,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ6_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is rather solitary, prefers to play alone/would rather be alone than with other youth?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -213,7 +213,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ7_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is generally well behaved, usually does what adults request?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -248,7 +248,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ8_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child has many worries or often seems worried?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -283,7 +283,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ9_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is helpful if someone is hurt, upset, or feeling ill?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -318,7 +318,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ10_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is constantly fidgeting or squirming?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -353,7 +353,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ11_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child has at least one good friend?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -388,7 +388,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ12_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child often fights with other children or bullies them?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -423,7 +423,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ13_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is often unhappy, depressed, or tearful?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -458,7 +458,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ14_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is generally liked by other children?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -493,7 +493,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ15_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is easily distracted, Their concentration wanders?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -528,7 +528,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ16_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is nervous clingy in new situations, They easily lose confidence?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -563,7 +563,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ17_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is kind to younger children?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -598,7 +598,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ18_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child often lies or cheats?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -633,7 +633,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ19_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child is picked on or bullied by other children?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -668,7 +668,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ20_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child often offers to help others, such as parents, teachers, and other children?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -703,7 +703,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ21_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child thinks things out before acting?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -738,7 +738,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ22_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child steals from home, school, or elsewhere?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -773,7 +773,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ23_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child gets along better with adults than with other ^childyouth?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -808,7 +808,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQ25_C",
         title: "During the past six months, has it been NOT TRUE, SOMEWHAT TRUE, or CERTAINLY TRUE that your child has a good attention span, sees work through to the end?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -843,7 +843,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP1_C",
         title: "Overall, do you think that ^SCNAME has difficulties in one or more of the following areas: emotions, concentration, behavior, or being able to get along with other people? Would you say no difficulties, minor difficulties, definite difficulties, or severe difficulties?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -882,7 +882,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP2_C",
         title: "How long have these difficulties been present? Would you say less than a month, 1-5 months, 6-12 months, or over a year?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -921,7 +921,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP3_C",
         title: "Do the difficulties upset or distress with your child? Would you say not at all, only a little, a medium amount, or a great deal?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -960,7 +960,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP4_C",
         title: "Do the difficulties interfere with your child's home life? Would you say not at all, only a little, a medium amount, or a great deal?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -999,7 +999,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP5_C",
         title: "Do the difficulties interfere with ^SCNAME's friendships? Would you say not at all, only a little, a medium amount, or a great deal?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -1038,7 +1038,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP6_C",
         title: "Do the difficulties interfere with your child's classroom learning? Would you say not at all, only a little, a medium amount, or a great deal?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -1077,7 +1077,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP7_C",
         title: "Do the difficulties interfere with your child's leisure activities? Would you say not at all, only a little, a medium amount, or a great deal?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {
@@ -1116,7 +1116,7 @@ export const sdq = [
         type: "radiogroup",
         name: "SDQIMP8_C",
         title: "Do the difficulties put a burden on you or the family as a whole? Would you say not at all, only a little, a medium amount, or a great deal?",
-        isRequired: true,
+        isRequired: false,
         colCount: 1,
         choices: [
             {

@@ -3,7 +3,7 @@ export const bmi = [
         type: "radiogroup",
         name: "PREGNOW_A",
         title: "Are you currently pregnant?",
-        isRequired: true,
+        isRequired: false,
         colCount: 2,
         choices: [
             { value: "1", text: "Yes" },
@@ -18,7 +18,7 @@ export const bmi = [
         type: "dropdown",
         name: "HEIGHTFT_A",
         title: "How tall are you without shoes?",
-        isRequired: true,
+        isRequired: false,
         colCount: 0,
         choices: [
             { value: "02", text: "2 feet" },
@@ -38,7 +38,7 @@ export const bmi = [
         type: "dropdown",
         name: "HEIGHTIN_A",
         title: "Enter inches. (based from previous height question)",
-        isRequired: true,
+        isRequired: false,
         colCount: 0,
         choices: [
             { value: "00", text: "0 inches" },
@@ -63,7 +63,7 @@ export const bmi = [
         type: "dropdown",
         name: "HEIGHTM_A",
         title: "Enter height in metric.",
-        isRequired: true,
+        isRequired: false,
         colCount: 0,
         choices: [
             { value: "0", text: "0 meters" },
