@@ -349,11 +349,21 @@ function AccountSurvey({ link }) {
     surveyModel.onValueChanged.add(saveResults);
     surveyModel.onComplete.add(sendResultstoBackend);
 
-    console.log(data);
-
     if (window.localStorage.getItem(surveyStorageKey)) {
 
         surveyModel.data = JSON.parse(window.localStorage.getItem(surveyStorageKey));
+
+    } else if (data?.patientModule?.patient?.responses) {
+
+        for (let i = 0; i < data.patientModule.patient.responses.length; i++) {
+
+            if (data.patientModule.patient.responses[i].module === surveyModule) {
+
+                surveyModel.data = data.patientModule.patient.responses[i].moduleResponses;
+
+            }
+
+        }
 
     }
 

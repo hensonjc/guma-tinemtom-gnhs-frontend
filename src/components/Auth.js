@@ -1,7 +1,7 @@
 import { TextField, Button } from "@mui/material";
 import Grid from '@mui/material/Unstable_Grid2';
 import { Link, useNavigate } from "react-router-dom";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 
 import useSWR from "swr";
 import Loading from "./Loading";
@@ -11,6 +11,7 @@ function Auth({ link, title }) {
     const emailRef = useRef();
     const passwordRef = useRef();
     const navigate = useNavigate();
+    const [ message, setMessage ] = useState("");
 
     async function fetcher() {
 
@@ -28,12 +29,13 @@ function Auth({ link, title }) {
 
         const login = await loginReq.json();
 
+        console.log(login);
+
         return { login }
 
     };
 
     const { data, isError, loading, mutate } = useSWR("/login", fetcher, { revalidateOnMount: false, revalidateOnFocus: false });
-    console.log(data);
     
     if (isError) return <Loading />;
     if (data) {
@@ -42,7 +44,6 @@ function Auth({ link, title }) {
             if (data.login.hasOwnProperty("message")) {
                 if (data.login.message === "Login Successful.") {
                     
-                    console.log(data);
                     return navigate("/dashboard");
 
                 }
@@ -57,6 +58,7 @@ function Auth({ link, title }) {
             <Grid container direction="column" spacing={2} justifyContent="center" alignItems="center" >
                     <Grid>
                         <h1 style={{textAlign: "center"}}>{title}</h1>
+                        <p>{data?.error ? message : null}</p>
                     </Grid>
                     <Grid>
                         <TextField variant="outlined" label="Email" type="email" style={{width: "100%"}} inputRef={emailRef} />

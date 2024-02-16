@@ -94,7 +94,7 @@ function Dashboard({ link }) {
                     </AppBar>
                 </Grid>
                 <Grid justifyContent="center" alignItems="center">
-                    <Outlet />
+                    <Outlet context={[sendNotification]}/>
                 </Grid>
             </Grid>
             <ActionButton notifier={sendNotification} />

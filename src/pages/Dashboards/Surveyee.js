@@ -7,7 +7,7 @@ import ButtonGroup from '@mui/material/ButtonGroup';
 import useSWR from "swr";
 import Loading from '../../components/Loading';
 
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, useOutletContext } from 'react-router-dom';
 import ModuleButton from '../../components/ModuleButton';
 
 import { useEffect, useState } from "react";
@@ -25,6 +25,8 @@ function Surveyee({ link }) {
     const navigate = useNavigate();
     const handleOpen = () => setOpen(true);
     const handleClose = () => {setOpen(false);};
+
+    const [ sendNotification ] = useOutletContext();
 
     const importsArray = [
         { type : "chl", ageGroup: constants.ADULT_TYPE },
@@ -182,6 +184,7 @@ function Surveyee({ link }) {
 
                                 }
 
+                                sendNotification("Successfully deleted surveyee.");
                                 return navigate("/dashboard/surveyees")}}
                                 >Yes</Button>
                         <Button onClick={handleClose}>No</Button>

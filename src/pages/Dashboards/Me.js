@@ -7,6 +7,8 @@ import useSWR from 'swr';
 
 import { useState, useEffect } from "react";
 
+import { useOutletContext } from "react-router-dom";
+
 import Loading from '../../components/Loading';
 import Error from '../Error';
 
@@ -16,6 +18,8 @@ function Me({ link }) {
     const [ confirmPassword, setConfirmPassword ] = useState("");
     const [ email, setEmail ] = useState("");
     const [ username, setUsername ] = useState("");
+
+    const [ sendNotification ] = useOutletContext();
 
     useEffect(() => {
 
@@ -60,7 +64,11 @@ function Me({ link }) {
 
         const me = await meReq.json();
 
-        
+        if (me) {
+
+            sendNotification("Your changes have been submitted.");
+
+        }
 
     }
 

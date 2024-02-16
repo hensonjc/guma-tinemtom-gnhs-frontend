@@ -17,6 +17,8 @@ import { constants } from '../../utils/constants';
 
 import Error from '../Error';
 
+import { useOutletContext } from "react-router-dom";
+
 function Account({ link }) {
 
     const { id } = useParams();
@@ -24,6 +26,8 @@ function Account({ link }) {
     const navigate = useNavigate();
     const handleOpen = () => setOpen(true);
     const handleClose = () => {setOpen(false);};
+
+    const [ sendNotification ] = useOutletContext();
 
 
     async function fetcher() {
@@ -101,6 +105,7 @@ function Account({ link }) {
 
                                 }
 
+                                sendNotification("Successfully deleted account.");
                                 return navigate("/dashboard/accounts")}}
                                 >Yes</Button>
                         <Button onClick={handleClose}>No</Button>

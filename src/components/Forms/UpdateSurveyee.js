@@ -8,6 +8,8 @@ import { constants } from '../../utils/constants';
 
 import { useRef, useEffect, useState } from "react";
 
+import { useOutletContext } from "react-router-dom";
+
 import useSWR from "swr";
 
 function UpdateSurveyee({ id, closer, prefilledData }) {
@@ -17,6 +19,8 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
     const lastNameRef = useRef();
     const ageRef = useRef();
     const raceRef = useRef();
+
+    const [ sendNotification ] = useOutletContext();
 
     useEffect(() => {
 
@@ -53,7 +57,11 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
 
         const updateSurveyee = await updateSurveyeeReq.json();
 
-        console.log(updateSurveyee);
+        if (updateSurveyee) {
+
+            sendNotification("Successfully updated surveyee.");
+
+        }
 
         return { updateSurveyee }
         

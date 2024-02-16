@@ -7,7 +7,7 @@ import ButtonGroup from '@mui/material/ButtonGroup';
 import useSWR from "swr";
 import Loading from '../../components/Loading';
 
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, useOutletContext } from 'react-router-dom';
 import { useState } from 'react';
 
 import AccountActions from '../../components/AccountActions';
@@ -23,6 +23,8 @@ function Household({ link }) {
     const navigate = useNavigate();
     const handleOpen = () => setOpen(true);
     const handleClose = () => {setOpen(false);};
+
+    const [ sendNotification ] = useOutletContext();
 
     async function fetcher() {
 
@@ -100,6 +102,8 @@ function Household({ link }) {
                                     return navigate("/dashboard/error", { state: { navMessage: "Action failed. You do not have enough permissions to perform this action." }});
 
                                 }
+
+                                sendNotification("Successfully deleted household.");
 
                                 return navigate("/dashboard/households")}}
                                 >Yes</Button>

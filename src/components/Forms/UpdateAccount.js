@@ -6,6 +6,8 @@ import { constants } from '../../utils/constants';
 
 import { useRef, useEffect } from "react";
 
+import { useOutletContext } from "react-router-dom";
+
 import useSWR from "swr";
 import Loading from '../Loading';
 
@@ -14,6 +16,8 @@ function UpdateAccount({ id, closer, prefilledData }) {
     const emailRef = useRef();
     const usernameRef = useRef();
     const roleRef = useRef();
+
+    const [ sendNotification ] = useOutletContext();
 
     useEffect(() => {
 
@@ -45,7 +49,11 @@ function UpdateAccount({ id, closer, prefilledData }) {
 
         const updateAccount = await updateAccountReq.json();
 
-        console.log(updateAccount);
+        if (updateAccount) {
+
+            sendNotification("Successfully updated account.")
+
+        }
 
         return { updateAccount }
         
