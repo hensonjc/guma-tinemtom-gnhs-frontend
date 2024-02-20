@@ -121,7 +121,7 @@ function Household({ link }) {
                     <p>ID: {data.household.household._id}</p>
                     <p>Address: {data.household.household.householdAddress}</p>
                     <p>Town: {data.household.household.householdTown}</p>
-                    <p>Scheduled Date: {data.household.household.scheduledDate}</p>
+                    <p>Scheduled Date: {new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}</p>
                     <p>Adult Surveyee: {data.household.household.adultSurveyee || "None."}</p>
                     <p>Child Surveyee: {data.household.household.childSurveyee || "None."}</p>
                 </Grid>
