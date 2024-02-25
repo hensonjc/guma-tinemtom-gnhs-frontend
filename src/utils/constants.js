@@ -1,5 +1,5 @@
 export const constants = {
-    BACKEND_ADDRESS : "https://guma-tinemtom-gzvh8.ondigitalocean.app",
+    BACKEND_ADDRESS : "https://gnhsapi.kazdejesus.com",
     ADULT_TYPE : "adult",
     CHILD_TYPE : "child",
     BOTH_TYPE : "both",
