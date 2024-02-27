@@ -190,7 +190,7 @@ export const emp = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{EMPHOURS_A} == null" // Assuming 'EMPHOURS_A' represents the response where the respondent refused or didn't know how many hours they usually work
+        visibleIf: "{EMPHOURS_A} == ''" // Assuming 'EMPHOURS_A' represents the response where the respondent refused or didn't know how many hours they usually work
         // Skip logic can be implemented here if needed.
     },
     {

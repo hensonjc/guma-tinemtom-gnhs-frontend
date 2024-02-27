@@ -126,7 +126,7 @@ export const utz = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{LASTDR_A} != '1'" // Assuming 'LASTDR_A' represents the nature of the last doctor visit. Adjust if necessary based on your dataset's structure.
+        visibleIf: "{LASTDR_A} != '1' && {WELLNESS_A} != '1'" // Assuming 'LASTDR_A' represents the nature of the last doctor visit. Adjust if necessary based on your dataset's structure.
         // Skip logic can be implemented here if needed.
     },
     {

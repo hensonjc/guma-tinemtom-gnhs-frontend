@@ -32,7 +32,7 @@ export const foo = [
     {
         type: "radiogroup",
         name: "FSNAP30D_A",
-        title: "Did ^YOUFAMLVHERE_A receive ^FSSNAPNM in the LAST 30 days?",
+        title: "Did your family receive food stamp benefit in the LAST 30 days?",
         isRequired: false,
         colCount: 1,
         choices: [

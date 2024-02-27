@@ -59,6 +59,7 @@ export const can = [
     },
     {
         type: "text",
+        inputType: "number",
         name: "CANAGE1_A",
         title: "How old were you when a doctor or other health professional first told you that you had said cancer?",
         isRequired: false,

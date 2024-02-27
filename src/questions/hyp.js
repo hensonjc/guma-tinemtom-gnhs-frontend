@@ -41,15 +41,18 @@ export const hyp = [
         "hasOther": false // Depending on your requirement, this can be added to allow an "Other" option
       },
       {
-        "type": "radiogroup",
+        "type": "text",
+        inputType: "number",
         "name": "HYBPCKNO",
         "title": "About how long has it been since you had your blood pressure checked by a doctor, nurse, or other health professional?",
         "isRequired": true,
-        "choices": [
-          { "value": 0, "text": "Never" },
-          { "value": 95, "text": "95 or more" },
-          { "value": 97, "text": "Refused" },
-          { "value": 99, "text": "Don't know" }
+        validators: [
+          {
+              type: "numeric",
+              minValue: 0,
+              maxValue: 95,
+              text: "Please enter a valid number between 0 or 95. Leave blank if Refused or Don't Know."
+          }
         ],
         "hasOther": false, // Depending on your requirement, this can be added to allow an "Other" option
         "visibleIf": "{HYPEV_A} == 1", // Condition based on the answer to the previous question (HYPEV_A)
@@ -86,7 +89,7 @@ export const hyp = [
           { "value": 7, "text": "Refused" },
           { "value": 9, "text": "Don't know" }
         ],
-        "visibleIf": "{HYBPCKTP} >= 1 and {HYPEV_A} == 1", // Condition based on previous questions (HYBPCKTP and HYPEV_A)
+        "visibleIf": "{HYBPCKTP} >= 1 && {HYPEV_A} == 1 && {HYBPCKTP} != 7 && {HYBPCKTP} != 9", // Condition based on previous questions (HYBPCKTP and HYPEV_A)
         "hasOther": false // Depending on your requirement, this can be added to allow an "Other" option
       },
       {

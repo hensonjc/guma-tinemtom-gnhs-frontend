@@ -31,7 +31,7 @@ import { dnc } from '../../questions/dnc';
 import { utz } from '../../questions/utz';
 import { abh } from '../../questions/abh';
 import { tlh } from '../../questions/tlh';
-import { pmd } from '../../questions/pmd';
+import { pmd, pmd_c } from '../../questions/pmd';
 import { ims } from '../../questions/ims';
 import { ptc } from '../../questions/ptc';
 import { anx } from '../../questions/anx';
@@ -181,7 +181,7 @@ function AccountSurvey({ link }) {
                 setSurvey(tlh);
                 break;
             case "pmd":
-                setSurvey(pmd);
+                data?.patient?.age < 18 ? setSurvey(pmd_c) : setSurvey(pmd);
                 break;
             case "ims":
                 setSurvey(ims);

@@ -73,7 +73,7 @@ export const hou = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{AGE_A} >= 18" // Adjust the condition based on your age variable
+        visibleIf: "true" // Adjust the condition based on your age variable
         // Skip logic can be implemented here if needed.
     },
     {
