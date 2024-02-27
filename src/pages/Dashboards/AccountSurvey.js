@@ -78,7 +78,6 @@ import { scr } from '../../questions/scr';
 import { fem } from '../../questions/fem';
 
 import Loading from '../../components/Loading';
-import Error from '../Error';
 
 function AccountSurvey({ link }) {
 
@@ -108,12 +107,7 @@ function AccountSurvey({ link }) {
 
     }
 
-    const { data, isLoading } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher, {
-        revalidateIfStale: false,
-        revalidateOnFocus: false,
-        revalidateOnMount: false,
-        revalidateOnReconnect: false
-    })
+    const { data, isLoading } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher)
 
     useEffect(() => {
 
