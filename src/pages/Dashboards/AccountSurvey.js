@@ -77,6 +77,8 @@ import { nhc } from '../../questions/nhc';
 import { scr } from '../../questions/scr';
 import { fem } from '../../questions/fem';
 
+import Loading from '../../components/Loading';
+import Error from '../Error';
 
 function AccountSurvey({ link }) {
 
@@ -106,11 +108,14 @@ function AccountSurvey({ link }) {
 
     }
 
-    const { data } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher)
+    const { data, isLoading } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher, {
+        revalidateIfStale: false,
+        revalidateOnFocus: false,
+        revalidateOnMount: false,
+        revalidateOnReconnect: false
+    })
 
     useEffect(() => {
-
-        console.log(data);
 
         switch (surveyModule) {
             case "chl":
@@ -313,7 +318,7 @@ function AccountSurvey({ link }) {
         };
 
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [surveyModule]);
+    }, [surveyModule, isLoading]);
 
     const saveResults = function() {
 
@@ -385,7 +390,7 @@ function AccountSurvey({ link }) {
             </Typography>
         </Grid>
         <Grid maxHeight="100vh">
-            <Survey model={surveyModel} />
+            { isLoading ? <Loading /> : <Survey model={surveyModel} /> }
         </Grid>
         </>
     );
