@@ -49,7 +49,7 @@ export const nat = [
         min: 1900,
         max: 2030,
         requiredErrorText: "Please enter the year you came to Guam to stay.",
-        visibleIf: "NATUSBORN_A != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or U.S. territory
+        visibleIf: "{NATUSBORN_A} != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or U.S. territory
         // Skip logic can be implemented here if needed.
     },
     {
@@ -79,7 +79,7 @@ export const nat = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "NATUSBORN_A != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or U.S. territory or born in American Samoa
+        visibleIf: "{NATUSBORN_A} != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or U.S. territory or born in American Samoa
         // Skip logic can be implemented here if needed.
     },
     {
@@ -113,7 +113,7 @@ export const nat = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "NATUSBORN_A != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or a U.S. territory or born in American Samoa but are U.S. citizens
+        visibleIf: "{NATUSBORN_A} != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or a U.S. territory or born in American Samoa but are U.S. citizens
         // Skip logic can be implemented here if needed.
     }
 ];

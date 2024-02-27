@@ -275,3 +275,230 @@ export const phy = [
     },
     
 ];
+
+
+export const phy_c = [
+
+    {
+        type: "radiogroup",
+        name: "SPORT_C",
+        title: "In the past 12 months, did your child play or participate on a sports team or club or take sports lessons either at school or in the community?",
+        isRequired: true,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Yes"
+            },
+            {
+                value: 2,
+                text: "No"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true", // Assuming 'AGE_C' represents age of the child
+        // Skip logic can be implemented here if needed.
+    },
+    {
+        type: "radiogroup",
+        name: "PEGYM_C",
+        title: "In the past 12 months, did your child take a Physical Education, PE, or gym class?",
+        isRequired: true,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Yes"
+            },
+            {
+                value: 2,
+                text: "No"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true", // Assuming 'AGE_C' represents age of the child
+        // Skip logic can be implemented here if needed.
+    },
+    {
+        type: "radiogroup",
+        name: "PADAYS_C",
+        title: "In a typical week during the school year, how often does your name exercise, play a sport, or participate in physical activity for at least 60 minutes a day? Would you say never, some days, most days, or every day?",
+        isRequired: true,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Never"
+            },
+            {
+                value: 2,
+                text: "Some days"
+            },
+            {
+                value: 3,
+                text: "Most days"
+            },
+            {
+                value: 4,
+                text: "Every day"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true", // Assuming 'AGE_C' represents age of the child
+        // Skip logic can be implemented here if needed.
+        // Skip instructions provided in comments for reference
+        // Skip Instructions: <1-4,RF,DK> [goto STRENGTH_C]
+        // Sample child's name Fill ALIAS of HHSTAT_C=1 Never Some days Most days Every day Refused Don't Know
+    },
+    {
+        type: "radiogroup",
+        name: "STRENGTH_C",
+        title: "In a typical week during the school year, how often does your name do exercises to strengthen or tone ^hisher_C muscles, such as sit-ups, push-ups, or weight lifting? Would you say never, some days, most days, or every day?",
+        isRequired: true,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Never"
+            },
+            {
+                value: 2,
+                text: "Some days"
+            },
+            {
+                value: 3,
+                text: "Most days"
+            },
+            {
+                value: 4,
+                text: "Every day"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true", // Assuming 'AGE_C' represents age of the child
+        // Skip logic can be implemented here if needed.
+        // Skip Instructions: <1-4,RF,DK> [goto WALK_C]
+        // Sample child's name Fill ALIAS of HHSTAT_C=1 his/her/their
+        // if GEN.SEX_FINAL[PX_C]=1 fill "his"; else if GEN.SEX_FINAL[PX_C]=2 fill "her"; else if GEN.SEX_FINAL[PX_C] in (blank,DK,RF): fill "their"
+    },
+    {
+        type: "radiogroup",
+        name: "WALK_C",
+        title: "In a typical week during the school year, how often does your name walk for at least 10 minutes at a time? Would you say never, some days, most days, or every day?",
+        isRequired: true,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Never"
+            },
+            {
+                value: 2,
+                text: "Some days"
+            },
+            {
+                value: 3,
+                text: "Most days"
+            },
+            {
+                value: 4,
+                text: "Every day"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true", // Assuming 'AGE_C' represents age of the child
+        // Skip logic can be implemented here if needed.
+        // Skip Instructions: <1-4,RF,DK> [goto BIKE_C]
+        // Sample child's name Fill ALIAS of HHSTAT_C=1 Never Some days Most days Every day Refused Don't Know
+    },
+    {
+        type: "radiogroup",
+        name: "BIKE_C",
+        title: "In a typical week during the school year, how often does your name ride a bike for at least 10 minutes at a time? Would you say never, some days, most days, or every day?",
+        isRequired: true,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Never"
+            },
+            {
+                value: 2,
+                text: "Some days"
+            },
+            {
+                value: 3,
+                text: "Most days"
+            },
+            {
+                value: 4,
+                text: "Every day"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true", // Assuming 'AGE_C' represents age of the child
+        // Skip logic can be implemented here if needed.
+        // Skip Instructions: <1-4,RF,DK> [goto Next Section]
+        // Sample child's name Fill ALIAS of HHSTAT_C=1 Never Some days Most days Every day Refused Don't Know
+    }
+];

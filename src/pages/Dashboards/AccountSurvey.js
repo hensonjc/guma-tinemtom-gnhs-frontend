@@ -42,10 +42,10 @@ import { gad } from '../../questions/gad';
 import { cig } from '../../questions/cig';
 import { otb } from '../../questions/otb';
 import { aqs } from '../../questions/aqs';
-import { phy } from '../../questions/phy';
+import { phy, phy_c } from '../../questions/phy';
 import { wlk } from '../../questions/wlk';
 import { cpa } from '../../questions/cpa';
-import { slp } from '../../questions/slp';
+import { slp, slp_c } from '../../questions/slp';
 import { dnu } from '../../questions/dnu';
 import { cih } from '../../questions/cih';
 import { gni } from '../../questions/gni';
@@ -106,9 +106,11 @@ function AccountSurvey({ link }) {
 
     }
 
-    const { data, isLoading, error } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher)
+    const { data } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher)
 
     useEffect(() => {
+
+        console.log(data);
 
         switch (surveyModule) {
             case "chl":
@@ -181,7 +183,7 @@ function AccountSurvey({ link }) {
                 setSurvey(tlh);
                 break;
             case "pmd":
-                data?.patient?.age < 18 ? setSurvey(pmd_c) : setSurvey(pmd);
+                data?.patient?.patient?.age < 18 ? setSurvey(pmd_c) : setSurvey(pmd);
                 break;
             case "ims":
                 setSurvey(ims);
@@ -214,7 +216,7 @@ function AccountSurvey({ link }) {
                 setSurvey(aqs);
                 break;
             case "phy":
-                setSurvey(phy);
+                data?.patient?.patient?.age < 18 ? setSurvey(phy_c) : setSurvey(phy);
                 break;
             case "wlk":
                 setSurvey(wlk);
@@ -223,7 +225,7 @@ function AccountSurvey({ link }) {
                 setSurvey(cpa);
                 break;
             case "slp":
-                setSurvey(slp);
+                data?.patient?.patient?.age < 18 ? setSurvey(slp_c) : setSurvey(slp);
                 break;
             case "dnu":
                 setSurvey(dnu);
@@ -310,6 +312,7 @@ function AccountSurvey({ link }) {
                 break;
         };
 
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [surveyModule]);
 
     const saveResults = function() {
@@ -344,6 +347,7 @@ function AccountSurvey({ link }) {
 
         return false;
 
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     surveyModel.onValueChanged.add(saveResults);

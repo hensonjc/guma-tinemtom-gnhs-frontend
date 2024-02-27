@@ -63,7 +63,6 @@ export const can = [
         name: "CANAGE1_A",
         title: "How old were you when a doctor or other health professional first told you that you had said cancer?",
         isRequired: false,
-        inputType: "number",
         validators: [
             {
                 type: "numeric",

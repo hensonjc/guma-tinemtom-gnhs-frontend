@@ -87,7 +87,7 @@ export const nhc = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{AGEC} >= 6 && {AGEC} <= 17" // Assuming 'AGEC' represents the age of the child being surveyed
+        visibleIf: "true" // Assuming 'AGEC' represents the age of the child being surveyed
         // Skip logic can be implemented here if needed based on specific criteria
     },
     {
