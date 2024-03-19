@@ -8,6 +8,8 @@ import ImportContactsIcon from '@mui/icons-material/ImportContacts';
 import LocationCityIcon from '@mui/icons-material/LocationCity';
 import CakeIcon from '@mui/icons-material/Cake';
 
+import { Link } from "react-router-dom";
+
 function AccountProfile({ id, createdAt, updatedAt, username, role, address, town, scheduledDate, adultSurveyee, childSurveyee, firstName, lastName, gender, age }) {
 
     return <>
@@ -82,14 +84,14 @@ function AccountProfile({ id, createdAt, updatedAt, username, role, address, tow
             { adultSurveyee ? <Grid xs={12} md={6} lg={6}>
                 <PersonIcon />
                 <p>
-                    <span style={{fontWeight: "bolder"}}>Adult Surveyee:</span> {adultSurveyee}
+                    <span style={{fontWeight: "bolder"}}>Adult Surveyee:</span> <Link to={`/dashboard/surveyee/${adultSurveyee}`}>{adultSurveyee}</Link>
                 </p>
             </Grid> : null }
 
-            { childSurveyee ? <Grid xs={12} md={6} lg={6}>
+            { childSurveyee !== "None." && childSurveyee ? <Grid xs={12} md={6} lg={6}>
                 <PersonIcon />
                 <p>
-                    <span style={{fontWeight: "bolder"}}>Child Surveyee:</span> {childSurveyee}
+                    <span style={{fontWeight: "bolder"}}>Child Surveyee:</span> <Link to={`/dashboard/surveyee/${childSurveyee}`}>{childSurveyee}</Link>
                 </p>
             </Grid> : null }
 

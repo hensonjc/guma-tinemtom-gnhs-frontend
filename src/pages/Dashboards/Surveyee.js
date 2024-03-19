@@ -14,8 +14,11 @@ import { useEffect, useState } from "react";
 import { constants } from '../../utils/constants';
 
 import AccountActions from '../../components/AccountActions';
+import AccountProfile from '../../components/AccountProfile';
 
 import Error from '../Error';
+
+import Paper from "@mui/material/Paper";
 
 function Surveyee({ link }) {
 
@@ -194,18 +197,30 @@ function Surveyee({ link }) {
             </Modal>
             <Grid container direction="column" rowSpacing={2}>
                 <Grid>
-                    <Typography variant="h3" component="h1">
-                        Surveyee Account of {data?.surveyee?.patient?.firstName} {data?.surveyee?.patient?.lastName}
+                    <Typography variant="h3" component="h1" sx={{ fontWeight: "bolder" }}>
+                        {data?.surveyee?.patient?.firstName.toUpperCase()} {data?.surveyee?.patient?.lastName ? data?.surveyee?.patient?.lastName.toUpperCase() : null}
+                    </Typography>
+                    <Typography variant="p" component="h2" sx={{ fontSize: "1rem", opacity: "0.5" }} >
+                        { data?.surveyee?.patient?.age >= 18 ? "ADULT" : data?.surveyee?.patient?.age < 18 ? "CHILD" : null } SURVEYEE
                     </Typography>
                 </Grid>
-                <Grid>
-                    <p>ID: {data?.surveyee?.patient?._id}</p>
+                <Grid> 
+                    <Paper elevation={3}>
+                        <AccountProfile id={data?.surveyee?.patient?._id}  
+                                    firstName={data?.surveyee?.patient?.firstName}
+                                    lastName={data?.surveyee?.patient?.lastName}
+                                    age={data?.surveyee?.patient?.age}
+                                    createdAt={data?.surveyee?.patient?.createdAt}
+                                    updatedAt={data?.surveyee?.patient?.updatedAt}
+                        />
+                    </Paper>
+                    {/* <p>ID: {data?.surveyee?.patient?._id}</p>
                     <p>First Name: {data?.surveyee?.patient?.firstName} </p>
                     <p>Last Name: {data?.surveyee?.patient?.lastName} </p>
                     <p>Gender: {data?.surveyee?.patient?.gender} </p>
                     <p>Age: {data?.surveyee?.patient?.age}</p>
                     <p>Created: {data?.surveyee?.patient?.createdAt}</p>
-                    <p>Updated: {data?.surveyee?.patient?.updatedAt}</p>
+                    <p>Updated: {data?.surveyee?.patient?.updatedAt}</p> */}
                 </Grid>
                 <Grid>
                 <AccountActions id={data?.surveyee?.patient?._id} type="surveyee" 
@@ -228,26 +243,26 @@ function Surveyee({ link }) {
                     </Typography>
                 </Grid>
                 <Grid container justifyContent={"space-around"}>
-                    { completedModules.length > 0 ? completedModules.map((value) => {
-                        if (value.length < 1) return null;
-                        return <Grid xs={12} md={4} lg={3}><ModuleButton key={value} isCompleted={true} moduleName={value} link={`/dashboard/surveyee/${id}/survey/${value}`} /></Grid>
-                    }) : "No completed modules"
-                    }
+                        { completedModules.length > 0 ? completedModules.map((value) => {
+                            if (value.length < 1) return null;
+                            return <Grid xs={12} md={4} lg={3}><ModuleButton key={value} isCompleted={true} moduleName={value} link={`/dashboard/surveyee/${id}/survey/${value}`} /></Grid>
+                        }) : "No completed modules"
+                        }
                 </Grid>
                 <Grid>
                     <Typography variant="h5" component="h3">
                         Incomplete Modules
                     </Typography>
                 </Grid>
-                <Grid container>
-                    {
-                    importsArray.map((value) => {
-                        if (completedModules.includes(value.type)) return null;
-                        if (parseInt(data?.surveyee?.patient?.age) >= 18 && value.ageGroup === constants.ADULT_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
-                        if (parseInt(data?.surveyee?.patient?.age) <= 17 && value.ageGroup === constants.CHILD_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
-                        if (value.ageGroup === constants.BOTH_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
-                    })
-                    }
+                <Grid container justifyContent={"space-around"}>
+                        {
+                        importsArray.map((value) => {
+                            if (completedModules.includes(value.type)) return null;
+                            if (parseInt(data?.surveyee?.patient?.age) >= 18 && value.ageGroup === constants.ADULT_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                            if (parseInt(data?.surveyee?.patient?.age) <= 17 && value.ageGroup === constants.CHILD_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                            if (value.ageGroup === constants.BOTH_TYPE) return <Grid xs={12} md={4} lg={3}><ModuleButton key={value.type} isCompleted={false} moduleName={value.type} link={`/dashboard/surveyee/${id}/survey/${value.type}`} /></Grid>
+                        })
+                        }
                 </Grid>
             </Grid>
         </>

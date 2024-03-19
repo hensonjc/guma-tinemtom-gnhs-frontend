@@ -16,6 +16,8 @@ import { constants } from '../../utils/constants';
 import Error from '../Error';
 import AccountProfile from '../../components/AccountProfile';
 
+import Paper from "@mui/material/Paper";
+
 function Household({ link }) {
 
     const { id } = useParams();
@@ -114,24 +116,29 @@ function Household({ link }) {
             </Modal>
             <Grid container direction="column" rowSpacing={2}>
                 <Grid>
-                    <Typography variant="h3" component="h1">
-                        Household Account of {data.household.household.householdName}
+                    <Typography variant="h3" component="h1" sx={{ fontWeight: "bolder" }}>
+                        {data.household.household.householdName.toUpperCase()}
+                    </Typography>
+                    <Typography variant="p" component="h2" sx={{ fontSize: "1rem", opacity: "0.5" }} >
+                        HOUSEHOLD
                     </Typography>
                 </Grid>
                 <Grid>
-                    <AccountProfile id={data.household.household._id}  
-                        householdAddress={data.household.household.householdAddress}
-                        town={data.household.household.householdTown}
-                        scheduledDate={new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}
-                        adultSurveyee={data.household.household.adultSurveyee || "None."}
-                        childSurveyee={data.household.household.childSurveyee || "None."}
-                    />
-                    {/* <p>ID: {data.household.household._id}</p>
-                    <p>Address: {data.household.household.householdAddress}</p>
-                    <p>Town: {data.household.household.householdTown}</p>
-                    <p>Scheduled Date: {new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}</p>
-                    <p>Adult Surveyee: {data.household.household.adultSurveyee || "None."}</p>
-                    <p>Child Surveyee: {data.household.household.childSurveyee || "None."}</p> */}
+                    <Paper elevation={2} sx={{paddingTop: "1rem", paddingBottom: "1rem"}}>
+                        <AccountProfile id={data.household.household._id}  
+                            householdAddress={data.household.household.householdAddress}
+                            town={data.household.household.householdTown}
+                            scheduledDate={new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}
+                            adultSurveyee={data.household.household.adultSurveyee || "None."}
+                            childSurveyee={data.household.household.childSurveyee || "None."}
+                        />
+                        {/* <p>ID: {data.household.household._id}</p>
+                        <p>Address: {data.household.household.householdAddress}</p>
+                        <p>Town: {data.household.household.householdTown}</p>
+                        <p>Scheduled Date: {new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}</p>
+                        <p>Adult Surveyee: {data.household.household.adultSurveyee || "None."}</p>
+                        <p>Child Surveyee: {data.household.household.childSurveyee || "None."}</p> */}
+                    </Paper>
                 </Grid>
                 <Grid>
                     <AccountActions id={id} type="household" 

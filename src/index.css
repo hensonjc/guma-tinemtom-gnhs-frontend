@@ -8,7 +8,7 @@
 
 }
 
-html, body, #root {
+html, body {
 
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Public Sans','Segoe UI', 'Roboto', 'Oxygen',
@@ -16,10 +16,10 @@ html, body, #root {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  min-height: 100vh;
-  min-width: 100vw;
-  height: 100vh;
-  width: 100vw;
+  min-height: 90vh;
+  min-width: 90vw;
+  height: 100%;
+  width: 100%;
 
 }
 
