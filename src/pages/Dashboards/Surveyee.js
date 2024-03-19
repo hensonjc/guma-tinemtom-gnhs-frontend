@@ -91,7 +91,8 @@ function Surveyee({ link }) {
         { type : "nhc", ageGroup: constants.CHILD_TYPE },
         { type : "scr", ageGroup: constants.CHILD_TYPE },
         { type : "fem", ageGroup: constants.BOTH_TYPE },
-        { type : "gout", ageGroup: constants.BOTH_TYPE }
+        { type : "gout", ageGroup: constants.BOTH_TYPE },
+        { type: "misc", ageGroup: constants.BOTH_TYPE }
       ];
 
       const style = {

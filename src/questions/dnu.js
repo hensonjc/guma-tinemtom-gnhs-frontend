@@ -15,7 +15,7 @@ export const dnu = [
                 text: "Please enter a valid frequency between 1 and 995, or '997' for 'Never'."
             }
         ],
-        maxLength: 3, // Limits input length to 3 digits
+        malgength: 3, // Limits input length to 3 digits
         autoComplete: "off",
         visibleIf: true // Assuming this question is relevant and visible to all Sample Adults 18+
         // Universe logic for NHIS 'Sample Adults 18+' is set to true to make the question visible for all in this demographic.
@@ -79,7 +79,7 @@ export const dnu = [
                 text: "Please enter a valid frequency between 1 and 995, or '997' for 'Never'."
             }
         ],
-        maxLength: 3, // Limits input length to 3 digits
+        malgength: 3, // Limits input length to 3 digits
         autoComplete: "off",
         visibleIf: true // Assuming this question is relevant and visible to all Sample Adults 18+
         // Universe logic for NHIS 'Sample Adults 18+' is set to true to make the question visible for all in this demographic.
@@ -136,7 +136,7 @@ export const dnu = [
             {
                 type: "text",
                 minLength: 1,
-                maxLength: 50,
+                malgength: 50,
                 text: "Please enter the frequency."
             }
         ],
@@ -200,7 +200,7 @@ export const dnu = [
                 text: "Please enter a valid frequency between 0 and 995, or '997' for 'Never'."
             }
         ],
-        maxLength: 3, // Limits input length to 3 digits
+        malgength: 3, // Limits input length to 3 digits
         autoComplete: "off",
         requiredErrorText: "Please indicate how often you drank sports and energy drinks in the past month.",
         visibleIf: true // Assuming this question is relevant and visible to all Sample Adults 18+
@@ -264,7 +264,7 @@ export const dnu = [
                 text: "Please enter a valid frequency between 0 and 995, or '997' for 'Never'."
             }
         ],
-        maxLength: 3, // Limits input length to 3 digits
+        malgength: 3, // Limits input length to 3 digits
         autoComplete: "off",
         requiredErrorText: "Please indicate how often you drank sweetened fruit drinks in the past month.",
         visibleIf: true // Assuming this question is relevant and visible to all Sample Adults 18+

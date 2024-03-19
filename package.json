@@ -50,5 +50,8 @@
         "calc": false
       }
     ]
+  },
+  "devDependencies": {
+    "cypress": "^13.6.6"
   }
 }

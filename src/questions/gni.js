@@ -61,8 +61,8 @@ export const gni = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "true", // Assuming 'AGE_A' represents the age of the respondent, and 'GNIPATH_FLG' is a flag indicating certain criteria for the sample
-        // Universe logic for Sample Adults 18+ where GNIPATH_FLG is set to 1 or 2 is applied using the visibleIf condition.
+        visibleIf: "true", // Assuming 'AGE_A' represents the age of the respondent, and 'GNIPATH_Flg' is a flag indicating certain criteria for the sample
+        // Universe logic for Sample Adults 18+ where GNIPATH_Flg is set to 1 or 2 is applied using the visibleIf condition.
     },
     {
         type: "text",

@@ -35,7 +35,7 @@ export const nat = [
         title: "In what state or U.S. territory were you born?",
         isRequired: false,
         requiredErrorText: "Please enter your birth state or U.S. territory.",
-        maxLength: 100,
+        malgength: 100,
         inputType: "text",
         visibleIf: "{NATUSBORN_A} == 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or U.S. territory
         // Skip logic can be implemented here if needed.

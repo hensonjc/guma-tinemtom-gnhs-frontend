@@ -11,7 +11,6 @@ function Auth({ link, title }) {
     const emailRef = useRef();
     const passwordRef = useRef();
     const navigate = useNavigate();
-    const [ message, setMessage ] = useState("");
 
     async function fetcher() {
 
@@ -29,28 +28,34 @@ function Auth({ link, title }) {
 
         const login = await loginReq.json();
 
-        console.log(login);
-
         return { login }
 
     };
 
-    const { data, isError, loading, mutate } = useSWR("/login", fetcher, { revalidateOnMount: false, revalidateOnFocus: false });
-    
+
+    const { data, isError, loading, mutate } = useSWR("/login", fetcher, { revalidateOnMount: false, revalidateOnFocus: false, revalidateOnReconnect: false, revalidateIfStale: false });
+
+
     if (isError) return <Loading />;
     if (data) {
 
+        console.log(data);
+
         if (data.hasOwnProperty("login")) {
+
             if (data.login.hasOwnProperty("message")) {
                 if (data.login.message === "Login Successful.") {
                     
                     return navigate("/dashboard");
 
                 }
+
             }
+
+
         }
 
-    }
+    };
 
     return (
         <>
@@ -58,7 +63,9 @@ function Auth({ link, title }) {
             <Grid container direction="column" spacing={2} justifyContent="center" alignItems="center" >
                     <Grid>
                         <h1 style={{textAlign: "center"}}>{title}</h1>
-                        <p>{data?.error ? message : null}</p>
+                    </Grid>
+                    <Grid>
+                        { data?.login?.error && !loading ? <p style={{textAlign: "center", color: "red"}}>Invalid Credentials.</p> : <p style={{textAlign: "center"}}>Enter your credentials.</p>}
                     </Grid>
                     <Grid>
                         <TextField variant="outlined" label="Email" type="email" style={{width: "100%"}} inputRef={emailRef} />

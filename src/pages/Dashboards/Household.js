@@ -14,6 +14,7 @@ import AccountActions from '../../components/AccountActions';
 import { constants } from '../../utils/constants';
 
 import Error from '../Error';
+import AccountProfile from '../../components/AccountProfile';
 
 function Household({ link }) {
 
@@ -118,12 +119,19 @@ function Household({ link }) {
                     </Typography>
                 </Grid>
                 <Grid>
-                    <p>ID: {data.household.household._id}</p>
+                    <AccountProfile id={data.household.household._id}  
+                        householdAddress={data.household.household.householdAddress}
+                        town={data.household.household.householdTown}
+                        scheduledDate={new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}
+                        adultSurveyee={data.household.household.adultSurveyee || "None."}
+                        childSurveyee={data.household.household.childSurveyee || "None."}
+                    />
+                    {/* <p>ID: {data.household.household._id}</p>
                     <p>Address: {data.household.household.householdAddress}</p>
                     <p>Town: {data.household.household.householdTown}</p>
                     <p>Scheduled Date: {new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}</p>
                     <p>Adult Surveyee: {data.household.household.adultSurveyee || "None."}</p>
-                    <p>Child Surveyee: {data.household.household.childSurveyee || "None."}</p>
+                    <p>Child Surveyee: {data.household.household.childSurveyee || "None."}</p> */}
                 </Grid>
                 <Grid>
                     <AccountActions id={id} type="household" 

@@ -18,6 +18,10 @@ import { constants } from '../../utils/constants';
 import Error from '../Error';
 
 import { useOutletContext } from "react-router-dom";
+import AccountProfile from '../../components/AccountProfile';
+
+import Paper from '@mui/material/Paper';
+
 
 function Account({ link }) {
 
@@ -114,12 +118,26 @@ function Account({ link }) {
             </Modal>
         <Grid container direction="column" rowSpacing={2}>
             <Grid>
-                <Typography variant="h3" component="h1">
-                    Account of {data.account.account.username}
-                </Typography>
+
+                    <Typography variant="h3" component="h1" sx={{ fontWeight: "bolder" }}>
+                        {data.account.account.username.toUpperCase()}
+                    </Typography>
+                    <Typography variant="p" component="h2" sx={{ fontSize: "1rem", opacity: "0.5" }} >
+                        ACCOUNT
+                    </Typography>
+
             </Grid>
             <Grid>
-                <p>ID: {data.account.account._id}</p>
+                <Paper elevation={2} sx={{paddingTop: "1rem", paddingBottom: "1rem"}}>
+                    <AccountProfile id={data.account.account._id}
+                            createdAt={data.account.account.createdAt}
+                            updatedAt={data.account.account.updatedAt}
+                            username={data.account.account.username}
+                            role={data.account.account.role}
+                    />
+                </Paper>
+
+                {/* <p>ID: {data.account.account._id}</p>
                 <p>Username: {data.account.account.username} </p>
                 <p>Created: {data.account.account.createdAt}</p>
                 <p>Updated: {data.account.account.updatedAt}</p>
@@ -127,7 +145,7 @@ function Account({ link }) {
                 data.account.account.role === 0 ? "Viewer" :
                 data.account.account.role === 1 ? "Editor" :
                 data.account.account.role === 2 ? "Admin" : 
-                data.account.account.role === 3 ? "Root" : "No role"})</p>
+                data.account.account.role === 3 ? "Root" : "No role"})</p> */}
             </Grid>
             <Grid>
                 <AccountActions id={data.account.account._id} type="account" prefilledData={{username: data.account.account.username, email: data.account.account.email, role: data.account.account.role }}

@@ -606,7 +606,7 @@ export const ins =  [
         isRequired: false,
         inputType: "text",
         placeHolder: "Enter the name of the plan",
-        maxLength: 500,
+        malgength: 500,
         requiredErrorText: "Please enter the name of the plan.",
         visibleIf: "{HICOV_A} == '2'", // Assuming 'HICOV_A' represents coverage by another government program
         // Skip logic can be implemented here if needed.
@@ -949,7 +949,7 @@ export const ins =  [
         title: "What is your other reason for not having coverage?",
         isRequired: false,
         inputType: "text",
-        maxLength: 500,
+        malgength: 500,
         placeHolder: "Type your response here",
         hideIfChoicesEmpty: true,
         visibleIf: "{RSNHIOTH_A} == '1'", // Show this question only if the respondent selected "Yes" for having another reason for not having coverage in the previous question.

@@ -62,6 +62,7 @@ import { tbh } from '../../questions/tbh';
 import { tel } from '../../questions/tel';
 
 import { gout } from '../../questions/gout';
+import { misc } from '../../questions/misc';
 
 // Child Surveys
 
@@ -305,6 +306,9 @@ function AccountSurvey({ link }) {
                 break;
             case "gout":
                 setSurvey(gout);
+                break;
+            case "misc":
+                setSurvey(misc);
                 break;
             default:
                 setSurvey({});

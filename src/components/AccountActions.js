@@ -3,6 +3,7 @@ import Modal from '@mui/material/Modal';
 import Typography from '@mui/material/Typography';
 import Button from '@mui/material/Button';
 import ButtonGroup from '@mui/material/ButtonGroup';
+import Paper from '@mui/material/Paper';
 
 import { useState } from "react";
 import UpdateAccount from './Forms/UpdateAccount';
@@ -47,10 +48,14 @@ function AccountActions({ id, type, prefilledData, onDelete }) {
                 </Typography>
                 </Grid>
             </Modal>
-            <ButtonGroup>
-                <Button onClick={handleOpen}>Update</Button>
-                <Button onClick={onDelete}>Delete</Button>
-            </ButtonGroup>
+            
+            <Paper elevation={2} square="false" sx={{paddingTop: "1rem", paddingBottom: "1rem"}}>
+                <Typography variant="h6" component="h4" color="#1976D2" sx={{ fontWeight: "bold" }}>Actions</Typography>
+                <ButtonGroup>
+                    <Button onClick={handleOpen}>Update</Button>
+                    <Button onClick={onDelete}>Delete</Button>
+                </ButtonGroup>
+            </Paper>
         </>
     );
 

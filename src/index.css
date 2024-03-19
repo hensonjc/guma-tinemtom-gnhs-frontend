@@ -4,10 +4,12 @@
   padding: 0;
   text-decoration: none;
   outline: none;
+  box-sizing: border-box;
 
 }
 
-html, body {
+html, body, #root {
+
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Public Sans','Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -15,16 +17,11 @@ html, body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   min-height: 100vh;
-  height: 100%;
+  min-width: 100vw;
+  height: 100vh;
+  width: 100vw;
 
 }
-
-body {
-
-  height: inherit;
-
-}
-
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
