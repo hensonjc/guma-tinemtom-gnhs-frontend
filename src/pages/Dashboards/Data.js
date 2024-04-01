@@ -34,7 +34,7 @@ function Data({ link }) {
                 linkElJson.download = "data.json";
                 linkElJson.click();
                 break;
-            case "all-survey-responses-json":
+            case "all-survey-responses-child-json":
                 const dataReqChildJson = await fetch(`${link}/data?exportAs=json&age=child`, { credentials: 'include' });
                 const dataChildJson = await dataReqChildJson.blob();
                 const urlChildJson = window.URL.createObjectURL(dataChildJson);
@@ -69,7 +69,7 @@ function Data({ link }) {
                     <Button onClick={() => onClickHandler("all-survey-responses-csv")}>Export All Adults as CSV</Button>
                     <Button onClick={() => onClickHandler("all-survey-responses-child-csv")}>Export All Children as CSV</Button>
                     <Button onClick={() => onClickHandler("all-survey-responses-json")}>Export All Adults as JSON</Button>
-                    <Button onClick={() => onClickHandler("all-survey-responses-child-json")}>Export All Adults as JSON</Button>
+                    <Button onClick={() => onClickHandler("all-survey-responses-child-json")}>Export All Children as JSON</Button>
                 </Grid>
             </Grid>
         </Grid>
