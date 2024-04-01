@@ -16,6 +16,15 @@ function Data({ link }) {
                 linkEl.download = "data.csv";
                 linkEl.click();
                 break;
+            case "all-survey-responses-child-csv":
+                const dataReqChild = await fetch(`${link}/data?age=child`, { credentials: 'include' });
+                const dataChild = await dataReqChild.blob();
+                const urlChild = window.URL.createObjectURL(dataChild);
+                const linkElChild = document.createElement('a');
+                linkElChild.href = urlChild;
+                linkElChild.download = "data.csv";
+                linkElChild.click();
+                break;
             case "all-survey-responses-json":
                 const dataReqJson = await fetch(`${link}/data?exportAs=json`, { credentials: 'include' });
                 const dataJson = await dataReqJson.blob();
@@ -24,6 +33,15 @@ function Data({ link }) {
                 linkElJson.href = urlJson;
                 linkElJson.download = "data.json";
                 linkElJson.click();
+                break;
+            case "all-survey-responses-json":
+                const dataReqChildJson = await fetch(`${link}/data?exportAs=json&age=child`, { credentials: 'include' });
+                const dataChildJson = await dataReqChildJson.blob();
+                const urlChildJson = window.URL.createObjectURL(dataChildJson);
+                const linkElChildJson = document.createElement('a');
+                linkElChildJson.href = urlChildJson;
+                linkElChildJson.download = "data.json";
+                linkElChildJson.click();
                 break;
             default:
                 break;
@@ -48,8 +66,10 @@ function Data({ link }) {
                     <p>For quick and performant exporting, use the JSON option.</p>
                 </Grid>
                 <Grid direction="row">
-                    <Button onClick={() => onClickHandler("all-survey-responses-csv")}>Export All as CSV</Button>
-                    <Button onClick={() => onClickHandler("all-survey-responses-json")}>Export All as JSON</Button>
+                    <Button onClick={() => onClickHandler("all-survey-responses-csv")}>Export All Adults as CSV</Button>
+                    <Button onClick={() => onClickHandler("all-survey-responses-child-csv")}>Export All Children as CSV</Button>
+                    <Button onClick={() => onClickHandler("all-survey-responses-json")}>Export All Adults as JSON</Button>
+                    <Button onClick={() => onClickHandler("all-survey-responses-child-json")}>Export All Adults as JSON</Button>
                 </Grid>
             </Grid>
         </Grid>

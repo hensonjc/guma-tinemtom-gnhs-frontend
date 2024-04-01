@@ -32,7 +32,7 @@ function UpdateHousehold({ id, closer, prefilledData }) {
             householdTownRef.current.value = prefilledData.householdTown;
             adultSurveyeeIdRef.current.value = prefilledData.adultSurveyee;
             childSurveyeeIdRef.current.value = prefilledData.childSurveyee;
-            scheduledDateRef.current.value = new Date(`${prefilledData.scheduledDate}`).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby" })
+            scheduledDateRef.current.value = new Date(`${prefilledData.scheduledDate}`).toISOString().slice(0, 10)
 
         }
 
@@ -81,6 +81,8 @@ function UpdateHousehold({ id, closer, prefilledData }) {
         closer();
 
     };
+
+    console.log(data);
 
     return (<>
         <form>

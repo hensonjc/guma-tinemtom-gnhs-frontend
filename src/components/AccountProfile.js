@@ -88,7 +88,7 @@ function AccountProfile({ id, createdAt, updatedAt, username, role, address, tow
                 </p>
             </Grid> : null }
 
-            { childSurveyee !== "None." && childSurveyee ? <Grid xs={12} md={6} lg={6}>
+            { childSurveyee ? <Grid xs={12} md={6} lg={6}>
                 <PersonIcon />
                 <p>
                     <span style={{fontWeight: "bolder"}}>Child Surveyee:</span> <Link to={`/dashboard/surveyee/${childSurveyee}`}>{childSurveyee}</Link>
