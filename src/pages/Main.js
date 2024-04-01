@@ -49,8 +49,8 @@ function Main({ link }) {
             <Grid xs={12} overflow="auto" minHeight="10vh" maxHeight="40vh" marginTop="3vh">
                 { isLoading ? "Loading..." : null}
                 { error ? "An error ocurred" : null}
-                { !isLoading && data ? data.scheduledToday.scheduledHouseholds.map((i) => <CustomListItem key={i._id} title={i.householdName} text={i._id} link={`/dashboard/household/${i._id}`}/>): null}
-                { !isLoading && data.scheduledToday.scheduledHouseholds.length <= 0 ? "No household scheduled for today." : null }
+                { !isLoading && data ? data?.scheduledToday?.scheduledHouseholds?.map((i) => <CustomListItem key={i._id} title={i.householdName} text={i._id} link={`/dashboard/household/${i._id}`}/>): null}
+                { !isLoading && data?.scheduledToday?.scheduledHouseholds?.length <= 0 ? "No household scheduled for today." : null }
             </Grid>
         </Grid>
     </>);

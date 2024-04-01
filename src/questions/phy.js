@@ -83,27 +83,6 @@ export const phy = [
     {
         type: "text",
         inputType: "number",
-        name: "MODLN_A",
-        title: "About how long do you do these moderate leisure-time physical activities each time?",
-        description: "Moderate-intensity activities cause moderate increases in breathing or heart rate.",
-        isRequired: false,
-        placeHolder: "Enter the duration (001-995)",
-        validators: [
-            {
-                type: "numeric",
-                minValue: 1,
-                maxValue: 995,
-                text: "Please enter a number between 001 and 995."
-            }
-        ],
-        requiredErrorText: "Please enter the duration of moderate leisure-time physical activities.",
-        visibleIf: "{MODN_A} > 0" // Assuming 'MODN_A' represents the frequency of moderate-intensity leisure-time physical activities
-        // Universe logic for NHIS 'Sample Adults 18+ who do moderate physical activities' is applied through the 'visibleIf' condition.
-        // Skip logic can be added if needed.
-    },
-    {
-        type: "text",
-        inputType: "number",
         name: "VIGN_A",
         title: "How often do you do VIGOROUS-INTENSITY LEISURE-TIME physical activities?",
         description: "Vigorous-intensity activities cause large increases in breathing or heart rate.",
@@ -342,7 +321,7 @@ export const phy_c = [
     {
         type: "radiogroup",
         name: "PADAYS_C",
-        title: "In a typical week during the school year, how often does your name exercise, play a sport, or participate in physical activity for at least 60 minutes a day? Would you say never, some days, most days, or every day?",
+        title: "In a typical week during the school year, how often do you exercise, play a sport, or participate in physical activity for at least 60 minutes a day? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -383,7 +362,7 @@ export const phy_c = [
     {
         type: "radiogroup",
         name: "STRENGTH_C",
-        title: "In a typical week during the school year, how often does your name do exercises to strengthen or tone ^hisher_C muscles, such as sit-ups, push-ups, or weight lifting? Would you say never, some days, most days, or every day?",
+        title: "In a typical week during the school year, how often do you do exercises to strengthen or tone your muscles, such as sit-ups, push-ups, or weight lifting? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -424,7 +403,7 @@ export const phy_c = [
     {
         type: "radiogroup",
         name: "WALK_C",
-        title: "In a typical week during the school year, how often does your name walk for at least 10 minutes at a time? Would you say never, some days, most days, or every day?",
+        title: "In a typical week during the school year, how often do you walk for at least 10 minutes at a time? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -464,7 +443,7 @@ export const phy_c = [
     {
         type: "radiogroup",
         name: "BIKE_C",
-        title: "In a typical week during the school year, how often does your name ride a bike for at least 10 minutes at a time? Would you say never, some days, most days, or every day?",
+        title: "In a typical week during the school year, how often do you ride a bike for at least 10 minutes at a time? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [

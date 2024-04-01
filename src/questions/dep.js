@@ -82,7 +82,7 @@ export const dep = [
     {
         type: "radiogroup",
         name: "DEPLEVEL_A",
-        title: "Thinking about the last time you felt depressed, would you say you felt depressed?",
+        title: "Thinking about the last time you felt depressed, how depressed did you feel?",
         isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [

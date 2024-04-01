@@ -136,16 +136,6 @@ function Account({ link }) {
                             role={data.account.account.role}
                     />
                 </Paper>
-
-                {/* <p>ID: {data.account.account._id}</p>
-                <p>Username: {data.account.account.username} </p>
-                <p>Created: {data.account.account.createdAt}</p>
-                <p>Updated: {data.account.account.updatedAt}</p>
-                <p>Role: {data.account.account.role} ({
-                data.account.account.role === 0 ? "Viewer" :
-                data.account.account.role === 1 ? "Editor" :
-                data.account.account.role === 2 ? "Admin" : 
-                data.account.account.role === 3 ? "Root" : "No role"})</p> */}
             </Grid>
             <Grid>
                 <AccountActions id={data.account.account._id} type="account" prefilledData={{username: data.account.account.username, email: data.account.account.email, role: data.account.account.role }}

@@ -86,7 +86,7 @@ function Dashboard({ link }) {
                                 const logout = await logoutAction.json();
                                 if (logout) {
 
-                                    navigate("/", { replace: true });
+                                    navigate("/", { replace: true, state: { isLoggingOff: true } });
 
                                 }
                             }} color="inherit">Logout</Button>

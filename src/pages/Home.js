@@ -2,7 +2,40 @@ import Grid from '@mui/material/Unstable_Grid2';
 import Auth from "../components/Auth";
 import Paper from "@mui/material/Paper";
 
+import { useNavigate, useLocation } from "react-router-dom";
+import useSWR from "swr";
+
+import { useEffect } from "react";
+import Loading from '../components/Loading';
+
 function Home({ link }) {
+
+    const navigate = useNavigate();
+    const { isLoggingOff } = useLocation();
+
+    const fetcher = async () => {
+
+        const verifySessionReq = await fetch(`${link}/verifySession`, { method: "GET", credentials: "include" });
+
+        const verifySession = await verifySessionReq.json();
+
+        return { verifySession }
+
+    }
+
+    const { data, isLoading } = useSWR("/api/verifySession", fetcher);
+
+    useEffect(() => {
+
+        if (data?.verifySession?.authenticated === true && !isLoggingOff ) {
+
+            navigate("/dashboard");
+    
+        }
+
+    }, [data, isLoading]);
+
+    if (isLoading) return <Loading wholeScreen={true} />
 
     return (
         <Grid container justifyContent="center" alignItems="center" sx={{margin: 0, height: "100vh", width: "100vw", backgroundColor: "#90EE90"}} spacing={1}>
@@ -14,7 +47,7 @@ function Home({ link }) {
                             </Grid>
                         </Grid>
                     <Grid xs={12} justifyContent="center" alignItems="center">
-                            <p style={{textAlign: "center"}}>v0.2.0 InDev</p>
+                            <p style={{textAlign: "center"}}>Version: v0.3.0-latest (4/1/2024)</p>
                     </Grid>
                 </Grid>
             </Paper>

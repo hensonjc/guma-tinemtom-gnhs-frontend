@@ -2,6 +2,7 @@ import Grid from '@mui/material/Unstable_Grid2';
 import FormControl from '@mui/material/FormControl';
 import Button from '@mui/material/Button';
 import TextField from '@mui/material/TextField';
+import Switch from '@mui/material/Switch';
 
 import useSWR from 'swr';
 
@@ -18,6 +19,7 @@ function Me({ link }) {
     const [ confirmPassword, setConfirmPassword ] = useState("");
     const [ email, setEmail ] = useState("");
     const [ username, setUsername ] = useState("");
+    const [ enableTwoFactorAuthentication, setEnableTwoFactorAuthentication ] = useState(false);    
 
     const [ sendNotification ] = useOutletContext();
 
@@ -37,6 +39,7 @@ function Me({ link }) {
     
             setEmail(me.account.email);
             setUsername(me.account.username);
+            setEnableTwoFactorAuthentication(me.account.twoFactorAuthentication);
 
         };
         
@@ -55,9 +58,11 @@ function Me({ link }) {
             body: password === confirmPassword && password ? JSON.stringify({
                 username,
                 email,
+                twoFactorAuthentication: enableTwoFactorAuthentication,
                 password
             }) : JSON.stringify({
                 username,
+                twoFactorAuthentication: enableTwoFactorAuthentication,
                 email
             })
         });
@@ -99,6 +104,12 @@ function Me({ link }) {
                     </Grid>
                     <Grid>
                         <TextField value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} label="Confirm Password" type="password" variant="outlined" />
+                    </Grid>
+                    <Grid>
+                        <p>Enable Two Factor Authentication?</p>
+                        <p>By enabling two factor authentication, a 6-digit code will be sent to your email every time you attempt to login.</p>
+                        <p>It is highly recommended for you to turn this on.</p>
+                        <Switch checked={enableTwoFactorAuthentication} onChange={(e) => setEnableTwoFactorAuthentication(e.target.checked)} label="Two Factor Authentication" />
                     </Grid>
                     <Grid>
                         <Button variant="outlined" type="submit" onClick={(e) => {

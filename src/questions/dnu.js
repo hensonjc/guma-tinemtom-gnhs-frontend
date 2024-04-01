@@ -196,7 +196,7 @@ export const dnu = [
             {
                 type: "numeric",
                 minValue: 0,
-                maxValue: 995,
+                maxValue: 997,
                 text: "Please enter a valid frequency between 0 and 995, or '997' for 'Never'."
             }
         ],
@@ -260,7 +260,7 @@ export const dnu = [
             {
                 type: "numeric",
                 minValue: 0,
-                maxValue: 995,
+                maxValue: 997,
                 text: "Please enter a valid frequency between 0 and 995, or '997' for 'Never'."
             }
         ],

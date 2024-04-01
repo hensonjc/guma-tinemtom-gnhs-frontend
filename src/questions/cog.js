@@ -19,7 +19,7 @@ export const cog = [
     {
         type: "radiogroup",
         name: "COGTYPEDFF_A",
-        title: "Is that a difficulty with remembering, concentrating, or both?",
+        title: "Is this a difficulty with remembering, concentrating, or both?",
         isRequired: false,
         colCount: 1,
         choices: [

@@ -104,7 +104,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSSKIP_A",
-        title: "In the last 30 days, did you or other ever cut the size of your meals or skip meals because there wasn't enough money for food?",
+        title: "In the last 30 days, did you or other members of your family ever cut the size of your meals or skip meals because there wasn't enough money for food?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -153,7 +153,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSLESS_A",
-        title: "In the last 30 days, did you or other ever eat less than you felt you should because there wasn't enough money for food?",
+        title: "In the last 30 days, did you or other members of your family ever eat less than you felt you should because there wasn't enough money for food?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -213,7 +213,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSWEIGHT_A",
-        title: "In the last 30 days, did you or other lose weight because there wasn't enough money for food?",
+        title: "In the last 30 days, did you or other members of your family lose weight because there wasn't enough money for food?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -243,7 +243,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSNOTEAT_A",
-        title: "In the last 30 days, did you or other ever not eat for a whole day because there wasn't enough money for food?",
+        title: "In the last 30 days, did you or other members of your family ever not eat for a whole day because there wasn't enough money for food?",
         isRequired: false,
         colCount: 1,
         choices: [

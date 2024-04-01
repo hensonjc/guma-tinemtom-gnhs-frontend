@@ -2,7 +2,7 @@ export const foo = [
     {
         type: "radiogroup",
         name: "FSNAP12M_A",
-        title: "At any time in the last 12 months did your family receive food stamp benefits?",
+        title: "At any time in the last 12 months did your family receive SNAP (Supplemental Nutrition Assistance Program) benefits, formerly known as the Food Stamp Program, via an EBT (Electronic Benefits Transfer) card?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -32,7 +32,7 @@ export const foo = [
     {
         type: "radiogroup",
         name: "FSNAP30D_A",
-        title: "Did your family receive food stamp benefit in the LAST 30 days?",
+        title: "Did your family receive SNAP (Supplemental Nutrition Assistance Program) benefits, formerly known as the Food Stamp Program, via an EBT (Electronic Benefits Transfer) card in the LAST 30 days?",
         isRequired: false,
         colCount: 1,
         choices: [

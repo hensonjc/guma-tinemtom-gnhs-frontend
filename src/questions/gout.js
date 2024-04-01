@@ -68,7 +68,7 @@ export const gout = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{AGE_A} >= 18", // Assuming 'AGE_A' represents age variable
+        visibleIf: "{GOUTPRESCRIBE_A} == 1 || {GOUTPRESCRIBE_A} == 2", // Assuming 'AGE_A' represents age variable
         // Skip logic can be implemented here if needed.
     },
     {
@@ -83,7 +83,7 @@ export const gout = [
                 type: "text"
             }
         ],
-        visibleIf: true
+        visibleIf: "{GOUTPRESCRIBE_A} == 1 || {GOUTPRESCRIBE_A} == 2"
     },
     {
         type: "radiogroup",

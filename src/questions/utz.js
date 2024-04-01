@@ -166,7 +166,7 @@ export const utz = [
     {
         type: "checkbox",
         name: "USPLKIND_A",
-        title: "What kind of place do you go to most often for health care?",
+        title: "What kind of place do you go to most often for health care? Select one or more.",
         isRequired: false,
         colCount: 1,
         choices: [

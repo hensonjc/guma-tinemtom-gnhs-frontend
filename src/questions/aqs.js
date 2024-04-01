@@ -133,7 +133,7 @@ export const aqs = [
         validators: [
             {
                 type: "numeric",
-                minValue: 1,
+                minValue: 0,
                 maxValue: 95,
                 text: "Please enter a number between 01 and 95."
             }
