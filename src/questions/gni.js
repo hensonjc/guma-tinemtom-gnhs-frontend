@@ -120,35 +120,35 @@ export const gni = [
         visibleIf: "{GENDER2_A} == 4", // Assuming 'AGE_A' represents the age of the respondent and 'GENDER2_A' refers to the question where the respondent answered "None of these" for gender identification
         // Universe logic for Sample Adults 18+ who answered that they identify their gender as none of the options is applied using the visibleIf condition.
     },
-    {
-        type: "radiogroup",
-        name: "ASAB2_A",
-        title: "What sex were you assigned at birth, on your original birth certificate?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: 1,
-                text: "Male"
-            },
-            {
-                value: 2,
-                text: "Female"
-            },
-            {
-                value: 7,
-                text: "Refused"
-            },
-            {
-                value: 9,
-                text: "Don't Know"
-            }
-        ],
-        hasOther: false,
-        otherText: "Other (Please specify)",
-        requiredErrorText: "Please select an option.",
-        visibleIf: "true", // Assuming 'AGE_A' represents the age of the respondent
-        // Universe logic for Sample Adults 18+ is applied using the visibleIf condition.
-    },
+    // {
+    //     type: "radiogroup",
+    //     name: "ASAB2_A",
+    //     title: "What sex were you assigned at birth, on your original birth certificate?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: 1,
+    //             text: "Male"
+    //         },
+    //         {
+    //             value: 2,
+    //             text: "Female"
+    //         },
+    //         {
+    //             value: 7,
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: 9,
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     hasOther: false,
+    //     otherText: "Other (Please specify)",
+    //     requiredErrorText: "Please select an option.",
+    //     visibleIf: "true", // Assuming 'AGE_A' represents the age of the respondent
+    //     // Universe logic for Sample Adults 18+ is applied using the visibleIf condition.
+    // },
     
 ];

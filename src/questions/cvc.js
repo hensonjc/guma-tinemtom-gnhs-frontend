@@ -115,7 +115,7 @@ export const cvc = [
     {
         "type": "radiogroup",
         "name": "JAWP",
-        "title": "Do you consider pain or discomfort in the jaw, neck, or back as symptoms that someone may be having a heart attack?",
+        "title": "Do you consider pain or discomfort in the jaw, neck, or back as a sign that someone may be having a heart attack?",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -216,7 +216,7 @@ export const cvc = [
     {
         "type": "radiogroup",
         "name": "FACE",
-        "title": "Which of the following would you say are the symptoms that someone may be having a stroke? Sudden numbness or weakness of face, arm, or leg, especially on one side?",
+        "title": "Do you consider the following as symptoms someone may be having a stroke? Sudden numbness or weakness of face, arm, or leg, especially on one side?",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -230,7 +230,7 @@ export const cvc = [
     {
         "type": "radiogroup",
         "name": "SPEAKING",
-        "title": "Which of the following would you say are the symptoms that someone may be having a stroke? Sudden confusion or trouble speaking?",
+        "title": "Do you consider the following as symptoms someone may be having a stroke? Sudden confusion or trouble speaking?",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -244,7 +244,7 @@ export const cvc = [
     {
         "type": "radiogroup",
         "name": "EYE",
-        "title": "Which of the following would you say are the symptoms that someone may be having a stroke? Sudden trouble seeing in one or both eyes?",
+        "title": "Do you consider the following as symptoms someone may be having a stroke? Sudden trouble seeing in one or both eyes?",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -258,7 +258,7 @@ export const cvc = [
     {
         "type": "radiogroup",
         "name": "WALKING",
-        "title": "Which of the following would you say are the symptoms that someone may be having a stroke? Sudden trouble walking, dizziness, or loss of balance?",
+        "title": "Do you consider the following as symptoms someone may be having a stroke? Sudden trouble walking, dizziness, or loss of balance?",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -272,7 +272,7 @@ export const cvc = [
     {
         "type": "radiogroup",
         "name": "HEADACHE",
-        "title": "Which of the following would you say are the symptoms that someone may be having a stroke? Sudden severe headache with no known cause?",
+        "title": "Do you consider the following as symptoms someone may be having a stroke? Sudden severe headache with no known cause?",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },

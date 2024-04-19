@@ -143,10 +143,10 @@ function Auth({ link, title }) {
                         <p style={{textAlign: "center"}}>Enter your credentials.</p>}
                     </Grid>
                     <Grid>
-                        <TextField variant="outlined" id="Email" label="Email" type="email" style={{width: "100%"}} inputRef={emailRef} />
+                        <TextField variant="outlined" id="email" label="Email" type="email" style={{width: "100%"}} inputRef={emailRef} />
                     </Grid>
                     <Grid>
-                        <TextField variant="outlined" id="Password" label="Password" type="password" style={{width: "100%"}} inputRef={passwordRef} />
+                        <TextField variant="outlined" id="password" label="Password" type="password" style={{width: "100%"}} inputRef={passwordRef} />
                     </Grid></>
                     : <>
                     <Grid>

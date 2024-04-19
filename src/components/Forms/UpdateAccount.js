@@ -49,9 +49,13 @@ function UpdateAccount({ id, closer, prefilledData }) {
 
         const updateAccount = await updateAccountReq.json();
 
-        if (updateAccount) {
+        if (updateAccount.error) {
 
-            sendNotification("Successfully updated account.")
+            sendNotification("You have an error in your inputs. Please try again.");
+
+        } else {
+
+            sendNotification("Account has been updated successfully.");
 
         }
 
@@ -61,7 +65,7 @@ function UpdateAccount({ id, closer, prefilledData }) {
     }
 
     const { data, isLoading, error, mutate } = useSWR("/api/account/update", fetcher,
-    { keepPreviousData: false, revalidateIfStale: false, revalidateOnReconnect: false, revalidateOnMount: false, revalidateOnFocus: false});
+    { keepPreviousData: false, revalidateIfStale: false, revalidateOnReconnect: false, revalidateOnMount: false, revalidateOnFocus: false });
 
     
     const onSubmitHandler = (e) => {
@@ -75,9 +79,9 @@ function UpdateAccount({ id, closer, prefilledData }) {
     return (
         <form>
             <FormControl sx={{display: "flex", justifyContent: "space-around", gap: "20px"}}>
-                <TextField inputRef={usernameRef} variant="standard" type="text" label="Username"></TextField>
-                <TextField inputRef={emailRef} variant="standard" type="email" label="Email"></TextField>
-                <TextField inputRef={roleRef} variant="standard" type="text" label="Role"></TextField>
+                <TextField id="username" inputRef={usernameRef} variant="standard" type="text" label="Username"></TextField>
+                <TextField id="email" inputRef={emailRef} variant="standard" type="email" label="Email"></TextField>
+                <TextField id="role" inputRef={roleRef} variant="standard" type="text" label="Role"></TextField>
                 <Button type="submit" variant="contained" onClick={onSubmitHandler}>{isLoading ? <Loading /> : "Update Account"}</Button>
             </FormControl>
         </form>

@@ -57,7 +57,11 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
 
         const updateSurveyee = await updateSurveyeeReq.json();
 
-        if (updateSurveyee) {
+        if (updateSurveyee.error) {
+
+            sendNotification("You have an error in your inputs. Please try again.");
+
+        } else {
 
             sendNotification("Successfully updated surveyee.");
 

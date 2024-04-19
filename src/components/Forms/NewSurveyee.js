@@ -70,17 +70,18 @@ function NewSurveyee({ closer, notifier }) {
 
     };
 
-    return (<>
+    return (
         <form>
             <FormControl sx={{display: "flex", justifyContent: "space-around", gap: "20px"}}>
-                <TextField inputRef={firstNameRef} label="First Name" variant="standard" />
-                <TextField inputRef={lastNameRef} label="Last Name" variant="standard" />
-                <TextField inputRef={ageRef} label="Age" variant="standard" />
-                <TextField inputRef={raceRef} label="Race" variant="standard" />
+                <TextField id="firstName" inputRef={firstNameRef} label="First Name" variant="standard" />
+                <TextField id="lastName" inputRef={lastNameRef} label="Last Name" variant="standard" />
+                <TextField id="age" inputRef={ageRef} label="Age" variant="standard" />
+                <TextField id="race" inputRef={raceRef} label="Race" variant="standard" />
                 <Select
                 value={gender}
                 label="Sex"
                 onChange={handleSexChange}
+                id="sex"
                 displayEmpty
                 >   
                     <MenuItem value={""} disabled>Sex</MenuItem>
@@ -90,7 +91,7 @@ function NewSurveyee({ closer, notifier }) {
                 <Button type="submit" variant="contained" onClick={onSubmitHandler}>{ isLoading ? "Creating..." : "Create Patient"}</Button>
             </FormControl>
         </form>
-    </>);
+    );
 
 
 };

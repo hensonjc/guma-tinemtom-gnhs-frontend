@@ -94,16 +94,16 @@ function Me({ link }) {
             <Grid>
                 <FormControl>
                     <Grid>
-                        <TextField value={email} onChange={(e) => setEmail(e.target.value)} label="Email" type="email" variant="outlined" />
+                        <TextField value={email} onChange={(e) => setEmail(e.target.value)} id="email" label="Email" type="email" variant="outlined" />
                     </Grid>
                     <Grid>
-                        <TextField value={username} onChange={(e) => setUsername(e.target.value)} label="Username" type="text" variant="outlined" />
+                        <TextField value={username} onChange={(e) => setUsername(e.target.value)} id="username" label="Username" type="text" variant="outlined" />
                     </Grid>
                     <Grid>
-                        <TextField value={password} onChange={(e) => setPassword(e.target.value)} label="Password" type="password" variant="outlined" />
+                        <TextField value={password} onChange={(e) => setPassword(e.target.value)} id="password" label="Password" type="password" variant="outlined" />
                     </Grid>
                     <Grid>
-                        <TextField value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} label="Confirm Password" type="password" variant="outlined" />
+                        <TextField value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} id="confirmPassword" label="Confirm Password" type="password" variant="outlined" />
                     </Grid>
                     <Grid>
                         <p>Enable Two Factor Authentication?</p>

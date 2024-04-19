@@ -17,6 +17,7 @@ import Error from '../Error';
 import AccountProfile from '../../components/AccountProfile';
 
 import Paper from "@mui/material/Paper";
+import HouseholdRandomization from '../../components/HouseholdRandomization';
 
 function Household({ link }) {
 
@@ -49,12 +50,14 @@ function Household({ link }) {
 
         }
 
+        console.log(household);
+
         return { household }
 
 
     }
 
-    const { data, error, isLoading } = useSWR(`/household/h/${id}`, fetcher);
+    const { data, error, isLoading } = useSWR(`/household/h/${id}`, fetcher, { revalidateIfStale: true, revalidateOnFocus: true, revalidateOnMount: true, revalidateOnReconnect: true });
 
     if (isLoading) return <Loading />;
     if (error || data.household.household === null) return <Error message={"Failed to fetch household. Either it does not exist or the database is offline."}/>;
@@ -126,7 +129,7 @@ function Household({ link }) {
                         <AccountProfile id={data.household.household._id}  
                             householdAddress={data.household.household.householdAddress}
                             town={data.household.household.householdTown}
-                            scheduledDate={new Date(data.household.household.scheduledDate).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby"})}
+                            scheduledDate={new Date(data.household.household.scheduledDate).toLocaleDateString('en-US', { timeZone: 'Pacific/Port_Moresby' })}
                             adultSurveyee={data.household.household.adultSurveyee || "None."}
                             childSurveyee={data.household.household.childSurveyee || "None."}
                         />
@@ -139,9 +142,28 @@ function Household({ link }) {
                                     householdTown: data.household.household.householdTown,
                                     adultSurveyee: data.household.household.adultSurveyee,
                                     childSurveyee: data.household.household.childSurveyee,
-                                    scheduledDate: data.household.household.scheduledDate
+                                    scheduledDate: data.household.household.scheduledDate,
+                                    otherHouseholdMembers: data.household.household.otherHouseholdMembers
                                     }}
                     onDelete={handleOpen}/>
+                </Grid>
+                <Grid>
+                    <Paper elevation={2} sx={{paddingTop: "1rem", paddingBottom: "1rem"}}>
+                        <Typography variant="h6" component="h3" color="#1976D2" sx={{ fontWeight: "bolder" }}>
+                            Randomization
+                        </Typography>
+                        <HouseholdRandomization link={link} householdId={id} householdMembersLength={data.household.household.otherHouseholdMembers}/>
+                    </Paper>
+                </Grid>
+                <Grid>
+                    <Paper elevation={2} sx={{paddingTop: "1rem", paddingBottom: "1rem"}}>
+                    <Typography variant="h6" component="h3" color="#1976D2" sx={{ fontWeight: "bolder" }}>
+                        Other Household Members
+                    </Typography>
+                        <Typography variant="p" component="h3" sx={{ fontSize: "1rem", opacity: "0.5" }} >
+                            {data.household.household.otherHouseholdMembers.length > 0 ? data.household.household.otherHouseholdMembers.join(", ") : "None."}
+                        </Typography>   
+                    </Paper>
                 </Grid>
             </Grid>
             

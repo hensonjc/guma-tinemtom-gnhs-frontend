@@ -61,9 +61,9 @@ function NewAccount({ closer, notifier }) {
     return (
         <form>
             <FormControl sx={{display: "flex", justifyContent: "space-around", gap: "20px"}}>
-                <TextField inputRef={usernameRef} variant="standard" type="text" label="Username"></TextField>
-                <TextField inputRef={emailRef} variant="standard" type="email" label="Email"></TextField>
-                <TextField inputRef={passwordRef} variant="standard" type="password" label="Password"></TextField>
+                <TextField id="username" inputRef={usernameRef} variant="standard" type="text" label="Username"></TextField>
+                <TextField id="email" inputRef={emailRef} variant="standard" type="email" label="Email"></TextField>
+                <TextField id="password" inputRef={passwordRef} variant="standard" type="password" label="Password"></TextField>
                 <Button type="submit" variant="contained" onClick={onSubmitHandler}>{isLoading ? <Loading /> : "Create Account"}</Button>
             </FormControl>
         </form>

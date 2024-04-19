@@ -113,7 +113,7 @@ export const nat = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{NATUSBORN_A} != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or a U.S. territory or born in American Samoa but are U.S. citizens
+        visibleIf: "{NATUSBORN_A} != 1 || {CITIZEN_A} != 1" // Assuming 'NATUSBORN_A' is the variable for being born in the United States or a U.S. territory or born in American Samoa but are U.S. citizens
         // Skip logic can be implemented here if needed.
     }
 ];

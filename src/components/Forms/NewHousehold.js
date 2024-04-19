@@ -63,22 +63,22 @@ function NewHousehold({ closer, notifier }) {
 
     };
 
-    return (<>
+    return (
         <form>
             <FormControl sx={{display: "flex", justifyContent: "space-around", gap: "20px"}}>
-                <TextField inputRef={householdNameRef} label="Household Name" variant="standard" />
-                <TextField inputRef={householdAddressRef} label="Household Address" variant="standard" />
-                <TextField inputRef={householdTownRef} label="Household Town" variant="standard" />
-                <TextField inputRef={adultSurveyeeIdRef} label="Adult Surveyee" variant="standard" />
-                <TextField inputRef={childSurveyeeIdRef} label="Child Surveyee" variant="standard" />
+                <TextField id="householdName" inputRef={householdNameRef} label="Household Name" variant="standard" />
+                <TextField id="householdAddress" inputRef={householdAddressRef} label="Household Address" variant="standard" />
+                <TextField id="householdTown" inputRef={householdTownRef} label="Household Town" variant="standard" />
+                <TextField id="householdAdultSurveyee" inputRef={adultSurveyeeIdRef} label="Adult Surveyee" variant="standard" />
+                <TextField id="householdChildSurveyee" inputRef={childSurveyeeIdRef} label="Child Surveyee" variant="standard" />
                 <FormControl fullWidth>
                     <FormLabel sx={{fontSize: "0.75rem"}}>Scheduled Date:</FormLabel>
-                    <Input type="date" inputRef={scheduledDateRef} />
+                    <Input id="householdScheduledDate" type="date" inputRef={scheduledDateRef} />
                 </FormControl>
                 <Button type="submit" variant="contained" onClick={onSubmitHandler} onSubmit={onSubmitHandler}>{ isLoading ? "Creating..." : "Create Household"}</Button>
             </FormControl>
         </form>
-    </>);
+    );
 
 };
 
