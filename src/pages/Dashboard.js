@@ -84,9 +84,9 @@ function Dashboard({ link }) {
                             <Button onClick={async () => {
                                 const logoutAction = await fetch(`${link}/logout`, { credentials: "include" });
                                 const logout = await logoutAction.json();
-                                if (logout) {
+                                if (logout.message === "Logged out successfully.") {
 
-                                    navigate("/", { replace: true, state: { isLoggingOff: true } });
+                                    return navigate("/", { replace: true, state: { isLoggingOff: true }} );
 
                                 }
                             }} color="inherit">Logout</Button>

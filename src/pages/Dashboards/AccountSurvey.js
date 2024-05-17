@@ -3,7 +3,7 @@ import Grid from '@mui/material/Unstable_Grid2';
 import Typography from '@mui/material/Typography';
 import { useParams } from 'react-router-dom';
 import { useState, useEffect, useCallback } from "react";
-import { Model } from "survey-core";
+import { Model, FunctionFactory } from "survey-core";
 import { Survey } from "survey-react-ui";
 import useSWR from "swr";   
 
@@ -32,9 +32,9 @@ import { utz } from '../../questions/utz';
 import { abh } from '../../questions/abh';
 import { tlh } from '../../questions/tlh';
 import { pmd, pmd_c } from '../../questions/pmd';
-import { ims } from '../../questions/ims';
+import { ims, ims_c } from '../../questions/ims';
 import { ptc } from '../../questions/ptc';
-import { anx } from '../../questions/anx';
+import { anx, anx_c } from '../../questions/anx';
 import { dep } from '../../questions/dep';
 import { mhc } from '../../questions/mhc';
 import { phq } from '../../questions/phq';
@@ -85,7 +85,27 @@ function AccountSurvey({ link }) {
     const { surveyModule, id } = useParams();
     const [ survey, setSurvey ] = useState({});
 
-    const surveyModel = new Model({elements: survey});
+    const surveyModel = new Model({
+                                elements: survey,
+                                calculatedValues: [
+                                    {
+                                        "name": "povertyLevel",
+                                        "expression": "povertyCalc({INCTOTALFAMCOUNT_A})"
+                                    },
+                                    {
+                                        "name": "250ofPovertyLevel",
+                                        "expression": "{povertyLevel} * 2.5"
+                                    },
+                                    {
+                                        "name": "138ofPovertyLevel",
+                                        "expression": "{povertyLevel} * 1.38"
+                                    },
+                                    {
+                                        "name": "200ofPovertyLevel",
+                                        "expression": "{povertyLevel} * 2.0"
+                                    }
+                                ]
+                                });
     const surveyStorageKey = `${id}-${surveyModule}`;
 
     const fetcher = async function() {
@@ -108,7 +128,44 @@ function AccountSurvey({ link }) {
 
     }
 
-    const { data, isLoading } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher)
+    const { data, isLoading } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher);
+
+    function povertyCalc(params) {
+
+        const familySize = params[0];
+
+        if (familySize > 8) {
+
+            return 52750 + (familySize - 8) * 5380;
+
+        }
+
+        switch (familySize) {
+
+            case 1:
+                return 15060;
+            case 2:
+                return 20440;
+            case 3:
+                return 25820;
+            case 4:
+                return 31200;
+            case 5:
+                return 36580;
+            case 6:
+                return 41960;
+            case 7:
+                return 47340;
+            case 8:
+                return 52720;
+            default:
+                return -1;
+
+        }
+
+    };
+
+    FunctionFactory.Instance.register("povertyCalc", povertyCalc);
 
     useEffect(() => {
 
@@ -186,13 +243,13 @@ function AccountSurvey({ link }) {
                 data?.patient?.patient?.age < 18 ? setSurvey(pmd_c) : setSurvey(pmd);
                 break;
             case "ims":
-                setSurvey(ims);
+                data?.patient?.patient?.age < 18 ? setSurvey(ims_c) : setSurvey(ims);
                 break;
             case "ptc":
                 setSurvey(ptc);
                 break;
             case "anx":
-                setSurvey(anx);
+                data?.patient?.patient?.age < 18 ? setSurvey(anx_c) : setSurvey(anx);
                 break;
             case "dep":
                 setSurvey(dep);
@@ -274,7 +331,7 @@ function AccountSurvey({ link }) {
             case "dld":
                 setSurvey(dld);
                 break;
-            case "imm":
+            case "ims":
                 setSurvey(imm);
                 break;
             case "cvv":
@@ -303,9 +360,6 @@ function AccountSurvey({ link }) {
                 break;
             case "fem":
                 setSurvey(fem);
-                break;
-            case "gout":
-                setSurvey(gout);
                 break;
             case "misc":
                 setSurvey(misc);

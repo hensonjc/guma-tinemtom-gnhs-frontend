@@ -3,6 +3,7 @@ export const can = [
         type: "radiogroup",
         name: "CANEV_A",
         title: "Have you EVER been told by a doctor or other health professional that you had cancer or a malignancy of any kind?",
+        description: "Malignancy is an exhibition (as by a tumor) tending to infiltrate, metastasize, and terminate fatally.",
         isRequired: false,
         colCount: 2,
         choices: [

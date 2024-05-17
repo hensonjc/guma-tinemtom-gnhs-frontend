@@ -3,7 +3,7 @@ export const imm = [
     {
         type: "radiogroup",
         name: "SHTFLU12M_C",
-        title: "During the past 12 months, has your child had a flu vaccination?",
+        title: "During the past 12 months, did you have a flu vaccination?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -33,7 +33,7 @@ export const imm = [
     {
         type: "radiogroup",
         name: "SHTFLUNUM_C",
-        title: "During the past 12 months, how many flu vaccinations has your child received?",
+        title: "During the past 12 months, how many flu vaccinations did you receive?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -63,7 +63,7 @@ export const imm = [
     {
         type: "dropdown",
         name: "FLUVAC1M_C",
-        title: "During what month and year did ^SCNAME receive ^hisher_C most recent flu vaccine? (Enter month)",
+        title: "During what month and year did you receive your most recent flu vaccine? (Enter month)",
         isRequired: false,
         choices: [
             {
@@ -132,7 +132,7 @@ export const imm = [
     {
         type: "text",
         name: "FLUVAC1Y_C",
-        title: "Enter the year of your child's most recent flu vaccine",
+        title: "Enter the year of your most recent flu vaccine",
         inputType: "number",
         isRequired: false,
         validators: [
@@ -151,7 +151,7 @@ export const imm = [
     {
         type: "dropdown",
         name: "FLUVAC2M_C",
-        title: "During what month and year did ^SCNAME receive the flu vaccine before that one? (Enter month)",
+        title: "During what month and year did you receive the flu vaccine before that one? (Enter month)",
         isRequired: false,
         choices: [
             {
@@ -220,7 +220,7 @@ export const imm = [
     {
         type: "text",
         name: "FLUVAC2Y_C",
-        title: "Enter the year of your child's next most recent flu vaccine",
+        title: "Enter the year of your next most recent flu vaccine",
         inputType: "number",
         isRequired: false,
         validators: [

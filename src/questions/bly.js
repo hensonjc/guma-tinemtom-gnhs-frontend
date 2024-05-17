@@ -3,7 +3,7 @@ export const bly = [
     {
         type: "radiogroup",
         name: "BULLYVIC_C",
-        title: "During the past 12 months, how often was your child bullied, picked on, or excluded by other children?",
+        title: "During the past 12 months, how often were you bullied, picked on, or excluded by other children?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -45,7 +45,7 @@ export const bly = [
     {
         type: "radiogroup",
         name: "CYBERVIC_C",
-        title: "During the past 12 months, has your child been electronically bullied?",
+        title: "During the past 12 months, have you been electronically bullied?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -75,7 +75,7 @@ export const bly = [
     {
         type: "radiogroup",
         name: "BULLYPERP_C",
-        title: "During the past 12 months, how often did your child bully others, pick on them, or exclude them?",
+        title: "During the past 12 months, how often did you bully others, pick on them, or exclude them?",
         isRequired: false,
         colCount: 1,
         choices: [

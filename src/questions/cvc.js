@@ -3,6 +3,7 @@ export const cvc = [
         "type": "radiogroup",
         "name": "CHDEV_A",
         "title": "Have you EVER been told by a doctor or other health professional that you had Coronary heart disease?",
+        "description": "Coronary heart disease is a condition especially caused by atherosclerosis that reduces blood flow through the coronary arteries to the heart and typically results in chest pain or heart damage.",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -74,6 +75,7 @@ export const cvc = [
         "type": "radiogroup",
         "name": "ANGEV_A",
         "title": "Have you EVER been told by a doctor or other health professional that you had Angina, also called angina pectoris?",
+        "description": "Angina pectoris is a disease marked by brief, sudden attacks of chest pain or discomfort caused by deficient oxygenation of the heart muscles usually due to impaired blood flow to the heart.",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -88,6 +90,7 @@ export const cvc = [
         "type": "radiogroup",
         "name": "MIEV_A",
         "title": "Have you EVER been told by a doctor or other health professional that you had a heart attack, also called myocardial infarction?",
+        "description": "An acute episode of coronary heart disease marked by the death or damage of heart muscle due to insufficient blood supply to the heart usually as a result of a coronary artery being blocked.",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -203,6 +206,7 @@ export const cvc = [
         "type": "radiogroup",
         "name": "STREV_A",
         "title": "Have you EVER been told by a doctor or other health professional that you had a stroke?",
+        "description": "A stroke is a sudden impairment or loss of consciousness, sensation, and voluntary motion that is caused by rupture or obstruction of a blood vessel supplying the brain.",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
@@ -217,6 +221,7 @@ export const cvc = [
         "type": "radiogroup",
         "name": "FACE",
         "title": "Do you consider the following as symptoms someone may be having a stroke? Sudden numbness or weakness of face, arm, or leg, especially on one side?",
+        "description": "A stroke is a sudden impairment or loss of consciousness, sensation, and voluntary motion that is caused by rupture or obstruction of a blood vessel supplying the brain.",
         "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },

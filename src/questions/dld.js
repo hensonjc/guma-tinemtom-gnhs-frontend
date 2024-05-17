@@ -32,7 +32,7 @@ export const dld = [
     {
         type: "radiogroup",
         name: "ADHDNW_C",
-        title: "Does your child currently have Attention-Deficit/Hyperactivity Disorder (ADHD) or Attention-Deficit Disorder (ADD)?",
+        title: "Do you currently have Attention-Deficit/Hyperactivity Disorder (ADHD) or Attention-Deficit Disorder (ADD)?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -63,6 +63,7 @@ export const dld = [
         type: "radiogroup",
         name: "IDEV1_C",
         title: "Has a doctor or other health professional ever told you that your child had an intellectual disability?",
+        description: "Intellectual disability is a term used when there are limits to a person's ability to learn at an expected level and function in their daily life. Some common causes of intellectual disability include: Down syndrome, fetal alcohol syndrome, birth defects, and genetic conditions.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -91,7 +92,8 @@ export const dld = [
     {
         type: "radiogroup",
         name: "IDNW1_C",
-        title: "Does your child currently have an intellectual disability?",
+        title: "Do you currently have an intellectual disability?",
+        description: "Intellectual disability is a term used when there are limits to a person’s ability to learn at an expected level and function in their daily life. Some common causes of intellectual disability include: Down syndrome, fetal alcohol syndrome, birth defects, and genetic conditions.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -122,6 +124,7 @@ export const dld = [
         type: "radiogroup",
         name: "ASDEV_C",
         title: "Has a doctor or other health professional ever told you that your child had Autism, Asperger's disorder, pervasive developmental disorder, or autism spectrum disorder?",
+        description: "Developmental delays are significant delays in a child's development. Examples include: cognitive, motor, speech, social, emotional and behavioral delays. ",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -150,7 +153,8 @@ export const dld = [
     {
         type: "radiogroup",
         name: "ASDNW_C",
-        title: "Does your child currently have Autism, Asperger's disorder, pervasive developmental disorder, or autism spectrum disorder?",
+        title: "Do you currently have Autism, Asperger's disorder, pervasive developmental disorder, or autism spectrum disorder?",
+        description: "Developmental delays are significant delays in a child’s development. Examples include: cognitive, motor, speech, social, emotional and behavioral delays. ",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -181,6 +185,7 @@ export const dld = [
         type: "radiogroup",
         name: "DDEV_C",
         title: "Has a doctor or other health professional ever told you that your child had any other developmental delay?",
+        description: "Developmental delays are significant delays in a child’s development. Examples include: cognitive, motor, speech, social, emotional and behavioral delays. ",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -209,7 +214,8 @@ export const dld = [
     {
         type: "radiogroup",
         name: "DDNW_C",
-        title: "Does your child still have this other developmental delay?",
+        title: "Do you still have this other developmental delay?",
+        description: "Developmental delays are significant delays in a child’s development. Examples include: cognitive, motor, speech, social, emotional and behavioral delays. ",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -240,6 +246,7 @@ export const dld = [
         type: "radiogroup",
         name: "LDEV_C",
         title: "Has a representative from a school or a health professional ever told you that your child had a learning disability?",
+        description: "Difficulty learning in a specific area. Examples include: dyslexia, dyscalculia.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -268,7 +275,7 @@ export const dld = [
     {
         type: "radiogroup",
         name: "LDNW_C",
-        title: "Does your child currently have a learning disability?",
+        title: "Do you currently have a learning disability?",
         isRequired: false,
         colCount: 1,
         choices: [

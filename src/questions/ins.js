@@ -29,7 +29,6 @@ export const ins =  [
             { value: "07", text: "Medical Indigent Program (MIP)" },
             { value: "08", text: "State-sponsored health plan" },
             { value: "09", text: "Other government program (NOTE: NON-MILITARY FEDERAL EMPLOYEE)" },
-            { value: "10", text: "No coverage of any type" },
             { value: "97", text: "Refused" },
             { value: "99", text: "Don't Know" }
         ],

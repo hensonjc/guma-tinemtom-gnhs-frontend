@@ -3,7 +3,7 @@ export const cvv = [
     {
         type: "radiogroup",
         name: "SHTCVD191_C",
-        title: "Has your child had at least one dose of a COVID-19 vaccination?",
+        title: "Have you had at least one dose of a COVID-19 vaccination?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -33,7 +33,7 @@ export const cvv = [
     {
         type: "radiogroup",
         name: "SHTCVD19NM_C",
-        title: "How many COVID-19 vaccinations has your child received?",
+        title: "How many COVID-19 vaccinations did you received",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -71,7 +71,7 @@ export const cvv = [
     {
         type: "dropdown",
         name: "CVDVAC1M_C",
-        title: "During what month and year did your child receive the most recent COVID-19 vaccination? (Enter month)",
+        title: "During what month and year did you receive the most recent COVID-19 vaccination? (Enter month)",
         isRequired: false,
         choices: [
             {
@@ -140,7 +140,7 @@ export const cvv = [
     {
         type: "text",
         name: "CVDVAC1Y_C",
-        title: "Enter the year of your child's most recent COVID-19 vaccination",
+        title: "Enter the year of your most recent COVID-19 vaccination",
         inputType: "number",
         isRequired: false,
         validators: [
@@ -159,7 +159,7 @@ export const cvv = [
     {
         type: "dropdown",
         name: "CVDVAC2M_C",
-        title: "During what month and year did your child receive ^hisher_C next most recent COVID-19 vaccination? (Enter month)",
+        title: "During what month and year did you receive your next most recent COVID-19 vaccination? (Enter month)",
         isRequired: false,
         choices: [
             {
@@ -228,7 +228,7 @@ export const cvv = [
     {
         type: "text",
         name: "CVDVAC2Y_C",
-        title: "Enter the year of your child's next most recent COVID-19 vaccination",
+        title: "Enter the year of your next most recent COVID-19 vaccination",
         inputType: "number",
         isRequired: false,
         validators: [

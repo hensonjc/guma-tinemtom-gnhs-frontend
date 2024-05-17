@@ -11,7 +11,7 @@ import Loading from '../components/Loading';
 function Home({ link }) {
 
     const navigate = useNavigate();
-    const { isLoggingOff } = useLocation();
+    const location = useLocation();
 
     const fetcher = async () => {
 
@@ -27,7 +27,7 @@ function Home({ link }) {
 
     useEffect(() => {
 
-        if (data?.verifySession?.authenticated === true && !isLoggingOff ) {
+        if (data?.verifySession?.authenticated === true ) {
 
             navigate("/dashboard");
     
@@ -42,12 +42,12 @@ function Home({ link }) {
             <Paper sx={{display: "flex", justifyContent: "center", padding: "2rem"}} elevation={3}>
                 <Grid container justifyContent="center" alignItems="center" spacing={1}>
                     <Grid xs={12} justifyContent="center" alignItems="center">
-                            <Grid>
-                                <Auth title="Guma Tinemtom" link={link}/>
-                            </Grid>
+                        <Grid>
+                            {location?.state?.isLoggingOff ? <p style={{textAlign: "center"}}>You have logged off successfully. Please close your window. </p> : <Auth title="Guma Tinemtom" link={link}/> }
                         </Grid>
+                    </Grid>
                     <Grid xs={12} justifyContent="center" alignItems="center">
-                            <p style={{textAlign: "center"}}>Version: v0.4.0-alpha (4/19/2024)</p>
+                            <p style={{textAlign: "center"}}>Version: v0.5.0-alpha (5/17/2024)</p>
                     </Grid>
                 </Grid>
             </Paper>

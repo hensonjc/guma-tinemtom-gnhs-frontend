@@ -154,7 +154,7 @@ export const emp = [
     {
         type: "text",
         name: "EMPHOURS_A",
-        title: "How many hours do you USUALLY work in total at ALL jobs or businesses?",
+        title: "How many hours per week do you usually work in total at ALL jobs?",
         isRequired: false,
         inputType: "number",
         min: 1,

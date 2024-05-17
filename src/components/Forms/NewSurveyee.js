@@ -13,6 +13,9 @@ import useSWR from "swr";
 function NewSurveyee({ closer, notifier }) {
 
     const [gender, setGender] = useState('');
+    const [ethnicity, setEthnicity] = useState('');
+    const [race, setRace] = useState('');
+
     const firstNameRef = useRef();
     const lastNameRef = useRef();
     const ageRef = useRef();
@@ -25,7 +28,8 @@ function NewSurveyee({ closer, notifier }) {
             lastName: lastNameRef.current.value,
             gender: gender,
             age: ageRef.current.value,
-            race: raceRef.current.value
+            race: race,
+            ethnicity: ethnicity
         }
 
         const createPatientReq = await fetch(`${constants.BACKEND_ADDRESS}/patient/create`, {
@@ -62,6 +66,18 @@ function NewSurveyee({ closer, notifier }) {
 
     };
 
+    const handleEthnicityChange = (event) => {
+
+      setEthnicity(event.target.value);
+
+    }
+
+    const handleRaceChange = (event) => {
+            
+        setRace(event.target.value);
+
+    }
+
     const onSubmitHandler = (e) => {
 
         e.preventDefault();
@@ -70,24 +86,74 @@ function NewSurveyee({ closer, notifier }) {
 
     };
 
+    console.log(error);
+
     return (
         <form>
             <FormControl sx={{display: "flex", justifyContent: "space-around", gap: "20px"}}>
                 <TextField id="firstName" inputRef={firstNameRef} label="First Name" variant="standard" />
                 <TextField id="lastName" inputRef={lastNameRef} label="Last Name" variant="standard" />
                 <TextField id="age" inputRef={ageRef} label="Age" variant="standard" />
-                <TextField id="race" inputRef={raceRef} label="Race" variant="standard" />
-                <Select
-                value={gender}
-                label="Sex"
-                onChange={handleSexChange}
-                id="sex"
-                displayEmpty
-                >   
-                    <MenuItem value={""} disabled>Sex</MenuItem>
-                    <MenuItem value={"M"}>Male</MenuItem>
-                    <MenuItem value={"F"}>Female</MenuItem>
-                </Select>
+                {/* <TextField id="race" inputRef={raceRef} label="Race" variant="standard" /> */}
+                <FormControl>
+                    <Select 
+                    id="race" 
+                    value={race} 
+                    onChange={handleRaceChange} 
+                    label="Race" 
+                    displayEmpty
+                    >
+                        <MenuItem value={""} disabled>Race</MenuItem>
+                        <MenuItem value="White">White</MenuItem>
+                        <MenuItem value="Black or African American">Black</MenuItem>
+                        <MenuItem value="American Indian or Alaskan Native">American Indian or Alaskan Native</MenuItem>
+                        <MenuItem value="Pacific Islander">Pacific Islander</MenuItem>
+                        <MenuItem value="Asian">Asian</MenuItem>
+                        <MenuItem value="Other">Other</MenuItem>
+                    </Select>
+                </FormControl>
+                <FormControl>
+                    <Select 
+                    id="ethnicity" 
+                    value={ethnicity} 
+                    onChange={handleEthnicityChange} 
+                    label="Ethnicity" 
+                    displayEmpty
+                    >
+                        <MenuItem value={""} disabled>Ethnicity</MenuItem>
+                        <MenuItem value="Carolinian">Carolinian</MenuItem>
+                        <MenuItem value="CHamorro">CHamorro</MenuItem>
+                        <MenuItem value="Chuukese">Chuukese</MenuItem>
+                        <MenuItem value="Guamanian">Guamanian</MenuItem>
+                        <MenuItem value="Kosraean">Kosraean</MenuItem>
+                        <MenuItem value="Marshallese">Marshallese</MenuItem>
+                        <MenuItem value="Native Hawaiian">Native Hawaiian</MenuItem>
+                        <MenuItem value="Palauan">Palauan</MenuItem>
+                        <MenuItem value="Pohnpeian">Pohnpeian</MenuItem>
+                        <MenuItem value="Yapese">Yapese</MenuItem>
+                        <MenuItem value="Chinese">Chinese</MenuItem>
+                        <MenuItem value="Filipino">Filipino</MenuItem>
+                        <MenuItem value="Taiwanese">Taiwanese</MenuItem>
+                        <MenuItem value="Korean">Korean</MenuItem>
+                        <MenuItem value="Thai">Thai</MenuItem>
+                        <MenuItem value="Vietnamese">Vietnamese</MenuItem>
+                        <MenuItem value="Japanese">Japanese</MenuItem>
+                        <MenuItem value="Other">Other</MenuItem>
+                    </Select>
+                </FormControl>
+                <FormControl>
+                    <Select
+                    value={gender}
+                    label="Sex"
+                    onChange={handleSexChange}
+                    id="sex"
+                    displayEmpty
+                    >   
+                        <MenuItem value={""} disabled>Sex</MenuItem>
+                        <MenuItem value={"M"}>Male</MenuItem>
+                        <MenuItem value={"F"}>Female</MenuItem>
+                    </Select>
+                </FormControl>
                 <Button type="submit" variant="contained" onClick={onSubmitHandler}>{ isLoading ? "Creating..." : "Create Patient"}</Button>
             </FormControl>
         </form>

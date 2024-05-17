@@ -27,8 +27,10 @@ function NewHousehold({ closer, notifier }) {
             householdTown: householdTownRef.current.value,
             adultSurveyee: adultSurveyeeIdRef.current.value,
             childSurveyee: childSurveyeeIdRef.current.value,
-            scheduledDate: new Date(`${scheduledDateRef.current.value}`).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby" })
+            scheduledDate: scheduledDateRef.current.value ? new Date(`${scheduledDateRef.current.value}`).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby" }) : null
         }
+
+        console.log(body);
 
         const createHouseholdReq = await fetch(`${constants.BACKEND_ADDRESS}/household/h/new`, {
             headers: {

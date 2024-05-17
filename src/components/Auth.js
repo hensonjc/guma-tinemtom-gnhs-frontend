@@ -1,6 +1,6 @@
 import { TextField, Button } from "@mui/material";
 import Grid from '@mui/material/Unstable_Grid2';
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { useRef, useState, useEffect } from "react";
 
 import useSWR from "swr";
@@ -56,7 +56,7 @@ function Auth({ link, title }) {
 
     };
 
-    const { data, isError, loading, mutate } = useSWR("/login", fetcher, { revalidateOnMount: false, revalidateOnFocus: false, revalidateOnReconnect: false, revalidateIfStale: false });
+    const { data, error, isLoading, mutate } = useSWR("/login", fetcher, { revalidateOnMount: false, revalidateOnFocus: false, revalidateOnReconnect: false, revalidateIfStale: false });
 
     useEffect(() => {
 
@@ -75,13 +75,11 @@ function Auth({ link, title }) {
 
     }, [data])
 
-    if (isError) {
+    if (error) {
 
-        return <Loading />
+        return <Loading />;
 
     };
-
-    console.log(data);
 
     if (data) {
 
@@ -135,9 +133,9 @@ function Auth({ link, title }) {
                         <h1 style={{textAlign: "center"}}>{title}</h1>
                     </Grid>
                     { !data?.login?.requiresTwoFactorAuth ? <><Grid>
-                        { data?.login?.error && !loading ? <p style={{textAlign: "center", color: "red"}}>Invalid Credentials.</p> 
+                        { data?.login?.error && !isLoading ? <p style={{textAlign: "center", color: "red"}}>Invalid Credentials.</p> 
                         : 
-                        data?.verify2FA?.error && !loading ?
+                        data?.verify2FA?.error && !isLoading ?
                         <p style={{textAlign: "center", color: "red"}}>Invalid 2FA Code. Please re-login to try again.</p>
                         :
                         <p style={{textAlign: "center"}}>Enter your credentials.</p>}
@@ -163,12 +161,12 @@ function Auth({ link, title }) {
                         <Button variant="contained" type="submit" onClick={(e) => {
                             e.preventDefault();
                             mutate();
-                        }}>{ loading ? <Loading /> : "Log In"}</Button>
+                        }}>{ isLoading ? "Loading..." : "Log In"}</Button>
                         :
                         <Button variant="contained" type="submit" onClick={async (e) => {
                             e.preventDefault();
                             mutate();
-                        }}>{ loading ? <Loading /> : "Submit Code"}</Button>
+                        }}>{ isLoading ? "Loading...." : "Submit Code"}</Button>
                     }
                     </Grid>
             </Grid>

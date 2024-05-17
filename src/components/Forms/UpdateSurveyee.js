@@ -15,10 +15,12 @@ import useSWR from "swr";
 function UpdateSurveyee({ id, closer, prefilledData }) {
 
     const [gender, setGender] = useState('');
+    const [ethnicity, setEthnicity] = useState('');
+    const [race, setRace] = useState('');
+
     const firstNameRef = useRef();
     const lastNameRef = useRef();
     const ageRef = useRef();
-    const raceRef = useRef();
 
     const [ sendNotification ] = useOutletContext();
 
@@ -29,9 +31,10 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
             firstNameRef.current.value = prefilledData.firstName;
             lastNameRef.current.value = prefilledData.lastName;
             ageRef.current.value = prefilledData.age;
-            raceRef.current.value = prefilledData.race;
 
+            setEthnicity(prefilledData.ethnicity);
             setGender(prefilledData.gender);
+            setRace(prefilledData.race);
 
         }
 
@@ -49,8 +52,9 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
                 firstName: firstNameRef.current.value,
                 lastName: lastNameRef.current.value,
                 age: ageRef.current.value,
-                race: raceRef.current.value,
+                race: race,
                 gender: gender,
+                ethnicity: ethnicity,
                 id: id
             })
         });
@@ -78,6 +82,18 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
   
     };
 
+    const handleEthnicityChange = (event) => {
+
+        setEthnicity(event.target.value);
+  
+      }
+  
+      const handleRaceChange = (event) => {
+              
+          setRace(event.target.value);
+  
+      }
+
     const { data, isLoading, error, mutate } = useSWR("/api/surveyee/update", fetcher,
     { keepPreviousData: false, revalidateIfStale: false, 
         revalidateOnReconnect: false, revalidateOnMount: false, revalidateOnFocus: false});
@@ -98,7 +114,52 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
                 <TextField inputRef={firstNameRef} label="First Name" variant="standard" />
                 <TextField inputRef={lastNameRef} label="Last Name" variant="standard" />
                 <TextField inputRef={ageRef} label="Age" variant="standard" />
-                <TextField inputRef={raceRef} label="Race" variant="standard" />
+                <FormControl>
+                    <Select 
+                    id="race" 
+                    value={race} 
+                    onChange={handleRaceChange} 
+                    label="Race" 
+                    displayEmpty
+                    >
+                        <MenuItem value={""} disabled>Race</MenuItem>
+                        <MenuItem value="White">White</MenuItem>
+                        <MenuItem value="Black or African American">Black</MenuItem>
+                        <MenuItem value="American Indian or Alaskan Native">American Indian or Alaskan Native</MenuItem>
+                        <MenuItem value="Pacific Islander">Pacific Islander</MenuItem>
+                        <MenuItem value="Asian">Asian</MenuItem>
+                        <MenuItem value="Other">Other</MenuItem>
+                    </Select>
+                </FormControl>
+                <FormControl>
+                    <Select 
+                    id="ethnicity" 
+                    value={ethnicity} 
+                    onChange={handleEthnicityChange} 
+                    label="Ethnicity" 
+                    displayEmpty
+                    >
+                        <MenuItem value={""} disabled>Ethnicity</MenuItem>
+                        <MenuItem value="Carolinian">Carolinian</MenuItem>
+                        <MenuItem value="CHamorro">CHamorro</MenuItem>
+                        <MenuItem value="Chuukese">Chuukese</MenuItem>
+                        <MenuItem value="Guamanian">Guamanian</MenuItem>
+                        <MenuItem value="Kosraean">Kosraean</MenuItem>
+                        <MenuItem value="Marshallese">Marshallese</MenuItem>
+                        <MenuItem value="Native Hawaiian">Native Hawaiian</MenuItem>
+                        <MenuItem value="Palauan">Palauan</MenuItem>
+                        <MenuItem value="Pohnpeian">Pohnpeian</MenuItem>
+                        <MenuItem value="Yapese">Yapese</MenuItem>
+                        <MenuItem value="Chinese">Chinese</MenuItem>
+                        <MenuItem value="Filipino">Filipino</MenuItem>
+                        <MenuItem value="Taiwanese">Taiwanese</MenuItem>
+                        <MenuItem value="Korean">Korean</MenuItem>
+                        <MenuItem value="Thai">Thai</MenuItem>
+                        <MenuItem value="Vietnamese">Vietnamese</MenuItem>
+                        <MenuItem value="Japanese">Japanese</MenuItem>
+                        <MenuItem value="Other">Other</MenuItem>
+                    </Select>
+                </FormControl>
                 <Select
                 value={gender}
                 label="Sex"

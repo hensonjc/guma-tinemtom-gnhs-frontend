@@ -20,7 +20,7 @@ export const mhc = [
             },
             {
                 value: 4,
-                text: "None (Check Skip Pattern for previously #2 as 'No')"
+                text: "No"
             },
             {
                 value: 7,

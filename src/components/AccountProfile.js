@@ -10,7 +10,7 @@ import CakeIcon from '@mui/icons-material/Cake';
 
 import { Link } from "react-router-dom";
 
-function AccountProfile({ id, createdAt, updatedAt, username, role, address, town, scheduledDate, adultSurveyee, childSurveyee, firstName, lastName, gender, age }) {
+function AccountProfile({ id, createdAt, updatedAt, username, role, address, town, scheduledDate, adultSurveyee, childSurveyee, firstName, lastName, gender, age, ethnicity }) {
 
     return <>
         <Grid container rowSpacing={2} justifyContent="flex-start" alignItems="center" direction="row">
@@ -112,6 +112,12 @@ function AccountProfile({ id, createdAt, updatedAt, username, role, address, tow
             { gender ? <Grid xs={12} md={6} lg={6}>
                 <p>
                     <span style={{fontWeight: "bolder"}}>Gender:</span> {gender}
+                </p>
+            </Grid> : null }
+
+            { ethnicity ? <Grid xs={12} md={6} lg={6}>
+                <p>
+                    <span style={{fontWeight: "bolder"}}>Ethnicity:</span> {ethnicity}
                 </p>
             </Grid> : null }
 

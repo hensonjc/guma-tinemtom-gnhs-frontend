@@ -3,7 +3,7 @@ export const hpv = [
     {
         type: "radiogroup",
         name: "SHTHPV_C",
-        title: "Has your child ever received an HPV shot or vaccine?",
+        title: "Have you ever received an HPV shot or vaccine?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -33,7 +33,7 @@ export const hpv = [
     {
         type: "text",
         name: "SHTHPVAGE_C",
-        title: "How old was your child when they received their first HPV shot?",
+        title: "How old were you when they received their first HPV shot?",
         inputType: "number",
         isRequired: false,
         validators: [

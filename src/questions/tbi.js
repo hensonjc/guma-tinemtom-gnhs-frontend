@@ -3,7 +3,7 @@ export const tbi = [
     {
         type: "radiogroup",
         name: "TBILOSTCON_C",
-        title: "As a result of a blow or jolt to the head, has your child ever been knocked out or lost consciousness?",
+        title: "As a result of a blow or jolt to the head, have you ever been knocked out or lost consciousness?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -33,7 +33,7 @@ export const tbi = [
     {
         type: "radiogroup",
         name: "TBIDAZED_C",
-        title: "As a result of a blow or jolt to the head, has your child ever been dazed or had a gap in their memory?",
+        title: "As a result of a blow or jolt to the head, have you ever been dazed or had a gap in their memory?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -65,7 +65,7 @@ export const tbi = [
     {
         type: "radiogroup",
         name: "TBIHEADSYM_C",
-        title: "As a result of a blow or jolt to the head, has your child had headaches, vomiting, blurred vision, or changes in mood or behavior?",
+        title: "As a result of a blow or jolt to the head, have you ever had headaches, vomiting, blurred vision, or changes in mood or behavior?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -97,7 +97,7 @@ export const tbi = [
     {
         type: "radiogroup",
         name: "TBICHKCONC_C",
-        title: "Has your child ever been checked for a concussion or brain injury by a doctor, nurse, athletic trainer, or other health professional?",
+        title: "Have you ever been checked for a concussion or brain injury by a doctor, nurse, athletic trainer, or other health professional?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -127,7 +127,7 @@ export const tbi = [
     {
         type: "radiogroup",
         name: "TBIDRCONC_C",
-        title: "Did a doctor, nurse, athletic trainer, or other health professional ever say that your child had a concussion or brain injury?",
+        title: "Did a doctor, nurse, athletic trainer, or other health professional ever say that you had a concussion or brain injury?",
         isRequired: false,
         colCount: 1,
         choices: [

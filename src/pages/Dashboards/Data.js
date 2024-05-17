@@ -17,15 +17,6 @@ function Data({ link }) {
 
     console.log(ageOp);
 
-    const fetcher = () => {
-
-        return fetch(`${link}/data`, { credentials: 'include' })
-            .then((res) => res.json())
-            .then((data) => data);
-    }
-
-    const { data, isLoading, error, mutate }= useSWR(fetcher, { revalidateOnFocus: false, revalidateOnReconnect: false, revalidateOnMount: false, revalidateIfStale: false });
-
     async function onClickHandler(type) {
 
         switch (type) {

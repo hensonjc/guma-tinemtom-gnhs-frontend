@@ -184,7 +184,7 @@ export const slp_c = [
     {
         type: "radiogroup",
         name: "RESTED_C",
-        title: "In a typical school week, how often does your child wake up well-rested? Would you say never, some days, most days, or every day?",
+        title: "In a typical school week, how often do you wake up well-rested? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -225,7 +225,7 @@ export const slp_c = [
     {
         type: "radiogroup",
         name: "OUTOFBED_C",
-        title: "In a typical school week, how often does your child have difficulty getting out of bed in the morning? Would you say never, some days, most days, or every day?",
+        title: "In a typical school week, how often do you have difficulty getting out of bed in the morning? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -266,7 +266,7 @@ export const slp_c = [
     {
         type: "radiogroup",
         name: "TIRED_C",
-        title: "In a typical school week, how often does your child complain about being tired during the day? Would you say never, some days, most days, or every day?",
+        title: "In a typical school week, how often do you complain about being tired during the day? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -307,7 +307,7 @@ export const slp_c = [
     {
         type: "radiogroup",
         name: "NAPS_C",
-        title: "In a typical school week, how often does your child nap or fall asleep during the day, such as in school, watching TV, or riding in a car? Would you say never, some days, most days, or every day?",
+        title: "In a typical school week, how often do you nap or fall asleep during the day, such as in school, watching TV, or riding in a car? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -348,7 +348,7 @@ export const slp_c = [
     {
         type: "radiogroup",
         name: "BEDTIME_C",
-        title: "In a typical school weekN, how often does your child go to bed at the same time? Would you say never, some days, most days, or every day?",
+        title: "In a typical school weekN, how often do you go to bed at the same time? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [
@@ -389,7 +389,7 @@ export const slp_c = [
     {
         type: "radiogroup",
         name: "WAKETIME_C",
-        title: "In a typical school week, how often does your child wake up at the same time? Would you say never, some days, most days, or every day?",
+        title: "In a typical school week, how often do you wake up at the same time? Would you say never, some days, most days, or every day?",
         isRequired: true,
         colCount: 1,
         choices: [

@@ -285,9 +285,29 @@ export const inc = [
         // Skip logic can be implemented here if needed.
     },
     {
+        type: "text",
+        name: "INCTOTALFAMCOUNT_A",
+        title: "What is the total number of members in your household?",
+        inputType: "number",
+        isRequired: false,
+        min: 0,
+        max: 100,
+        requiredErrorText: "Please enter your total household count.",
+        validators: [
+            {
+                type: "numeric",
+                minValue: 0,
+                maxValue: 100,
+                text: "Please enter your total household count."
+            }
+        ],
+        placeHolder: "Enter your household count."
+        // Skip logic can be implemented here if needed.
+    },
+    {
         type: "radiogroup",
         name: "INC250PCT_A",
-        title: "Was your total family income from all sources less than 250% of the poverty level or 250% of the poverty level or more?",
+        title: "Was your total family income from all sources less than ${250ofPovertyLevel} (250%) of the poverty level or ${250ofPovertyLevel} (250%) of the poverty level or more?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -307,13 +327,13 @@ export const inc = [
                 value: "9",
                 text: "Don't Know"
             }
-        ]
-        // Skip logic can be implemented here if needed.
+        ],
+        visibleIf: "{povertyLevel} > 0" 
     },
     {
         type: "radiogroup",
         name: "INC138PCT_A",
-        title: "Was your total family income from all sources less than 138% of the poverty level or 138% of the poverty level or more?",
+        title: "Was your total family income from all sources less than ${138ofPovertyLevel} (138%) of the poverty level or ${138ofPovertyLevel} (138%) of the poverty level or more?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -333,13 +353,13 @@ export const inc = [
                 value: "9",
                 text: "Don't Know"
             }
-        ]
-        // Skip logic can be implemented here if needed.
+        ],
+        visibleIf: "{povertyLevel} > 0" 
     },
     {
         type: "radiogroup",
         name: "INC100PCT_A",
-        title: "Was your total family income from all sources less than 100% of the poverty level or 100% of the poverty level or more?",
+        title: "Was your total family income from all sources less than ${povertyLevel} (100%) of the poverty level or ${povertyLevel} (100%) of the poverty level or more?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -359,13 +379,14 @@ export const inc = [
                 value: "9",
                 text: "Don't Know"
             }
-        ]
+        ],
+        visibleIf: "{povertyLevel} > 0" 
         // Skip logic can be implemented here if needed.
     },
     {
         type: "radiogroup",
         name: "INC200PCT_A",
-        title: "Was your total family income from all sources less than 200% of the poverty level or 200% of the poverty level or more?",
+        title: "Was your total family income from all sources less than ${200ofPovertyLevel} (200%) of the poverty level or ${200ofPovertyLevel} (200%) of the poverty level or more?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -385,7 +406,8 @@ export const inc = [
                 value: "9",
                 text: "Don't Know"
             }
-        ]
+        ],
+        visibleIf: "{povertyLevel} > 0" 
         // Skip logic can be added here if needed.
     },
     {
@@ -493,5 +515,4 @@ export const inc = [
         ],
         // Universe: Sample Adults 18+
     },
-    
 ];

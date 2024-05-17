@@ -55,10 +55,9 @@ function Surveyee({ link }) {
         { type : "abh", ageGroup: constants.ADULT_TYPE },
         { type : "tlh", ageGroup: constants.BOTH_TYPE },
         { type : "pmd", ageGroup: constants.BOTH_TYPE },
-        { type : "ims", ageGroup: constants.ADULT_TYPE },
         { type : "ptc", ageGroup: constants.BOTH_TYPE },
         { type : "anx", ageGroup: constants.BOTH_TYPE },
-        { type : "dep", ageGroup: constants.BOTH_TYPE },
+        { type : "dep", ageGroup: constants.CHILD_TYPE },
         { type : "mhc", ageGroup: constants.BOTH_TYPE },
         { type : "phq", ageGroup: constants.ADULT_TYPE },
         { type : "gad", ageGroup: constants.ADULT_TYPE },
@@ -152,6 +151,8 @@ function Surveyee({ link }) {
 
     }, [data, isLoading])
 
+    console.log(data);
+
     if (isLoading) return <Loading />;
     if (error) return <Error message={"Failed to fetch surveyee. Either it does not exist or the database is offline."}/>;
 
@@ -212,6 +213,7 @@ function Surveyee({ link }) {
                                     age={data?.surveyee?.patient?.age}
                                     createdAt={data?.surveyee?.patient?.createdAt}
                                     updatedAt={data?.surveyee?.patient?.updatedAt}
+                                    ethnicity={data?.surveyee?.patient?.ethnicity}
                         />
                     </Paper>
                     {/* <p>ID: {data?.surveyee?.patient?._id}</p>
@@ -228,7 +230,8 @@ function Surveyee({ link }) {
                                 lastName: data?.surveyee?.patient?.lastName,
                                 gender: data?.surveyee?.patient?.gender,
                                 race: data?.surveyee?.patient?.race,
-                                age: data?.surveyee?.patient?.age}}
+                                age: data?.surveyee?.patient?.age,
+                                ethnicity: data?.surveyee?.patient?.ethnicity}}
                 onDelete={handleOpen}
                 />
                 </Grid>

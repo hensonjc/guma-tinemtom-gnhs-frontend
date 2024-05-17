@@ -3,6 +3,7 @@ export const cig = [
         type: "radiogroup",
         name: "SMKEV_A",
         title: "Have you smoked at least 100 cigarettes in your ENTIRE LIFE?",
+        description: "Note: 1 pack of cigarettes is equivalent to 20 cigarettes",
         isRequired: false,
         colCount: 1,
         choices: [

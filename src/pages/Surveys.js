@@ -32,7 +32,7 @@ import { tlh } from '../questions/tlh';
 import { pmd } from '../questions/pmd';
 import { ims } from '../questions/ims';
 import { ptc } from '../questions/ptc';
-import { anx } from '../questions/anx';
+import { anx, anx_c } from '../questions/anx';
 import { dep } from '../questions/dep';
 import { mhc } from '../questions/mhc';
 import { phq } from '../questions/phq';
@@ -58,8 +58,6 @@ import { fds } from '../questions/fds';
 import { hou } from '../questions/hou';
 import { tbh } from '../questions/tbh';
 import { tel } from '../questions/tel';
-
-import { gout } from '../questions/gout';
 
 // Child
 
@@ -136,7 +134,6 @@ function Surveys() {
                             { name: "ims", items: [...ims] },
                             { name: "ptc", items: [...ptc] },
                             { name: "anx", items: [...anx] },
-                            { name: "dep", items: [...dep] },
                             { name: "mhc", items: [...mhc] },
                             { name: "phq", items: [...phq] },
                             { name: "gad", items: [...gad] },
@@ -160,8 +157,7 @@ function Surveys() {
                             { name: "fds", items: [...fds] },
                             { name: "hou", items: [...hou] },
                             { name: "tbh", items: [...tbh] },
-                            { name: "tel", items: [...tel] },
-                            { name: "gout", items: [...gout]}
+                            { name: "tel", items: [...tel] }
                     ]} onChange={(e) => {setSurveyQuestions(e.items); setTitle(`Adult - ${e.name}`);}}/>
 
                 </Grid>
@@ -176,6 +172,7 @@ function Surveys() {
                             { name: "vis", items: [...vis] },
                             { name: "hea", items: [...hea] },
                             { name: "mob", items: [...mob] },
+                            { name: "con", items: [...con] },
                             { name: "upp", items: [...upp] },
                             { name: "cog", items: [...cog] },
                             { name: "anx", items: [...anx] },

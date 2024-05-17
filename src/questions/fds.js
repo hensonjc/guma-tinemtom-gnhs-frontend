@@ -2,7 +2,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSRUNOUT_A",
-        title: "'I/we was/were worried whether my/our food would run out before I/we got the money to buy more.' Was that often true, sometimes true, or never true for you/your family in the last 30 days?",
+        title: "We were worried whether our food would run out before we got the money to buy more.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -36,7 +36,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSLAST_A",
-        title: "The food that I/we bought just didn't last, and I/we didn't have money to get more.' Was that often true, sometimes true, or never true for you/your family in the last 30 days?",
+        title: "The food that we bought just didn't last, and we didn't have money to get more.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -70,7 +70,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSBALANCE_A",
-        title: "I/we couldn't afford to eat balanced meals.' Was that often true, sometimes true, or never true for you/your family in the last 30 days?",
+        title: "We couldn't afford to eat balanced (variety) meals.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -183,7 +183,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSHUNGRY_A",
-        title: "In the last 30 days, were you or other ever hungry but didn't eat because there wasn't enough money for food?",
+        title: "In the last 30 days, were you or other members of your family ever hungry but didn't eat because there wasn't enough money for food?",
         isRequired: false,
         colCount: 1,
         choices: [
