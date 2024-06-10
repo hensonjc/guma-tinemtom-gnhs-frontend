@@ -41,7 +41,7 @@ const router = createBrowserRouter([
       {path: "/dashboard/surveyee/:id/survey/:surveyModule", element: <AccountSurvey link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/data", element: <Data link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/logs", element: <Logs link={constants.BACKEND_ADDRESS} />},
-      {path: "/dashboard/me", element: <Me link={constants.BACKEND_ADDRESS} />},,
+      {path: "/dashboard/me", element: <Me link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard", element: <Main link={constants.BACKEND_ADDRESS} />},
       {path: "/dashboard/error", element: <DashboardError message={"User triggered error."}/>}
     ]}

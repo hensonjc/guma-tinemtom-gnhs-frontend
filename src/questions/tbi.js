@@ -33,7 +33,7 @@ export const tbi = [
     {
         type: "radiogroup",
         name: "TBIDAZED_C",
-        title: "As a result of a blow or jolt to the head, have you ever been dazed or had a gap in their memory?",
+        title: "As a result of a blow or jolt to the head, have you ever been dazed or had a gap in your memory?",
         isRequired: false,
         colCount: 1,
         choices: [

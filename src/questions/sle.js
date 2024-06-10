@@ -123,7 +123,7 @@ export const sle = [
     {
         type: "radiogroup",
         name: "PUTDOWN_C",
-        title: "Has you ever lived with a parent or adult who frequently swore at them, insulted them, or put them down?",
+        title: "Have you ever lived with a parent or adult who frequently swore at them, insulted them, or put them down?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -153,7 +153,7 @@ export const sle = [
     {
         type: "radiogroup",
         name: "BNEEDS_C",
-        title: "Has there ever been a time when your basic needs were NOT met, such as having enough to eat, being able to go to a doctor when they were sick, or having a safe place to stay?",
+        title: "Has there ever been a time when their basic needs were NOT met, such as having enough to eat, being able to go to a doctor when they were sick, or having a safe place to stay?",
         isRequired: false,
         colCount: 1,
         choices: [

@@ -61,13 +61,13 @@ import { hou } from '../../questions/hou';
 import { tbh } from '../../questions/tbh';
 import { tel } from '../../questions/tel';
 
-import { gout } from '../../questions/gout';
+// import { gout } from '../../questions/gout';
 import { misc } from '../../questions/misc';
 
 // Child Surveys
 
 import { dld } from '../../questions/dld';
-import { imm } from '../../questions/imm';
+// import { imm } from '../../questions/imm';
 import { cvv } from '../../questions/cvv';
 import { hpv } from '../../questions/hpv';
 import { sdq } from '../../questions/sdq';
@@ -106,6 +106,7 @@ function AccountSurvey({ link }) {
                                     }
                                 ]
                                 });
+
     const surveyStorageKey = `${id}-${surveyModule}`;
 
     const fetcher = async function() {
@@ -331,9 +332,6 @@ function AccountSurvey({ link }) {
             case "dld":
                 setSurvey(dld);
                 break;
-            case "ims":
-                setSurvey(imm);
-                break;
             case "cvv":
                 setSurvey(cvv);
                 break;
@@ -368,6 +366,424 @@ function AccountSurvey({ link }) {
                 setSurvey({});
                 break;
         };
+
+        if (surveyModule === "fem") {
+
+            async function fetchHouseholdAndCreateFEMQuestions() {
+
+                const householdReq = await fetch(`${link}/patient/${id}/household?isAdult=${data?.patient?.patient?.age < 18 ? "false" : "true"}`, { credentials: "include" });
+                const household = await householdReq.json();
+                const otherHouseholdMembers = household.household[0].otherHouseholdMembers;
+
+                for (let i = 0; i < otherHouseholdMembers.length; i++) {
+
+                    const req = await fetch(`${link}/patient/${otherHouseholdMembers[i]}`, { credentials: "include" });
+                    const res = await req.json();
+                    console.log(res);
+                    const memberId = res.patient._id;
+                    const member = res.patient.firstName + " " + res.patient.lastName;
+                    const newPage = surveyModel.addNewPage(`otherHouseholdMembersFEM-${i}`);
+
+                    const jsonFEMWORK = {
+                        type: "radiogroup",
+                        name: `FEMWORK_C-${i}`,
+                        title: `Does ${member} (${memberId}) work for pay at a job or business?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const jsonFEMWKFT =   {
+                        type: "radiogroup",
+                        name: `FEMWKFT_C-${i}`,
+                        title: `Does ${member} (${memberId}) usually work 35 hours or more per week in total at at your job or jobs?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option." // Assuming 'ADLT18_A' represents adults over 18 years in Sample Child's family and 'FEMWORK_C' represents whether the respondent works for pay at a job or business
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const q1 = newPage.addNewQuestion("radiogroup", `FEMWORK_C-${i}`);
+                    q1.fromJSON(jsonFEMWORK);
+
+                    const q2 = newPage.addNewQuestion("radiogroup", `FEMWKFT_C-${i}`);
+                    q2.fromJSON(jsonFEMWKFT);
+
+                }
+            
+            }
+
+            fetchHouseholdAndCreateFEMQuestions();
+
+        }
+
+        if (surveyModule === "inc") {
+
+            async function fetchHouseholdAndCreateINCQuestions() {
+
+                const householdReq = await fetch(`${link}/patient/${id}/household?isAdult=${data?.patient?.patient?.age < 18 ? "false" : "true"}`, { credentials: "include" });
+                const household = await householdReq.json();
+                const otherHouseholdMembers = household.household[0].otherHouseholdMembers;
+
+                for (let i = 0; i < otherHouseholdMembers.length; i++) {
+
+                    const req = await fetch(`${link}/patient/${otherHouseholdMembers[i]}`, { credentials: "include" });
+                    const res = await req.json();
+                    const memberId = res.patient._id;
+                    const member = res.patient.firstName + " " + res.patient.lastName;
+                    const newPage = surveyModel.addNewPage(`otherHouseholdMembersINC-${i}`);
+
+                    const jsonINCWRKO = {
+                        type: "radiogroup",
+                        name: `INCWRKO_A-${i}`,
+                        title: `In the last year, did ${member} (${memberId}) receive income from wages, salaries, commissions, bonuses, tips, or self-employment?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const jsonINCINTER = {
+                        type: "radiogroup",
+                        name: `INCINTER_A-${i}`,
+                        title: `In the last year, did ${member} (${memberId}) receive income from interest-bearing accounts or investments, dividends from stocks or mutual funds, net rental income, royalty income, or income from estates and trusts?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    }
+
+                    const jsonINCSSRR =  {
+                        type: "radiogroup",
+                        name: `INCSSRR_A-${i}`,
+                        title: `In the last year, did ${member} (${memberId}) receive income from Social Security or Railroad Retirement?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const jsonINCSSISSDI = {
+                        type: "radiogroup",
+                        name: `INCSSISSDI_A-${i}`,
+                        title: `In the last year, did ${member} (${memberId}) receive Supplemental Security Income (SSI) or Social Security Disability Income (SSDI), which are different from Social Security?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const jsonSSISSDIBTH =  {
+                        type: "radiogroup",
+                        name: `SSISSDIBTH_A-${i}`,
+                        title: "Was this Supplemental Security Income (SSI), Social Security Disability Income (SSDI), or both?",
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "SSI"
+                            },
+                            {
+                                value: 2,
+                                text: "SSDI"
+                            },
+                            {
+                                value: 3,
+                                text: "Both SSI and SSDI"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    }
+
+                    const jsonSSISSDIDSB = {
+                        type: "radiogroup",
+                        name: `SSISSDIDSB_A-${i}`,
+                        title: "Was this received as a disability benefit?",
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const jsonINCWELF = {
+                        type: "radiogroup",
+                        name: `INCWELF_A-${i}`,
+                        title: `In the last year, did ${member} (${memberId}) receive any public assistance or welfare payments from the state or local welfare office?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const jsonINCRETIRE = {
+                        type: "radiogroup",
+                        name: `INCRETIRE_A-${i}`,
+                        title: `In the last year, did ${member} (${memberId}) receive income from retirement, survivor, or disability pensions?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const jsonINCOTHR = {
+                        type: "radiogroup",
+                        name: `INCOTHR_A-${i}`,
+                        title: `In the last year, did ${member} (${memberId}) receive any other sources of taxable and/or non-taxable income such as VA payments from the Veterans Benefits Administration, unemployment compensation, child support, or alimony?`,
+                        isRequired: false,
+                        colCount: 1,
+                        choices: [
+                            {
+                                value: 1,
+                                text: "Yes"
+                            },
+                            {
+                                value: 2,
+                                text: "No"
+                            },
+                            {
+                                value: 7,
+                                text: "Refused"
+                            },
+                            {
+                                value: 9,
+                                text: "Don't Know"
+                            }
+                        ],
+                        hasOther: false,
+                        otherText: "Other (Please specify)",
+                        requiredErrorText: "Please select an option."
+                        // Skip logic can be implemented here if needed.
+                    };
+
+                    const q1 = newPage.addNewQuestion("radiogroup", `INCWRKO_A-${i}`)
+                    q1.fromJSON(jsonINCWRKO);
+
+                    const q2 = newPage.addNewQuestion("radiogroup", `INCINTER_A-${i}`)
+                    q2.fromJSON(jsonINCINTER);
+
+                    const q3 = newPage.addNewQuestion("radiogroup", `INCSSRR_A-${i}`);
+                    q3.fromJSON(jsonINCSSRR);
+
+                    const q4 = newPage.addNewQuestion("radiogroup", `INCSSISSDI_A-${i}`);
+                    q4.fromJSON(jsonINCSSISSDI);
+
+                    const q5 = newPage.addNewQuestion("radiogroup", `SSISSDIBTH_A-${i}`);
+                    q5.fromJSON(jsonSSISSDIBTH);
+
+                    const q6 = newPage.addNewQuestion("radiogroup", `SSISSDIDSB_A-${i}`);
+                    q6.fromJSON(jsonSSISSDIDSB);
+
+                    const q7 = newPage.addNewQuestion("radiogroup", `INCWELF_A-${i}`);
+                    q7.fromJSON(jsonINCWELF);
+
+                    const q8 = newPage.addNewQuestion("radiogroup", `INCRETIRE_A-${i}`);
+                    q8.fromJSON(jsonINCRETIRE);
+
+                    const q9 = newPage.addNewQuestion("radiogroup", `INCOTHR_A-${i}`);
+                    q9.fromJSON(jsonINCOTHR);
+
+                }
+
+                
+
+            }
+
+            fetchHouseholdAndCreateINCQuestions();
+
+        }
 
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [surveyModule, isLoading]);

@@ -3,7 +3,7 @@ export const sdq = [
     {
         type: "radiogroup",
         name: "SDQ1_C",
-        title: "I have been considerate of other people's feelings during the past six months",
+        title: "I have been considerate of other people's feelings during the past six months.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -38,7 +38,7 @@ export const sdq = [
     {
         type: "radiogroup",
         name: "SDQ2_C",
-        title: "I have been restless, overactive, cannot stay still for long.",
+        title: "I have been restless, overactive, cannot stay still for long during the past six months.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -72,7 +72,7 @@ export const sdq = [
     {
         type: "radiogroup",
         name: "SDQ3_C",
-        title: "I have been complaining of headaches, stomach-aches, or sickness.",
+        title: "I have been complaining of headaches, stomach-aches, or sickness during the past six months.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -142,7 +142,7 @@ export const sdq = [
     {
         type: "radiogroup",
         name: "SDQ5_C",
-        title: "I have often lost my temper.",
+        title: "I have often lost my temper during the past six months.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -632,7 +632,7 @@ export const sdq = [
     {
         type: "radiogroup",
         name: "SDQ19_C",
-        title: "I have been picked on or bullied by other children during the past six months",
+        title: "I have been picked on or bullied by other children during the past six months.",
         isRequired: false,
         colCount: 1,
         choices: [

@@ -246,7 +246,7 @@ export const dld = [
         type: "radiogroup",
         name: "LDEV_C",
         title: "Has a representative from a school or a health professional ever told you that your child had a learning disability?",
-        description: "Difficulty learning in a specific area. Examples include: dyslexia, dyscalculia.",
+        description: "A learning disability is difficulty learning in a specific area. Examples include: dyslexia, dyscalculia.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -276,6 +276,7 @@ export const dld = [
         type: "radiogroup",
         name: "LDNW_C",
         title: "Do you currently have a learning disability?",
+        description: "A learning disability is difficulty learning in a specific area. Examples include: dyslexia, dyscalculia.",
         isRequired: false,
         colCount: 1,
         choices: [

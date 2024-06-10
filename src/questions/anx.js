@@ -82,7 +82,7 @@ export const anx = [
     {
         type: "radiogroup",
         name: "ANXLEVEL_A",
-        title: "Thinking about the last time you felt worried, nervous, or anxious, would you say you were worried, nervous, or anxious?",
+        title: "Thinking about the last time you felt worried, nervous, or anxious, which of the following would you say is true:",
         isRequired: false,
         colCount: 2, // Adjust the colCount as needed for the layout
         choices: [

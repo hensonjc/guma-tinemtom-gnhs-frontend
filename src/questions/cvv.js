@@ -33,7 +33,7 @@ export const cvv = [
     {
         type: "radiogroup",
         name: "SHTCVD19NM_C",
-        title: "How many COVID-19 vaccinations did you received",
+        title: "How many COVID-19 vaccinations did you receive?",
         isRequired: false,
         colCount: 1,
         choices: [

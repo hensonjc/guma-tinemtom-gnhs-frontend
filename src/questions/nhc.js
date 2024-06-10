@@ -3,7 +3,7 @@ export const nhc = [
     {
         type: "radiogroup",
         name: "SIDEWALK_C",
-        title: "Are there roads, sidewalks, paths, or trails where they can walk or ride a bicycle?",
+        title: "Are there roads, sidewalks, paths, or trails where you can walk or ride a bicycle?",
         isRequired: false,
         colCount: 1,
         choices: [

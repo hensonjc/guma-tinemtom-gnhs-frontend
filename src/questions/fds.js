@@ -2,7 +2,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSRUNOUT_A",
-        title: "We were worried whether our food would run out before we got the money to buy more.",
+        title: "I was worried whether our food would run out before we got the money to buy more.",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -70,7 +70,7 @@ export const fds = [
     {
         type: "radiogroup",
         name: "FDSBALANCE_A",
-        title: "We couldn't afford to eat balanced (variety) meals.",
+        title: "I couldn't afford to eat balanced (variety) meals.",
         isRequired: false,
         colCount: 1,
         choices: [

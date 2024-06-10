@@ -1,6 +1,95 @@
 export const ims = [
     {
         type: "radiogroup",
+        name: "PREGFLUYR0_A",
+        title: "Are you currently pregnant?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Yes"
+            },
+            {
+                value: 2,
+                text: "No"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true"
+        // !!!!!!!!!! FEMALES ONLY NEED TO ADD CONDITION TO SHOW
+        // Skip logic based on provided conditions for the universe
+        // Modify variables such as SEX_A, AGE_A, PREGNANT_A, INTERVIEW_MONTH based on your survey structure
+    },
+    {
+        type: "radiogroup",
+        name: "FLUPREG2_A",
+        title: "Did you get a flu vaccination before, during, or after your pregnancy?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Before pregnancy"
+            },
+            {
+                value: 2,
+                text: "During pregnancy"
+            },
+            {
+                value: 3,
+                text: "After pregnancy"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "{PREGFLUYR0_A} == 1"
+        // !!!!!!!!!!!!!!! FEMALES ONLY
+        // Modify variables such as SEX_A, AGE_A, PREGNANT_A, FLUPREG12M_A, INTERVIEW_MONTH based on your survey structure
+    },
+    {
+        type: "radiogroup",
+        name: "TDAPPREG_A",
+        title: "Did you receive a Tdap vaccine during your recent pregnancy?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Yes"
+            },
+            {
+                value: 2,
+                text: "No"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "{PREGFLUYR0_A} == 1" // !!!!!!!!!!!!!!!!!! FEMALE ONLY AND PREGNANCY REQUIRED
+        // Modify the visibleIf condition based on the logic of your survey
+    },
+    {
+        type: "radiogroup",
         name: "PREGFLUYR_A",
         title: "Were you pregnant any time (this year/last year)?",
         isRequired: false,
@@ -184,41 +273,6 @@ export const ims = [
     },
     {
         type: "radiogroup",
-        name: "FLUPREG2_A",
-        title: "Did you get a flu vaccination before, during, or after your pregnancy?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: 1,
-                text: "Before pregnancy"
-            },
-            {
-                value: 2,
-                text: "During pregnancy"
-            },
-            {
-                value: 3,
-                text: "After pregnancy"
-            },
-            {
-                value: 7,
-                text: "Refused"
-            },
-            {
-                value: 9,
-                text: "Don't Know"
-            }
-        ],
-        hasOther: false,
-        otherText: "Other (Please specify)",
-        requiredErrorText: "Please select an option.",
-        visibleIf: "{PREGFLUYR2_A} == 1 || {PREGFLUYR_A} == 1"
-        // !!!!!!!!!!!!!!! FEMALES ONLY
-        // Modify variables such as SEX_A, AGE_A, PREGNANT_A, FLUPREG12M_A, INTERVIEW_MONTH based on your survey structure
-    },
-    {
-        type: "radiogroup",
         name: "SHTCVD191_A",
         title: "The next questions are about coronavirus or COVID-19 vaccination. Have you had at least one dose of a COVID-19 vaccination?",
         isRequired: false,
@@ -246,120 +300,6 @@ export const ims = [
         requiredErrorText: "Please select an option.",
         visibleIf: "true" // Assuming this question is always visible for Sample Adults 18+
         // Modify the visibleIf condition if specific conditions apply to this question
-    },
-    {
-        type: "radiogroup",
-        name: "SHTCVD19NM_A",
-        title: "How many COVID-19 vaccinations have you received?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: 1,
-                text: "1 vaccination"
-            },
-            {
-                value: 2,
-                text: "2 vaccinations"
-            },
-            {
-                value: 3,
-                text: "3 vaccinations"
-            },
-            {
-                value: 4,
-                text: "4 or more vaccinations"
-            },
-            {
-                value: 7,
-                text: "Refused"
-            },
-            {
-                value: 9,
-                text: "Don't Know"
-            }
-        ],
-        hasOther: false,
-        otherText: "Other (Please specify)",
-        requiredErrorText: "Please select an option.",
-        visibleIf: "{SHTCVD191_A} >= 1" // Assuming 'SHTCVD191_A' represents having at least one COVID-19 vaccination
-        // Modify the visibleIf condition based on the logic of your survey
-    },
-    {
-        type: "text",
-        name: "CVDVAC1M_A",
-        title: "During what month did you receive your most recent COVID-19 vaccination?",
-        inputType: "text",
-        isRequired: false,
-        requiredErrorText: "Please enter the month of your most recent COVID-19 vaccination.",
-        validators: [
-            {
-                type: "text",
-                text: "Please enter a valid month (01-12).",
-                min: "01",
-                max: "12"
-            }
-        ],
-        autoComplete: "off",
-        visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9' && {SHTCVD19NM_A} != null" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
-        // Modify the visibleIf condition based on the logic of your survey
-    },
-    {
-        type: "text",
-        name: "CVDVAC1Y_A",
-        title: "Enter year of most recent COVID-19 vaccination.",
-        inputType: "number",
-        isRequired: false,
-        requiredErrorText: "Please enter the year of your most recent COVID-19 vaccination.",
-        validators: [
-            {
-                type: "numeric",
-                minValue: 2000,
-                maxValue: 2030,
-                text: "Please enter a valid year between 2000 and 2030."
-            }
-        ],
-        autoComplete: "off",
-        visibleIf: "{CVDVAC1M_A} != '97' && {CVDVAC1M_A} != '99' && {CVDVAC1M_A} != null" // Assuming 'CVDVAC1M_A' represents the month of the most recent COVID-19 vaccination
-        // Modify the visibleIf condition based on the logic of your survey
-    },
-    {
-        type: "text",
-        name: "CVDVAC2M_A",
-        title: "During what month and year did you receive your next most recent COVID-19 vaccination? Enter month of the next most recent COVID-19 vaccination.",
-        inputType: "text",
-        isRequired: false,
-        requiredErrorText: "Please enter the month of your next most recent COVID-19 vaccination.",
-        validators: [
-            {
-                type: "text",
-                text: "Please enter a valid month (01-12).",
-                min: "01",
-                max: "12"
-            }
-        ],
-        autoComplete: "off",
-        visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9' && {SHTCVD19NM_A} != null" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
-        // Modify the visibleIf condition based on the logic of your survey
-    },
-    {
-        type: "text",
-        name: "CVDVAC2Y_A",
-        title: "Enter year of next most recent COVID-19 vaccination.",
-        inputType: "number",
-        isRequired: false,
-        requiredErrorText: "Please enter the year of your next most recent COVID-19 vaccination.",
-        validators: [
-            {
-                type: "numeric",
-                minValue: 2000,
-                maxValue: 2030,
-                text: "Please enter a valid year between 2000 and 2030."
-            }
-        ],
-        autoComplete: "off",
-        visibleIf: "{CVDVAC2M_A} != '97' && {CVDVAC2M_A} != '99' && {CVDVAC2M_A} != null" // Assuming 'CVDVAC2M_A' represents the month of the next most recent COVID-19 vaccination
-        // Modify the visibleIf condition based on the logic of your survey
     },
     {
         type: "radiogroup",
@@ -400,9 +340,236 @@ export const ims = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9'" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
+        visibleIf: "true" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
         // Modify the visibleIf condition based on the logic of your survey
     },
+    {
+        type: "radiogroup",
+        name: "SHTCVD19NM_A",
+        title: "How many COVID-19 vaccinations have you received?",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "1 vaccination"
+            },
+            {
+                value: 2,
+                text: "2 vaccinations"
+            },
+            {
+                value: 3,
+                text: "3 vaccinations"
+            },
+            {
+                value: 4,
+                text: "4 or more vaccinations"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't Know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select an option.",
+        visibleIf: "true" // Assuming 'SHTCVD191_A' represents having at least one COVID-19 vaccination
+        // Modify the visibleIf condition based on the logic of your survey
+    },
+    {
+        type: "text",
+        name: "CVDVAC1M_A",
+        title: "During what month and year did you receive your FIRST DOSE of either a single or a two-dose series of a COVID-19 vaccination?",
+        inputType: "text",
+        isRequired: false,
+        requiredErrorText: "Please enter the month and year of your most recent COVID-19 vaccination.",
+        autoComplete: "off",
+        visibleIf: "true" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
+        // Modify the visibleIf condition based on the logic of your survey
+    },
+    // {
+    //     type: "radiogroup",
+    //     name: "SHTCVD191_A",
+    //     title: "The next questions are about coronavirus or COVID-19 vaccination. Have you had at least one dose of a COVID-19 vaccination?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: 1,
+    //             text: "Yes"
+    //         },
+    //         {
+    //             value: 2,
+    //             text: "No"
+    //         },
+    //         {
+    //             value: 7,
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: 9,
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     hasOther: false,
+    //     otherText: "Other (Please specify)",
+    //     requiredErrorText: "Please select an option.",
+    //     visibleIf: "true" // Assuming this question is always visible for Sample Adults 18+
+    //     // Modify the visibleIf condition if specific conditions apply to this question
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "SHTCVD19NM_A",
+    //     title: "How many COVID-19 vaccinations have you received?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: 1,
+    //             text: "1 vaccination"
+    //         },
+    //         {
+    //             value: 2,
+    //             text: "2 vaccinations"
+    //         },
+    //         {
+    //             value: 3,
+    //             text: "3 vaccinations"
+    //         },
+    //         {
+    //             value: 4,
+    //             text: "4 or more vaccinations"
+    //         },
+    //         {
+    //             value: 7,
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: 9,
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     hasOther: false,
+    //     otherText: "Other (Please specify)",
+    //     requiredErrorText: "Please select an option.",
+    //     visibleIf: "{SHTCVD191_A} >= 1" // Assuming 'SHTCVD191_A' represents having at least one COVID-19 vaccination
+    //     // Modify the visibleIf condition based on the logic of your survey
+    // },
+    // {
+    //     type: "text",
+    //     name: "CVDVAC1M_A",
+    //     title: "During what month and year did you receive your FIRST DOSE of either a single or a two-dose series of a COVID-19 vaccination?",
+    //     inputType: "text",
+    //     isRequired: false,
+    //     requiredErrorText: "Please enter the month and year of your most recent COVID-19 vaccination.",
+    //     autoComplete: "off",
+    //     visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9' && {SHTCVD19NM_A} != null" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
+    //     // Modify the visibleIf condition based on the logic of your survey
+    // },
+    // {
+    //     type: "text",
+    //     name: "CVDVAC1Y_A",
+    //     title: "Enter year of most recent COVID-19 vaccination.",
+    //     inputType: "number",
+    //     isRequired: false,
+    //     requiredErrorText: "Please enter the year of your most recent COVID-19 vaccination.",
+    //     validators: [
+    //         {
+    //             type: "numeric",
+    //             minValue: 2000,
+    //             maxValue: 2030,
+    //             text: "Please enter a valid year between 2000 and 2030."
+    //         }
+    //     ],
+    //     autoComplete: "off",
+    //     visibleIf: "{CVDVAC1M_A} != '97' && {CVDVAC1M_A} != '99' && {CVDVAC1M_A} != null" // Assuming 'CVDVAC1M_A' represents the month of the most recent COVID-19 vaccination
+    //     // Modify the visibleIf condition based on the logic of your survey
+    // },
+    // {
+    //     type: "text",
+    //     name: "CVDVAC2M_A",
+    //     title: "During what month and year did you receive your next most recent COVID-19 vaccination? Enter month of the next most recent COVID-19 vaccination.",
+    //     inputType: "text",
+    //     isRequired: false,
+    //     requiredErrorText: "Please enter the month of your next most recent COVID-19 vaccination.",
+    //     validators: [
+    //         {
+    //             type: "text",
+    //             text: "Please enter a valid month (01-12).",
+    //             min: "01",
+    //             max: "12"
+    //         }
+    //     ],
+    //     autoComplete: "off",
+    //     visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9' && {SHTCVD19NM_A} != null" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
+    //     // Modify the visibleIf condition based on the logic of your survey
+    // },
+    // {
+    //     type: "text",
+    //     name: "CVDVAC2Y_A",
+    //     title: "Enter year of next most recent COVID-19 vaccination.",
+    //     inputType: "number",
+    //     isRequired: false,
+    //     requiredErrorText: "Please enter the year of your next most recent COVID-19 vaccination.",
+    //     validators: [
+    //         {
+    //             type: "numeric",
+    //             minValue: 2000,
+    //             maxValue: 2030,
+    //             text: "Please enter a valid year between 2000 and 2030."
+    //         }
+    //     ],
+    //     autoComplete: "off",
+    //     visibleIf: "{CVDVAC2M_A} != '97' && {CVDVAC2M_A} != '99' && {CVDVAC2M_A} != null" // Assuming 'CVDVAC2M_A' represents the month of the next most recent COVID-19 vaccination
+    //     // Modify the visibleIf condition based on the logic of your survey
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "SHOTTYPE_A",
+    //     title: "For your first shot, which brand of COVID-19 vaccine did you receive?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: 1,
+    //             text: "Pfizer-Biontech Comirnaty shot"
+    //         },
+    //         {
+    //             value: 2,
+    //             text: "Moderna shot"
+    //         },
+    //         {
+    //             value: 3,
+    //             text: "Johnson and Johnson (Janssen) shot"
+    //         },
+    //         {
+    //             value: 4,
+    //             text: "One of the brands that requires two initial shots, but not sure which brand"
+    //         },
+    //         {
+    //             value: 5,
+    //             text: "None of these brands"
+    //         },
+    //         {
+    //             value: 7,
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: 9,
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     hasOther: false,
+    //     otherText: "Other (Please specify)",
+    //     requiredErrorText: "Please select an option.",
+    //     visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9'" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
+    //     // Modify the visibleIf condition based on the logic of your survey
+    // },
     {
         type: "radiogroup",
         name: "SHTPNUEV_A",
@@ -634,36 +801,6 @@ export const ims = [
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
         visibleIf: "{SHTSHINGL1_A} == '1' && {SHINGYEAR_A} >= 2021" // Assuming 'SHTSHINGL1_A' represents ever having a shingles vaccine and 'SHINGYEAR_A' represents the year of the most recent shingles vaccine
-        // Modify the visibleIf condition based on the logic of your survey
-    },
-    {
-        type: "radiogroup",
-        name: "TDAPPREG_A",
-        title: "Did you receive a Tdap vaccine during your recent pregnancy?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: 1,
-                text: "Yes"
-            },
-            {
-                value: 2,
-                text: "No"
-            },
-            {
-                value: 7,
-                text: "Refused"
-            },
-            {
-                value: 9,
-                text: "Don't Know"
-            }
-        ],
-        hasOther: false,
-        otherText: "Other (Please specify)",
-        requiredErrorText: "Please select an option.",
-        visibleIf: "{PREGFLUYR2_A} == 1 || {PREGFLUYR_A} == 1" // !!!!!!!!!!!!!!!!!! FEMALE ONLY AND PREGNANCY REQUIRED
         // Modify the visibleIf condition based on the logic of your survey
     },
     {
@@ -1231,48 +1368,48 @@ export const ims_c = [
         visibleIf: "{CVDVAC2M_A} != '97' && {CVDVAC2M_A} != '99' && {CVDVAC2M_A} != null" // Assuming 'CVDVAC2M_A' represents the month of the next most recent COVID-19 vaccination
         // Modify the visibleIf condition based on the logic of your survey
     },
-    {
-        type: "radiogroup",
-        name: "SHOTTYPE_A",
-        title: "For your first shot, which brand of COVID-19 vaccine did you receive?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: 1,
-                text: "Pfizer-Biontech Comirnaty shot"
-            },
-            {
-                value: 2,
-                text: "Moderna shot"
-            },
-            {
-                value: 3,
-                text: "Johnson and Johnson (Janssen) shot"
-            },
-            {
-                value: 4,
-                text: "One of the brands that requires two initial shots, but not sure which brand"
-            },
-            {
-                value: 5,
-                text: "None of these brands"
-            },
-            {
-                value: 7,
-                text: "Refused"
-            },
-            {
-                value: 9,
-                text: "Don't Know"
-            }
-        ],
-        hasOther: false,
-        otherText: "Other (Please specify)",
-        requiredErrorText: "Please select an option.",
-        visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9'" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
-        // Modify the visibleIf condition based on the logic of your survey
-    },
+    // {
+    //     type: "radiogroup",
+    //     name: "SHOTTYPE_A",
+    //     title: "For your first shot, which brand of COVID-19 vaccine did you receive?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: 1,
+    //             text: "Pfizer-Biontech Comirnaty shot"
+    //         },
+    //         {
+    //             value: 2,
+    //             text: "Moderna shot"
+    //         },
+    //         {
+    //             value: 3,
+    //             text: "Johnson and Johnson (Janssen) shot"
+    //         },
+    //         {
+    //             value: 4,
+    //             text: "One of the brands that requires two initial shots, but not sure which brand"
+    //         },
+    //         {
+    //             value: 5,
+    //             text: "None of these brands"
+    //         },
+    //         {
+    //             value: 7,
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: 9,
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     hasOther: false,
+    //     otherText: "Other (Please specify)",
+    //     requiredErrorText: "Please select an option.",
+    //     visibleIf: "{SHTCVD19NM_A} != '7' && {SHTCVD19NM_A} != '9'" // Assuming 'SHTCVD19NM_A' represents the number of COVID-19 vaccinations received
+    //     // Modify the visibleIf condition based on the logic of your survey
+    // },
     {
         type: "radiogroup",
         name: "SHTTDAP_A",

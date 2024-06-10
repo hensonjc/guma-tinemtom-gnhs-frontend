@@ -76,14 +76,14 @@ function Surveyee({ link }) {
         { type : "nat", ageGroup: constants.BOTH_TYPE },
         { type : "sch", ageGroup: constants.BOTH_TYPE },
         { type : "emp", ageGroup: constants.ADULT_TYPE },
-        { type : "inc", ageGroup: constants.BOTH_TYPE }, // needs universe logic
+        { type : "inc", ageGroup: constants.ADULT_TYPE }, // needs universe logic
         { type : "foo", ageGroup: constants.BOTH_TYPE }, // needs universe logic
         { type : "fds", ageGroup: constants.BOTH_TYPE },
         { type : "hou", ageGroup: constants.BOTH_TYPE },
         { type : "tbh", ageGroup: constants.ADULT_TYPE },
         { type : "tel", ageGroup: constants.BOTH_TYPE },
         { type : "dld", ageGroup: constants.CHILD_TYPE },
-        { type : "imm", ageGroup: constants.CHILD_TYPE },
+        { type : "ims", ageGroup: constants.BOTH_TYPE },
         { type : "cvv", ageGroup: constants.CHILD_TYPE },
         { type : "hpv", ageGroup: constants.CHILD_TYPE },
         { type : "sdq", ageGroup: constants.CHILD_TYPE },
@@ -216,13 +216,6 @@ function Surveyee({ link }) {
                                     ethnicity={data?.surveyee?.patient?.ethnicity}
                         />
                     </Paper>
-                    {/* <p>ID: {data?.surveyee?.patient?._id}</p>
-                    <p>First Name: {data?.surveyee?.patient?.firstName} </p>
-                    <p>Last Name: {data?.surveyee?.patient?.lastName} </p>
-                    <p>Gender: {data?.surveyee?.patient?.gender} </p>
-                    <p>Age: {data?.surveyee?.patient?.age}</p>
-                    <p>Created: {data?.surveyee?.patient?.createdAt}</p>
-                    <p>Updated: {data?.surveyee?.patient?.updatedAt}</p> */}
                 </Grid>
                 <Grid>
                 <AccountActions id={data?.surveyee?.patient?._id} type="surveyee" 

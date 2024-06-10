@@ -267,7 +267,7 @@ export const inc = [
     {
         type: "text",
         name: "INCTOTAL_A",
-        title: "What is your best estimate of your total income from all sources, before taxes, in the last year? Enter '999995' if the reported income is $999,995 or greater.",
+        title: "What is your best estimate of your total household income from all sources, before taxes, in the last year? Enter '999995' if the reported income is $999,995 or greater.",
         inputType: "number",
         isRequired: false,
         min: 0,
@@ -287,7 +287,7 @@ export const inc = [
     {
         type: "text",
         name: "INCTOTALFAMCOUNT_A",
-        title: "What is the total number of members in your household?",
+        title: "What is the total number of members in your household including yourself?",
         inputType: "number",
         isRequired: false,
         min: 0,
@@ -304,215 +304,215 @@ export const inc = [
         placeHolder: "Enter your household count."
         // Skip logic can be implemented here if needed.
     },
-    {
-        type: "radiogroup",
-        name: "INC250PCT_A",
-        title: "Was your total family income from all sources less than ${250ofPovertyLevel} (250%) of the poverty level or ${250ofPovertyLevel} (250%) of the poverty level or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than 250% of the poverty level"
-            },
-            {
-                value: "2",
-                text: "250% of the poverty level or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ],
-        visibleIf: "{povertyLevel} > 0" 
-    },
-    {
-        type: "radiogroup",
-        name: "INC138PCT_A",
-        title: "Was your total family income from all sources less than ${138ofPovertyLevel} (138%) of the poverty level or ${138ofPovertyLevel} (138%) of the poverty level or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than 138% of the poverty level"
-            },
-            {
-                value: "2",
-                text: "138% of the poverty level or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ],
-        visibleIf: "{povertyLevel} > 0" 
-    },
-    {
-        type: "radiogroup",
-        name: "INC100PCT_A",
-        title: "Was your total family income from all sources less than ${povertyLevel} (100%) of the poverty level or ${povertyLevel} (100%) of the poverty level or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than 100% of the poverty level"
-            },
-            {
-                value: "2",
-                text: "100% of the poverty level or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ],
-        visibleIf: "{povertyLevel} > 0" 
-        // Skip logic can be implemented here if needed.
-    },
-    {
-        type: "radiogroup",
-        name: "INC200PCT_A",
-        title: "Was your total family income from all sources less than ${200ofPovertyLevel} (200%) of the poverty level or ${200ofPovertyLevel} (200%) of the poverty level or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than 200% of the poverty level"
-            },
-            {
-                value: "2",
-                text: "200% of the poverty level or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ],
-        visibleIf: "{povertyLevel} > 0" 
-        // Skip logic can be added here if needed.
-    },
-    {
-        type: "radiogroup",
-        name: "INC75K_A",
-        title: "Was your total family income from all sources less than $75,000 or $75,000 or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than $75,000"
-            },
-            {
-                value: "2",
-                text: "$75,000 or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ]
-        // Skip logic can be added here if needed.
-    },
-    {
-        type: "radiogroup",
-        name: "INC100K_A",
-        title: "Was your total family income from all sources less than $100,000 or $100,000 or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than $100,000"
-            },
-            {
-                value: "2",
-                text: "$100,000 or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ],
-        // Skip logic can be added here if needed.
-        // Universe: Sample Adults 18+ who answered specific criteria (as mentioned in the description)
-    },
-    {
-        type: "radiogroup",
-        name: "INC400PCT_A",
-        title: "Was your total family income from all sources less than 400% of poverty threshold or 400% of poverty threshold or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than 400% of poverty threshold"
-            },
-            {
-                value: "2",
-                text: "400% of poverty threshold or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ],
-        // Universe: Sample Adults 18+
-    },
-    {
-        type: "radiogroup",
-        name: "INC150K_A",
-        title: "Was your total family income from all sources less than $150,000 or $150,000 or more?",
-        isRequired: false,
-        colCount: 1,
-        choices: [
-            {
-                value: "1",
-                text: "Less than $150,000"
-            },
-            {
-                value: "2",
-                text: "$150,000 or more"
-            },
-            {
-                value: "7",
-                text: "Refused"
-            },
-            {
-                value: "9",
-                text: "Don't Know"
-            }
-        ],
-        // Universe: Sample Adults 18+
-    },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC250PCT_A",
+    //     title: "Was your total family income from all sources less than ${250ofPovertyLevel} (250%) of the poverty level or ${250ofPovertyLevel} (250%) of the poverty level or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than 250% of the poverty level"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "250% of the poverty level or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     visibleIf: "{povertyLevel} > 0" 
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC138PCT_A",
+    //     title: "Was your total family income from all sources less than ${138ofPovertyLevel} (138%) of the poverty level or ${138ofPovertyLevel} (138%) of the poverty level or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than 138% of the poverty level"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "138% of the poverty level or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     visibleIf: "{povertyLevel} > 0" 
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC100PCT_A",
+    //     title: "Was your total family income from all sources less than ${povertyLevel} (100%) of the poverty level or ${povertyLevel} (100%) of the poverty level or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than 100% of the poverty level"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "100% of the poverty level or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     visibleIf: "{povertyLevel} > 0" 
+    //     // Skip logic can be implemented here if needed.
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC200PCT_A",
+    //     title: "Was your total family income from all sources less than ${200ofPovertyLevel} (200%) of the poverty level or ${200ofPovertyLevel} (200%) of the poverty level or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than 200% of the poverty level"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "200% of the poverty level or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     visibleIf: "{povertyLevel} > 0" 
+    //     // Skip logic can be added here if needed.
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC75K_A",
+    //     title: "Was your total family income from all sources less than $75,000 or $75,000 or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than $75,000"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "$75,000 or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ]
+    //     // Skip logic can be added here if needed.
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC100K_A",
+    //     title: "Was your total family income from all sources less than $100,000 or $100,000 or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than $100,000"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "$100,000 or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     // Skip logic can be added here if needed.
+    //     // Universe: Sample Adults 18+ who answered specific criteria (as mentioned in the description)
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC400PCT_A",
+    //     title: "Was your total family income from all sources less than 400% of poverty threshold or 400% of poverty threshold or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than 400% of poverty threshold"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "400% of poverty threshold or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     // Universe: Sample Adults 18+
+    // },
+    // {
+    //     type: "radiogroup",
+    //     name: "INC150K_A",
+    //     title: "Was your total family income from all sources less than $150,000 or $150,000 or more?",
+    //     isRequired: false,
+    //     colCount: 1,
+    //     choices: [
+    //         {
+    //             value: "1",
+    //             text: "Less than $150,000"
+    //         },
+    //         {
+    //             value: "2",
+    //             text: "$150,000 or more"
+    //         },
+    //         {
+    //             value: "7",
+    //             text: "Refused"
+    //         },
+    //         {
+    //             value: "9",
+    //             text: "Don't Know"
+    //         }
+    //     ],
+    //     // Universe: Sample Adults 18+
+    // },
 ];

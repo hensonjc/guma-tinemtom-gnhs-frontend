@@ -252,6 +252,10 @@ export const mar = [
                 text: "Separated"
             },
             {
+                value: 4,
+                text: "Married"
+            },
+            {
                 value: 7,
                 text: "Refused"
             },
