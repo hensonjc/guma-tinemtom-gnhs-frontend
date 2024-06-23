@@ -1,6 +1,7 @@
-# Getting Started with Create React App
+# Guma Tinemtom' Surveying App (Frontend)
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+React.js with React Router Frontend for the Guma Tinemtom' Surveying Project.
 
 ## Available Scripts
 
