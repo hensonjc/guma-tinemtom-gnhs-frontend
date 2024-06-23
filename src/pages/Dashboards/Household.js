@@ -50,8 +50,6 @@ function Household({ link }) {
 
         }
 
-        console.log(household);
-
         return { household }
 
 

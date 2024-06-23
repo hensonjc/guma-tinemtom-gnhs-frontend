@@ -3,7 +3,7 @@ export const hyp = [
         "type": "radiogroup",
         "name": "HYPEV_A",
         "title": "Have you EVER been told by a doctor or other health professional that you had hypertension, also called high blood pressure?",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
           { "value": 2, "text": "No" },
@@ -16,7 +16,7 @@ export const hyp = [
         "type": "radiogroup",
         "name": "HYPDIF_A",
         "title": "Were you told on two or more DIFFERENT visits that you had hypertension or high blood pressure?",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
           { "value": 2, "text": "No" },
@@ -30,7 +30,7 @@ export const hyp = [
         "type": "radiogroup",
         "name": "HYP12M_A",
         "title": "During the past 12 months, have you had hypertension or high blood pressure?",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
           { "value": 2, "text": "No" },
@@ -45,7 +45,7 @@ export const hyp = [
         inputType: "number",
         "name": "HYBPCKNO",
         "title": "About how long has it been since you had your blood pressure checked by a doctor, nurse, or other health professional?",
-        "isRequired": true,
+        "isRequired": false,
         validators: [
           {
               type: "numeric",
@@ -62,7 +62,7 @@ export const hyp = [
         "type": "radiogroup",
         "name": "HYBPCKTP",
         "title": "Enter time period for time since last blood pressure check.",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 0, "text": "Never" },
           { "value": 1, "text": "Day(s)" },
@@ -79,7 +79,7 @@ export const hyp = [
         "type": "radiogroup",
         "name": "HYBPLEV",
         "title": "At that time, were you told that your blood pressure was high, normal, or low?",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 1, "text": "Not told" },
           { "value": 2, "text": "High" },
@@ -96,7 +96,7 @@ export const hyp = [
         "type": "radiogroup",
         "name": "HYPMDEV2",
         "title": "Was any medicine EVER prescribed by a doctor for your high blood pressure?",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
           { "value": 2, "text": "No" },
@@ -110,7 +110,7 @@ export const hyp = [
         "type": "radiogroup",
         "name": "HYPMED_A",
         "title": "Are you NOW taking any medication prescribed by a doctor for your high blood pressure?",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 1, "text": "Yes" },
           { "value": 2, "text": "No" },

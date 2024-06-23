@@ -23,8 +23,6 @@ function DashboardCard({ link, label, countKey, color, textColor, iconType }) {
 
     const { data, isLoading, error } = useSWR(`/api/statistics/${label}`, fetcher);
 
-    console.log(data);
-
     if (isLoading) return <Loading />;
     if (error) console.log(error);
 

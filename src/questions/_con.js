@@ -81,6 +81,7 @@ export const con = [
         name: "CONISSUES_A",
         title: "Have you EVER been told by a doctor or other health professional that you had: (SELECT ALL THAT APPLIES)",
         isRequired: false,
+        enabledChoices: true,
         colCount: 2,
         choices: [
             { value: "1", text: "No" },
@@ -105,6 +106,20 @@ export const con = [
         ],
         visibleIf: "true", // Assuming respondents are adults (18+)
         // Skip logic can be implemented here if needed.
+    },
+    {
+        type: "radiogroup",
+        name: "GOUTHEALTHPRO_A",
+        title: "Have you EVER been told by a doctor or other health professional that you had gout?",
+        isRequired: false,
+        colCount: 2,
+        choices: [
+            { value: "1", text: "Yes" },
+            { value: "2", text: "No" },
+            { value: "7", text: "Refused" },
+            { value: "9", text: "Don't Know" }
+        ],
+        visibleIf: "true"
     },
     {
         type: "radiogroup",
@@ -175,7 +190,7 @@ export const con = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
-        visibleIf: "{GOUTPRESCRIBE_A} == 1 || {GOUTPRESCRIBE_A} == 2", // Assuming 'AGE_A' represents age variable
+        visibleIf: "{GOUTPRESCRIBE_A} == 1", // Assuming 'AGE_A' represents age variable
         // Skip logic can be implemented here if needed.
     },
     {
@@ -190,7 +205,7 @@ export const con = [
                 type: "text"
             }
         ],
-        visibleIf: "{GOUTPRESCRIBE_A} == 1 || {GOUTPRESCRIBE_A} == 2"
+        visibleIf: "{GOUTPRESCRIBE_A} == 1"
     },
     {
         type: "radiogroup",
@@ -240,19 +255,5 @@ export const con = [
         ],
         visibleIf: "{GOUTFAM_A} == 1", // Assuming 'GOUTFAM_A' represents the response to the previous question
         // Skip logic can be implemented here if needed.
-    },
-    {
-        type: "radiogroup",
-        name: "GOUTHEALTHPRO_A",
-        title: "Have you EVER been told by a doctor or other health professional that you had gout?",
-        isRequired: false,
-        colCount: 2,
-        choices: [
-            { value: "1", text: "Yes" },
-            { value: "2", text: "No" },
-            { value: "7", text: "Refused" },
-            { value: "9", text: "Don't Know" }
-        ],
-        visibleIf: "true"
     }
 ];

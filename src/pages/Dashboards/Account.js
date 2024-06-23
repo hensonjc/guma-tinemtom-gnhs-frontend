@@ -145,7 +145,7 @@ function Account({ link }) {
     </>
     );
 
-    return <h1>Error while loading data.</h1>;
+    return <Error message={"Failed to fetch account. Either it does not exist or the database is offline."} />;
 
 };
 

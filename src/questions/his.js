@@ -3,7 +3,7 @@ export const his = [
         "type": "radiogroup",
         "name": "PHSTAT_A",
         "title": "Would you say your health in general is excellent, very good, good, fair, or poor?",
-        "isRequired": true,
+        "isRequired": false,
         "choices": [
           { "value": 1, "text": "Excellent" },
           { "value": 2, "text": "Very Good" },

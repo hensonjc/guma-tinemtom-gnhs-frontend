@@ -93,7 +93,6 @@ function Surveyee({ link }) {
         { type : "nhc", ageGroup: constants.CHILD_TYPE },
         { type : "scr", ageGroup: constants.CHILD_TYPE },
         { type : "fem", ageGroup: constants.BOTH_TYPE },
-        { type : "gout", ageGroup: constants.BOTH_TYPE },
         { type: "misc", ageGroup: constants.BOTH_TYPE }
       ];
 
@@ -150,8 +149,6 @@ function Surveyee({ link }) {
         }
 
     }, [data, isLoading])
-
-    console.log(data);
 
     if (isLoading) return <Loading />;
     if (error) return <Error message={"Failed to fetch surveyee. Either it does not exist or the database is offline."}/>;
@@ -214,6 +211,7 @@ function Surveyee({ link }) {
                                     createdAt={data?.surveyee?.patient?.createdAt}
                                     updatedAt={data?.surveyee?.patient?.updatedAt}
                                     ethnicity={data?.surveyee?.patient?.ethnicity}
+                                    comment={data?.surveyee?.patient?.comment}
                         />
                     </Paper>
                 </Grid>
@@ -224,17 +222,18 @@ function Surveyee({ link }) {
                                 gender: data?.surveyee?.patient?.gender,
                                 race: data?.surveyee?.patient?.race,
                                 age: data?.surveyee?.patient?.age,
-                                ethnicity: data?.surveyee?.patient?.ethnicity}}
+                                ethnicity: data?.surveyee?.patient?.ethnicity,
+                                comment: data?.surveyee?.patient?.comment}}
                 onDelete={handleOpen}
                 />
                 </Grid>
                 <Grid>
-                    <Typography variant="h4" component="h2">
+                    <Typography variant="h4" component="h2" color="#1976D2" sx={{ fontWeight: "bolder" }}>
                         Modules
                     </Typography>
                 </Grid>
                 <Grid>
-                    <Typography variant="h5" component="h3">
+                    <Typography variant="h5" component="h3" sx={{ fontWeight: "bolder", opacity: 0.5 }}>
                         Completed Modules
                     </Typography>
                 </Grid>
@@ -246,7 +245,7 @@ function Surveyee({ link }) {
                         }
                 </Grid>
                 <Grid>
-                    <Typography variant="h5" component="h3">
+                    <Typography variant="h5" component="h3" sx={{ fontWeight: "bolder", opacity: 0.5 }}>
                         Incomplete Modules
                     </Typography>
                 </Grid>

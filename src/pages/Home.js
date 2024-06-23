@@ -47,7 +47,7 @@ function Home({ link }) {
                         </Grid>
                     </Grid>
                     <Grid xs={12} justifyContent="center" alignItems="center">
-                            <p style={{textAlign: "center"}}>Version: v0.6.0-alpha (6/10/2024)</p>
+                            <p style={{textAlign: "center"}}>Version: v1.0.0 (6/23/2024)</p>
                     </Grid>
                 </Grid>
             </Paper>

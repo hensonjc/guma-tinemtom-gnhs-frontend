@@ -32,8 +32,6 @@ function NewAccount({ closer, notifier }) {
 
         const newAccount = await newAccountReq.json();
 
-        console.log(newAccount);
-
         if (!newAccount?.err) {
             notifier("Created Account with ID: " + newAccount?.account?._id);
         }

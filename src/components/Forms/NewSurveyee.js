@@ -86,8 +86,6 @@ function NewSurveyee({ closer, notifier }) {
 
     };
 
-    console.log(error);
-
     return (
         <form>
             <FormControl sx={{display: "flex", justifyContent: "space-around", gap: "20px"}}>

@@ -23,7 +23,6 @@ function Navigation({ anchor, toggleDrawer, open, username }) {
                         <Profile name={username}/>
                     </ListItem>
                     <NavigationItem title="Home" icon={<HomeIcon />} to={"/dashboard"} />
-                    {/* <NavigationItem title="Search" icon={<SearchIcon />} to={"/search"} /> */}
                     <NavigationItem title="Household" icon={<FamilyRestroomIcon />} to={"/dashboard/households"} />
                     <NavigationItem title="Surveyees" icon={<RecentActorsIcon />} to={"/dashboard/surveyees"} />
                     <NavigationItem title="Account Management" icon={<PersonIcon />} to={"/dashboard/accounts"} />

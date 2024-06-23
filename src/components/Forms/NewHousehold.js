@@ -30,8 +30,6 @@ function NewHousehold({ closer, notifier }) {
             scheduledDate: scheduledDateRef.current.value ? new Date(`${scheduledDateRef.current.value}`).toLocaleDateString("en-US", { timeZone: "Pacific/Port_Moresby" }) : null
         }
 
-        console.log(body);
-
         const createHouseholdReq = await fetch(`${constants.BACKEND_ADDRESS}/household/h/new`, {
             headers: {
                 "Content-Type": "application/json"

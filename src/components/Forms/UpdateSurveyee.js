@@ -21,6 +21,7 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
     const firstNameRef = useRef();
     const lastNameRef = useRef();
     const ageRef = useRef();
+    const commentRef = useRef();
 
     const [ sendNotification ] = useOutletContext();
 
@@ -28,9 +29,10 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
 
         if (prefilledData) {
 
-            firstNameRef.current.value = prefilledData.firstName;
-            lastNameRef.current.value = prefilledData.lastName;
-            ageRef.current.value = prefilledData.age;
+            firstNameRef.current.value = prefilledData.firstName || "";
+            lastNameRef.current.value = prefilledData.lastName || "";
+            ageRef.current.value = prefilledData.age || "";
+            commentRef.current.value = prefilledData.comment || "";
 
             setEthnicity(prefilledData.ethnicity);
             setGender(prefilledData.gender);
@@ -55,7 +57,8 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
                 race: race,
                 gender: gender,
                 ethnicity: ethnicity,
-                id: id
+                id: id,
+                comment: commentRef.current.value
             })
         });
 
@@ -170,6 +173,7 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
                     <MenuItem value={"M"}>Male</MenuItem>
                     <MenuItem value={"F"}>Female</MenuItem>
                 </Select>
+                <TextField inputRef={commentRef} label="Comment" variant="standard" />
                 <Button type="submit" variant="contained" onClick={onSubmitHandler}>{ isLoading ? "Creating..." : "Create Patient"}</Button>
             </FormControl>
         </form>

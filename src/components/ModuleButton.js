@@ -10,8 +10,8 @@ function ModuleButton({ moduleName, isCompleted=false, link }) {
         <Link to={link}>
             <Card variant="outlined">
                     <CardContent >
-                        <Typography variant="h4" component="h3" >
-                            { moduleName }
+                        <Typography variant="h4" component="h3" sx={{ fontWeight: "bolder" }} >
+                            { moduleName.toUpperCase() }
                         </Typography>
                         <Typography variant="h5" component="h4" >
                             { isCompleted ? "Completed" : "Incomplete" }

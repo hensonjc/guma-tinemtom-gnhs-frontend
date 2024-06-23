@@ -10,7 +10,7 @@ import CakeIcon from '@mui/icons-material/Cake';
 
 import { Link } from "react-router-dom";
 
-function AccountProfile({ id, createdAt, updatedAt, username, role, address, town, scheduledDate, adultSurveyee, childSurveyee, firstName, lastName, gender, age, ethnicity }) {
+function AccountProfile({ id, createdAt, updatedAt, username, role, address, town, scheduledDate, adultSurveyee, childSurveyee, firstName, lastName, gender, age, ethnicity, comment }) {
 
     return <>
         <Grid container rowSpacing={2} justifyContent="flex-start" alignItems="center" direction="row">
@@ -56,7 +56,7 @@ function AccountProfile({ id, createdAt, updatedAt, username, role, address, tow
             { role ? <Grid xs={12} md={6} lg={6}>
                 <WorkIcon />
                 <p>
-                <span style={{fontWeight: "bolder"}}>Role:</span> {role}
+                <span style={{fontWeight: "bolder"}}>Role:</span> {role ? role === 0 ? "Viewer" : role === 1 ? "Editor" : role === 2 ? "Admin" : role === 3 ? "Root" : null : null}
                 </p>
             </Grid> : null }
 
@@ -116,6 +116,7 @@ function AccountProfile({ id, createdAt, updatedAt, username, role, address, tow
             </Grid> : null }
 
             { ethnicity ? <Grid xs={12} md={6} lg={6}>
+                <PersonIcon />
                 <p>
                     <span style={{fontWeight: "bolder"}}>Ethnicity:</span> {ethnicity}
                 </p>
@@ -127,6 +128,13 @@ function AccountProfile({ id, createdAt, updatedAt, username, role, address, tow
                     <span style={{fontWeight: "bolder"}}>Age:</span> {age}
                 </p>
             </Grid> : null } 
+
+            { comment ? <Grid xs={12} md={6} lg={6}>
+                <p>
+                    <span style={{fontWeight: "bolder"}}>Comment:</span> {comment}
+                </p>
+            </Grid> : null
+            }
 
         </Grid>
     </>

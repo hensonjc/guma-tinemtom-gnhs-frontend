@@ -22,7 +22,7 @@ function Data({ link }) {
         switch (type) {
 
             case "all-survey-responses-csv":
-                const dataReq = await fetch(`${link}/data`, { credentials: 'include' });
+                const dataReq = await fetch(`${link}/data?exportAs=csv&age=adult`, { credentials: 'include' });
                 const data = await dataReq.blob();
                 const url = window.URL.createObjectURL(data);
                 const linkEl = document.createElement('a');
@@ -31,7 +31,7 @@ function Data({ link }) {
                 linkEl.click();
                 break;
             case "all-survey-responses-child-csv":
-                const dataReqChild = await fetch(`${link}/data?age=child`, { credentials: 'include' });
+                const dataReqChild = await fetch(`${link}/data?exportAs=csv&age=child`, { credentials: 'include' });
                 const dataChild = await dataReqChild.blob();
                 const urlChild = window.URL.createObjectURL(dataChild);
                 const linkElChild = document.createElement('a');
@@ -40,7 +40,7 @@ function Data({ link }) {
                 linkElChild.click();
                 break;
             case "all-survey-responses-json":
-                const dataReqJson = await fetch(`${link}/data?exportAs=json`, { credentials: 'include' });
+                const dataReqJson = await fetch(`${link}/data?exportAs=json&age=adult`, { credentials: 'include' });
                 const dataJson = await dataReqJson.blob();
                 const urlJson = window.URL.createObjectURL(dataJson);
                 const linkElJson = document.createElement('a');

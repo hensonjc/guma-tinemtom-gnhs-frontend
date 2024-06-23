@@ -5,8 +5,6 @@ function DashboardError({ message }) {
 
     const { state } = useLocation();
 
-    console.log(state.navMessage);
-
     return <Error message={ state.navMessage ? state.navMessage : message } />
 
 };

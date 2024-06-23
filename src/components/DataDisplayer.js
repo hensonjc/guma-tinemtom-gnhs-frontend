@@ -26,8 +26,6 @@ function DataDisplayer({ link, itemLinkBase, type, dataKey, countKey }) {
     const mobileDevice = useMediaQuery("(max-width: 600px)");
     const searchRef = useRef(null);
 
-    console.log("page ", page, "search ", search);
-
     useEffect(() => {
 
         mutate();
@@ -85,8 +83,6 @@ function DataDisplayer({ link, itemLinkBase, type, dataKey, countKey }) {
     
     if (error) return <h1>An error occurred</h1>;
     if (isLoading) return <Loading />;
-
-    console.log(data);
 
     return (
 

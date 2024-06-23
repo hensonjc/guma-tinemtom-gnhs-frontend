@@ -69,8 +69,6 @@ function UpdateHousehold({ id, closer, prefilledData }) {
 
         const updateHousehold = await updateHouseholdReq.json();
 
-        console.log(updateHousehold);
-
         if (updateHousehold.error) {
 
             sendNotification("You have an error with your inputs. Please try again.");
@@ -96,9 +94,6 @@ function UpdateHousehold({ id, closer, prefilledData }) {
         closer();
 
     };
-
-    console.log(data);
-    console.log(error);
 
     return (
         <form>
