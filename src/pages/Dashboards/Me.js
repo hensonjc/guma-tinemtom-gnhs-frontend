@@ -49,6 +49,8 @@ function Me({ link }) {
 
     async function fetcher() {
 
+        console.log(enableTwoFactorAuthentication);
+
         const meReq = await fetch(`${link}/me`, {
             headers: {
                 "Content-Type": "application/json"

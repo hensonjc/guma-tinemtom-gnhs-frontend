@@ -46,7 +46,7 @@ function UpdateHousehold({ id, closer, prefilledData }) {
 
         // code below if something like "sodfkskdk, slfkskdfksk, laskdkskdfksd", parse to array.
 
-        const otherHouseholdMembers = householdMembers.split(",").map((member) => member.trim());
+        const otherHouseholdMembers = householdMembers.split(",").map((member) => member);
 
         const body = {
             householdName: householdNameRef.current.value,
