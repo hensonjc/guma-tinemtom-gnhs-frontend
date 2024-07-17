@@ -3,7 +3,7 @@ export const sle = [
     {
         type: "radiogroup",
         name: "VIOLENEV_C",
-        title: "Have you ever been the victim of violence or witnessed violence in his/her neighborhood?",
+        title: "Have you ever been the victim of violence or witnessed violence in your neighborhood?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -123,7 +123,7 @@ export const sle = [
     {
         type: "radiogroup",
         name: "PUTDOWN_C",
-        title: "Have you ever lived with a parent or adult who frequently swore at them, insulted them, or put them down?",
+        title: "Have you ever lived with a parent or adult who frequently swore at you, insulted you, or put you down?",
         isRequired: false,
         colCount: 1,
         choices: [
@@ -153,7 +153,7 @@ export const sle = [
     {
         type: "radiogroup",
         name: "BNEEDS_C",
-        title: "Has there ever been a time when their basic needs were NOT met, such as having enough to eat, being able to go to a doctor when they were sick, or having a safe place to stay?",
+        title: "Has there ever been a time when your basic needs were NOT met, such as having enough to eat, being able to go to a doctor when you were sick, or having a safe place to stay?",
         isRequired: false,
         colCount: 1,
         choices: [

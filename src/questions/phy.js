@@ -60,6 +60,45 @@ export const phy = [
         // Skip logic can be added if needed.
     },
     {
+        type: "radiogroup",
+        name: "MODTP_A",
+        title: "Enter time period for moderate leisure-time physical activities.",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Per day"
+            },
+            {
+                value: 2,
+                text: "Per week"
+            },
+            {
+                value: 3,
+                text: "Per month"
+            },
+            {
+                value: 4,
+                text: "Per year"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select a time period for moderate leisure-time physical activities.",
+        visibleIf: "{MODN_A} > 0" // Assuming 'MODN_A' represents the frequency of moderate-intensity leisure-time physical activities
+        // Universe logic for NHIS 'Sample Adults 18+ who do moderate physical activities' is applied through the 'visibleIf' condition.
+        // Skip logic can be added if needed.
+    },
+    {
         type: "text",
         inputType: "number",
         name: "MODLN_A",
@@ -77,6 +116,45 @@ export const phy = [
         ],
         requiredErrorText: "Please enter the duration of moderate leisure-time physical activities.",
         visibleIf: "{MODN_A} > 0" // Assuming 'MODN_A' represents the frequency of moderate-intensity leisure-time physical activities
+        // Universe logic for NHIS 'Sample Adults 18+ who do moderate physical activities' is applied through the 'visibleIf' condition.
+        // Skip logic can be added if needed.
+    },
+    {
+        type: "radiogroup",
+        name: "MODLNTP_A",
+        title: "Enter time period for moderate leisure-time physical activities.",
+        isRequired: false,
+        colCount: 1,
+        choices: [
+            {
+                value: 1,
+                text: "Per day"
+            },
+            {
+                value: 2,
+                text: "Per week"
+            },
+            {
+                value: 3,
+                text: "Per month"
+            },
+            {
+                value: 4,
+                text: "Per year"
+            },
+            {
+                value: 7,
+                text: "Refused"
+            },
+            {
+                value: 9,
+                text: "Don't know"
+            }
+        ],
+        hasOther: false,
+        otherText: "Other (Please specify)",
+        requiredErrorText: "Please select a time period for moderate leisure-time physical activities.",
+        visibleIf: "{MODLN_A} > 0" // Assuming 'MODN_A' represents the frequency of moderate-intensity leisure-time physical activities
         // Universe logic for NHIS 'Sample Adults 18+ who do moderate physical activities' is applied through the 'visibleIf' condition.
         // Skip logic can be added if needed.
     },
@@ -397,7 +475,7 @@ export const phy_c = [
         visibleIf: "true", // Assuming 'AGE_C' represents age of the child
         // Skip logic can be implemented here if needed.
         // Skip Instructions: <1-4,RF,DK> [goto WALK_C]
-        // Sample child's name Fill ALIAS of HHSTAT_C=1 his/her/their
+        // Sample child's name Fill ALIAS of HHSTAT_C=1 your/their
         // if GEN.SEX_FINAL[PX_C]=1 fill "his"; else if GEN.SEX_FINAL[PX_C]=2 fill "her"; else if GEN.SEX_FINAL[PX_C] in (blank,DK,RF): fill "their"
     },
     {

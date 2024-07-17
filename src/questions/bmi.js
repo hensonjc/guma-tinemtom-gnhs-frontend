@@ -11,7 +11,7 @@ export const bmi = [
             { value: "7", text: "Refused" },
             { value: "9", text: "Don't Know" }
         ],
-        visibleIf: "true", // Assuming respondents are female adults aged 18 to 49
+        visibleIf: "{surveyeeSex} == 'F'", // Assuming respondents are female adults aged 18 to 49
         // !!!!!!!!!!!!!!!! KAZ IMPLEMENT FEMALE ONLY CONDITION HERE
     },
     {

@@ -85,27 +85,6 @@ function AccountSurvey({ link }) {
     const { surveyModule, id } = useParams();
     const [ survey, setSurvey ] = useState({});
 
-    const surveyModel = new Model({
-                                elements: survey,
-                                calculatedValues: [
-                                    {
-                                        "name": "povertyLevel",
-                                        "expression": "povertyCalc({INCTOTALFAMCOUNT_A})"
-                                    },
-                                    {
-                                        "name": "250ofPovertyLevel",
-                                        "expression": "{povertyLevel} * 2.5"
-                                    },
-                                    {
-                                        "name": "138ofPovertyLevel",
-                                        "expression": "{povertyLevel} * 1.38"
-                                    },
-                                    {
-                                        "name": "200ofPovertyLevel",
-                                        "expression": "{povertyLevel} * 2.0"
-                                    }
-                                ]
-                                });
 
     const surveyStorageKey = `${id}-${surveyModule}`;
 
@@ -130,6 +109,32 @@ function AccountSurvey({ link }) {
     }
 
     const { data, isLoading } = useSWR(`/api/${id}/${surveyStorageKey}`, fetcher);
+
+    const surveyModel = new Model({
+        elements: survey,
+        calculatedValues: [
+            {
+                "name": "povertyLevel",
+                "expression": "povertyCalc({INCTOTALFAMCOUNT_A})"
+            },
+            {
+                "name": "250ofPovertyLevel",
+                "expression": "{povertyLevel} * 2.5"
+            },
+            {
+                "name": "138ofPovertyLevel",
+                "expression": "{povertyLevel} * 1.38"
+            },
+            {
+                "name": "200ofPovertyLevel",
+                "expression": "{povertyLevel} * 2.0"
+            },
+            {
+                "name": "surveyeeSex",
+                "expression": `${data?.patient?.patient?.gender || "none"}`
+            }
+        ]
+        });
 
     function povertyCalc(params) {
 

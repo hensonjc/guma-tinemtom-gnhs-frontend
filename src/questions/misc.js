@@ -24,7 +24,7 @@ export const misc = [
     {
         type: "text",
         name: "FIRST_TIME_SEX_AGE",
-        title: "How old were you when you had sex for the first time (include vaginal, oral, or anal sex)?",
+        title: "How old were you when you had sex for the first time (include vaginal, oral, or anal sex) (use code 997 for declaring “Virgin or N/A”) ?",
         inputType: "number",
         isRequired: false,
         placeHolder: "Enter your age",
@@ -32,7 +32,7 @@ export const misc = [
             {
                 type: "numeric",
                 minValue: 0,
-                maxValue: 120, // Assuming a reasonable maximum age
+                maxValue: 999, // Assuming a reasonable maximum age
                 text: "Please enter a valid age."
             }
         ],
@@ -103,6 +103,7 @@ export const misc = [
         hasOther: false,
         otherText: "Other (Please specify)",
         requiredErrorText: "Please select an option.",
+        visibleIf: "{surveyeeSex} == 'F'"
         // Add universe logic if applicable
     },
     {

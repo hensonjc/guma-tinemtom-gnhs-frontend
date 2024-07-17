@@ -26,7 +26,7 @@ export const dib = [
             { value: "7", text: "Refused" },
             { value: "9", text: "Don't Know" }
         ],
-        visibleIf: "true", // Assuming 'age' is a variable indicating the respondent's age and 'gender' represents the respondent's gender
+        visibleIf: "{surveyeeSex} == 'F'", // Assuming 'age' is a variable indicating the respondent's age and 'gender' represents the respondent's gender
         // !!!!!!!!!!!!!!!!!! FOR KAZ: PLEASE INCLUDE GENDER REQUIREMENT ---> FEMALE
     },
     {
