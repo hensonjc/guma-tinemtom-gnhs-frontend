@@ -44,9 +44,17 @@ function UpdateHousehold({ id, closer, prefilledData }) {
 
     const fetcher = async function() {
 
+        // remove spaces in householdMembers
+
+        householdMembers.replace(/\s/g, "");
+
         // code below if something like "sodfkskdk, slfkskdfksk, laskdkskdfksd", parse to array.
 
-        const otherHouseholdMembers = householdMembers.split(",").map((member) => member);
+        const otherHouseholdMembers = householdMembers.split(",").map((member) => {
+            return member.trim();
+        });
+
+        console.log(otherHouseholdMembers);
 
         const body = {
             householdName: householdNameRef.current.value,
