@@ -228,6 +228,44 @@ function Surveyee({ link }) {
                 />
                 </Grid>
                 <Grid>
+                    <Typography variant="h4" component="h2" color="#1976D2" sx={{ fontWeight: "bolder", color: "red" }}>
+                        {!data.surveyee?.patient?.age 
+                            || 
+                         !data.surveyee?.patient?.gender 
+                            ||
+                         !data.surveyee?.patient?.firstName
+                            ||
+                        !data.surveyee?.patient?.lastName
+                            ||
+                        !data.surveyee?.patient?.ethnicity
+                            ||
+                        data.surveyee?.patient?.age >= 150
+                            ||
+                        data.surveyee?.patient?.age < 0
+                         ? "Warnings" 
+                            : null 
+                         }
+                    </Typography>
+                    {
+                        !data.surveyee?.patient?.firstName ? <Error textColor="red" height="10vh" message="WARNING: This surveyee has no first name defined." /> : null
+                    }
+                    {
+                        !data.surveyee?.patient?.lastName ? <Error textColor="red" height="10vh" message="WARNING: This surveyee has no last name defined." /> : null
+                    }
+                    {
+                        !data.surveyee?.patient?.age ? <Error textColor="red" height="10vh" message="WARNING: This surveyee has no age defined." /> : null
+                    }
+                    {
+                        data.surveyee?.patient?.age >= 150 || data.surveyee?.patient?.age < 0 ? <Error textColor="red" height="10vh" message="The age of this individual may have an impossible age." /> : null
+                    }
+                    {
+                        !data.surveyee?.patient?.gender ? <Error textColor="red" height="10vh" message="WARNING: This surveyee has no gender defined." /> : null
+                    }
+                    {
+                        !data.surveyee?.patient?.ethnicity ? <Error textColor="red" height="10vh" message="WARNING: This surveyee has no ethnicity defined." /> : null
+                    }
+                </Grid>
+                <Grid>
                     <Typography variant="h4" component="h2" color="#1976D2" sx={{ fontWeight: "bolder" }}>
                         Modules
                     </Typography>

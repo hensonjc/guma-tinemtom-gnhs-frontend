@@ -79,6 +79,7 @@ import { scr } from '../../questions/scr';
 import { fem } from '../../questions/fem';
 
 import Loading from '../../components/Loading';
+import Error from '../Error';
 
 function AccountSurvey({ link }) {
 
@@ -87,6 +88,7 @@ function AccountSurvey({ link }) {
 
 
     const surveyStorageKey = `${id}-${surveyModule}`;
+    const surveyLength = survey.length > 0 ? survey.length : "None";
 
     const fetcher = async function() {
 
@@ -880,6 +882,9 @@ function AccountSurvey({ link }) {
             <Typography variant="h5" component="h3" sx={{ fontWeight: "bolder" }}>
                 SURVEYEE ID: {data?.patient?.patient?._id}
             </Typography>
+            <Typography variant="h5" component="h3" sx={{ fontWeight: "bolder" }}>
+                SURVEY LENGTH: {surveyLength}
+            </Typography>           
         </Grid>
         <Grid maxHeight="100vh">
             { isLoading ? <Loading /> : <Survey model={surveyModel} /> }
