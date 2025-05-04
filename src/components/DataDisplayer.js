@@ -16,7 +16,7 @@ import CustomListItem from './CustomListItem';
 import useSWR from "swr";
 import Loading from './Loading';
 
-function DataDisplayer({ link, itemLinkBase, type, dataKey, countKey }) {
+function DataDisplayer({ link, itemLinkBase, type, dataKey, countKey, isInHouseholdEditor=false, householdEditorAction }) {
 
     const location = useLocation();
     let [ searchParams, setSearchParams ] = useSearchParams();
@@ -103,9 +103,13 @@ function DataDisplayer({ link, itemLinkBase, type, dataKey, countKey }) {
             </Grid>
             <Grid>
                 <List>
-                    { data !== undefined ? data.data?.[dataKey]?.map((item) => 
+                    { data == undefined || data === undefined ? <Loading /> : null}
+                    { data !== undefined && !isInHouseholdEditor ? data.data?.[dataKey]?.map((item) => 
                     <CustomListItem key={item._id} title={ type === "household" ? item.householdName : type === "surveyee" ? `${item.firstName} ${item.lastName ? item.lastName : ""}` : type === "account" ? item.username : item.accountId} 
-                    text={type === "logging" ? item.action : item._id} link={`${itemLinkBase}/${item._id}`} />) : <Loading />}
+                    text={type === "logging" ? item.action : item._id} link={`${itemLinkBase}/${item._id}`} />) : null}
+                    { data !== undefined && isInHouseholdEditor ? data.data?.[dataKey]?.map((item) => 
+                    <CustomListItem key={item._id} title={ type === "household" ? item.householdName : type === "surveyee" ? `${item.firstName} ${item.lastName ? item.lastName : ""}` : type === "account" ? item.username : item.accountId} 
+                    text={type === "logging" ? item.action : item._id} isInHouseholdEditor={true} householdEditorAction={householdEditorAction} />) : null}
                 </List>
             </Grid>
             <Grid container justifyContent="center" alignItems="center">

@@ -15,7 +15,6 @@ function Data({ link }) {
     const [ ageOp, setAgeOp ] = useState("eq");
     const [ sex, setSex ] = useState("");
 
-    console.log(ageOp);
 
     async function onClickHandler(type) {
 

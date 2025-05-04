@@ -102,7 +102,6 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
         revalidateOnReconnect: false, revalidateOnMount: false, revalidateOnFocus: false});
 
 
-
     const onSubmitHandler = (e) => {
 
         e.preventDefault();
@@ -174,7 +173,7 @@ function UpdateSurveyee({ id, closer, prefilledData }) {
                     <MenuItem value={"F"}>Female</MenuItem>
                 </Select>
                 <TextField inputRef={commentRef} label="Comment" variant="standard" />
-                <Button type="submit" variant="contained" onClick={onSubmitHandler}>{ isLoading ? "Creating..." : "Create Patient"}</Button>
+                <Button type="submit" variant="contained" onClick={onSubmitHandler}>{ isLoading ? "Updating..." : "Update Patient"}</Button>
             </FormControl>
         </form>
     </>);

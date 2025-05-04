@@ -10,7 +10,7 @@ import FamilyRestroomIcon from '@mui/icons-material/FamilyRestroom';
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom"
 
-function CustomListItem({ icon, title, text, link }) {
+function CustomListItem({ icon, title, text, link, isInHouseholdEditor=false, householdEditorAction }) {
 
     const [ avatarIcon, setAvatarIcon ] = useState(<HomeIcon />);
 
@@ -27,14 +27,26 @@ function CustomListItem({ icon, title, text, link }) {
     }, []);
 
     return (
-        <Link to={link}>
+        <>
+        { !isInHouseholdEditor ? <Link to={link}>
             <ListItem>
                 <Card sx={{width: "100%"}}>
                     <CardHeader avatar={avatarIcon} title={title} />
                     { text ? <CardContent>{text}</CardContent> : null }
                 </Card>
             </ListItem>
-        </Link>
+        </Link> 
+        : <ListItem sx={{cursor: "pointer"}} onClick={() => householdEditorAction(text)}>
+                <Card sx={{width: "100%"}}>
+                    <CardHeader avatar={avatarIcon} title={title} />
+                    { text ? <CardContent>{text}</CardContent> : null }
+                </Card>
+          </ListItem>
+          
+          }
+
+        </>
+
     );
 
 };
